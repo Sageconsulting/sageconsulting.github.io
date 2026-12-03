@@ -1,44 +1,93 @@
 {
- "updated": "2026-12-02T23:30:00Z",
+ "updated": "2026-12-03T17:51:43.944Z",
  "items": [
   {
-   "title": "Connect Fund",
-   "org": "Northern Ireland Office",
-   "closes": "2026-12-18T17:00:00Z",
-   "valueText": "\u00a3300 to \u00a350,000",
-   "url": "https://www.find-government-grants.service.gov.uk/grants/connect-fund-1",
-   "source": "Find a Grant",
-   "tag": "Grant"
-  },
-  {
-   "title": "Commissioned Rehabilitative Services General Grant Scheme",
-   "org": "Ministry of Justice",
-   "closes": "2027-03-29T17:00:00Z",
-   "valueText": "\u00a38,000 to \u00a3450,000",
-   "url": "https://www.find-government-grants.service.gov.uk/grants/commissioned-rehabilitative-services-general-grant-scheme-1",
-   "source": "Find a Grant",
-   "tag": "Grant"
-  },
-  {
-   "title": "Community and Environment Fund (CEF) and Business and Local Economy Fund (BLEF)",
-   "org": "HS2 Ltd",
-   "closes": "2035-03-31T23:59:00Z",
-   "valueText": "\u00a31 to \u00a3250,000",
-   "url": "https://www.find-government-grants.service.gov.uk/grants/community-and-environment-fund-cef-and-business-and-local-economy-fund-blef-1",
-   "source": "Find a Grant",
-   "tag": "Grant"
-  },
-  {
-   "title": "Employability Services Procured Service Arrangement - Phase 5",
-   "org": "South Lanarkshire Council",
-   "closes": "2027-06-03T12:00:00+01:00",
+   "title": "26100 Smoking Cessation for those with Mental Health Challenges",
+   "org": "Cambridgeshire County Council",
+   "closes": "2027-01-11T12:00:00Z",
    "value": {
-    "amount": 4000000,
+    "amount": 390000,
     "currency": "GBP"
    },
-   "posted": "2026-12-02T11:59:54Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/114044-2026",
+   "posted": "2026-12-03T16:04:07Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114820-2026",
    "source": "Find a Tender",
+   "text": "The existing specialist stop smoking service for people with mental health challenges was established to address smoking-related inequalities amongst people experiencing mental ill health, including people with severe mental illness, who are significantly more likely to smoke than the general popula",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "26099 Smoking Cessation for Fenland Homelessness",
+   "org": "Cambridgeshire County Council",
+   "closes": "2027-01-11T12:00:00Z",
+   "value": {
+    "amount": 375000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-03T14:53:49Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114746-2026",
+   "source": "Find a Tender",
+   "text": "The service aims to reduce smoking-related health inequalities amongst people experiencing homelessness and other socially excluded groups in Fenland by providing accessible, effective and targeted tobacco dependence treatment that reaches those most at risk of smoking-related harm.",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "Healthy Lives Dynamic Purchasing Vehicle - Category 3 Round 16 - Onboarding",
+   "org": "London Borough of Newham",
+   "closes": "2027-01-13T12:00:00Z",
+   "value": null,
+   "posted": "2026-12-03T12:04:37Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114584-2026",
+   "source": "Find a Tender",
+   "text": "This is an opening of the Onboarding Round 16 for Category 3 - Community projects for health and wellbeing Rounds will open and close throughout the lifetime of the Healthy Lives Dynamic Purchasing Vehicle at the Authorities discretion. The initial \"Round\" for this Healthy Lives Dynamic Purchasing V",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "Dorset Community Ophthalmology Service",
+   "org": "NHS Dorset Integrated Care Board",
+   "closes": "2027-01-12T17:00:00Z",
+   "value": {
+    "amount": 6300000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-03T11:56:08Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114574-2026",
+   "source": "Find a Tender",
+   "text": "NHS Dorset is seeking a Prime Provider to deliver a Community Ophthalmology Service to the population of Dorset The expected service commencement date is 01 April 2027 for a two year initial term with an extension option of 12 months.",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "Transitional Surge Beds Services",
+   "org": "Lincolnshire Community Health Services NHS Trust",
+   "closes": "2026-12-31T12:00:00Z",
+   "value": null,
+   "posted": "2026-12-03T11:19:28Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/02fa41e6-2df5-44d4-a12d-9204e822ea83",
+   "source": "Contracts Finder",
+   "text": "Lincolnshire Community Health Services NHS Trust (LCHS) is seeking suitably qualified providers to deliver Transitional Surge Bed Services to support timely hospital discharge, improve patient flow and provide short-term care for patients who no longer require acute hospital treatment. The service w",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "Alternative (education) Provision in Nottinghamshire",
+   "org": "Nottinghamshire County Council",
+   "closes": "2026-12-04T12:00:00Z",
+   "value": null,
+   "posted": "2026-12-03T11:18:37Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114533-2026",
+   "source": "Find a Tender",
+   "text": "Nottinghamshire County Council and Nottingham City Council have established a Provider List, using a Dynamic Purchasing System (DPS) under the Light Touch regime of the Public Contracts regulations 2015, of organisations who are able to provide commissioned placements of children and young people wi",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "Fostering & Continuing Care Services for Children and Young People",
+   "org": "West Dunbartonshire Council",
+   "closes": "2027-02-25T12:00:00Z",
+   "value": {
+    "amount": 25200000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-03T09:33:33Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114434-2026",
+   "source": "Find a Tender",
+   "text": "West Dunbartonshire Council is committed to Keeping the Promise for children and young people and improving outcomes for those with care experience. The Council intends to establish a framework for Fostering and Continuing Care Services for Children and Young People. The service specification has be",
    "tag": "Tender (VCSE-relevant)"
   },
   {
@@ -49,7 +98,538 @@
    "posted": "2026-12-01T16:13:52Z",
    "url": "https://www.find-tender.service.gov.uk/Notice/113760-2026",
    "source": "Find a Tender",
+   "text": "The City of Edinburgh Council (the Council) is seeking to be put a contract in place for the provision of Wellbeing Services for Black and Minority Ethnic Women who have Experienced Domestic Abuse, as the current contract is coming to an end. The aim of the Service is to provide specialist domestic ",
    "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "NHS111 Select Mental Health (MHO) - Transformation. VCSE Support Service",
+   "org": "Sussex Partnership NHS Foundation Trust",
+   "closes": "2027-02-26T12:00:00Z",
+   "value": {
+    "amount": 10500000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-01T16:06:56Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113755-2026",
+   "source": "Find a Tender",
+   "text": "This is a Provider Selection Regime (PSR) Competitive Process Notice for the provision of NHS111 Select Mental Health (MHO) - Transformation. VCSE Support Service. Full details of the service requirements, specification and procurement process are set out in the tender documentation available throug",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "Deprivation of Liberty Safeguards Mental Health Assessment Service",
+   "org": "Kent County Council",
+   "closes": "2027-01-08T17:00:00Z",
+   "value": {
+    "amount": 1095970,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-01T11:10:06Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/db5babc0-ec68-4677-ad95-54886924ae12",
+   "source": "Contracts Finder",
+   "text": "Kent County Council (KCC) are seeking to procure a Deprivation of Liberty Safeguards (DoLS) Mental Health Assessment Service. This opportunity seeks a supplier, who will work in conjunction with Kent DoLS Service, to arrange and complete these assessments, through the delivery of a DoLS Mental Healt",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "Deprivation of Liberty Safeguards Mental Health Assessment Service",
+   "org": "Kent County Council",
+   "closes": "2027-01-08T17:00:00Z",
+   "value": {
+    "amount": 1095970,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-01T11:01:23Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113408-2026",
+   "source": "Find a Tender",
+   "text": "Kent County Council (KCC) are seeking to procure a Deprivation of Liberty Safeguards (DoLS) Mental Health Assessment Service. This opportunity seeks a supplier, who will work in conjunction with Kent DoLS Service, to arrange and complete these assessments, through the delivery of a DoLS Mental Healt",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "Mental Health Community Rehabilitation Services",
+   "org": "SOMERSET NHS FOUNDATION TRUST",
+   "closes": "2027-01-15T10:00:00Z",
+   "value": null,
+   "posted": "2026-12-01T09:04:07Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113301-2026",
+   "source": "Find a Tender",
+   "text": "Somerset NHS Foundation Trust is seeking to procure a Mental Health Community Rehabilitation Service to provide flexible, person-centred support for adults with moderate to severe mental health conditions across Somerset.",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "TD2431 - For the Provision of a Domestic Abuse Service",
+   "org": "DERBY CITY COUNCIL",
+   "closes": "2027-01-11T12:00:00Z",
+   "value": {
+    "amount": 2210000,
+    "currency": "GBP"
+   },
+   "posted": "2026-11-27T14:48:12Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/d311c7b6-087f-4e73-86ba-2416fb4cbf86",
+   "source": "Contracts Finder",
+   "text": "Derby City Council is seeking to appoint domestic abuse safe accommodation and support for people experiencing domestic abuse. The Domestic Abuse Safe Accommodation Refuge Service will deliver safe accommodation to people who are fleeing current or recent domestic abuse. Derby City Council are seeki",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "Public Toilet Refurbishment",
+   "org": "Winchcombe Town Council",
+   "closes": "2027-01-20T12:00:00Z",
+   "value": {
+    "amount": 100000,
+    "currency": "GBP"
+   },
+   "posted": "2026-11-27T12:30:38Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/767a7046-1385-4b94-be80-8ceb9214447f",
+   "source": "Contracts Finder",
+   "text": "Tenders are invited for the refurbishment of, public toilets, Back Lane car park, Winchcombe, Gloucestershire, GL54 5PZ. A tender specification and application documents can be obtained by contacting: The Clerk, Winchcombe Town Council, Abbey Fields Community Centre, Back Lane, Winchcombe, GL54 5QH.",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "CA18750 - Marketing Partner Services",
+   "org": "The King's Trust",
+   "closes": "2026-12-22T12:00:00Z",
+   "value": {
+    "amount": 738883,
+    "currency": "GBP"
+   },
+   "posted": "2026-11-27T11:57:09Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/f1d21bc7-48cf-45bc-970e-fba25511fa18",
+   "source": "Contracts Finder",
+   "text": "The King's Trust is seeking a marketing agency to provide services as a partner on a new programme focused on mentoring of young people and engagement of Trusted Adults. To access this competition: Registered: Login to https://suppliers.multiquote.com and view the opportunity CA18750. Not registered",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "Pre Vocational and Vocational Training for People with Mental Health Needs",
+   "org": "CARIDFF AND VALE UNIVERSITY HEALTH BOARD",
+   "closes": "2027-01-04T12:00:00Z",
+   "value": {
+    "amount": 607500,
+    "currency": "GBP"
+   },
+   "posted": "2026-11-27T10:10:45Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/112445-2026",
+   "source": "Find a Tender",
+   "text": "The service will provide a Pre-Vocational and Vocational Mental Health Day Service for people with mental health needs across Cardiff and the Vale of Glamorgan. The service will support recovery, social inclusion and independence through vocational and avocational training, skills development, peer ",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "Design Assistance to prepare specifications for a number of structures projects",
+   "org": "Durham County Council",
+   "closes": "2026-12-16T12:00:00Z",
+   "value": {
+    "amount": 50000,
+    "currency": "GBP"
+   },
+   "posted": "2026-11-27T08:23:26Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/112379-2026",
+   "source": "Find a Tender",
+   "text": "Design Assistance to prepare specifications for a number of structures projects NEPO212 - Support Services for the development of the Built Environment",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "AHRC Curiosity Award: applicant-led mode (Grant)",
+   "org": "UK Research and Innovation, Arts and Humanities Research Council",
+   "closes": "2028-09-21T16:00",
+   "posted": "2026-09-23T09:00",
+   "valueText": "Up to £100,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/ahrc-curiosity-award-applicant-led-mode-grant-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Apply for funding for flexible awards to fund fundamental research that leads to new research agendas, networking activity and idea generation, which enables the development of further research opportunities and new research agendas. You must be based at a UK research organisation eligible for AHRC "
+  },
+  {
+   "title": "AHRC UKRI NSF-SBE lead agency: applicant-led mode (Grant)",
+   "org": "UK Research and Innovation, Arts and Humanities Research Council",
+   "closes": "2028-09-21T16:00",
+   "posted": "2026-09-23T09:00",
+   "valueText": "Up to £1.5 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/ahrc-ukri-nsf-sbe-lead-agency-applicant-led-mode-grant-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Apply for funding to work with overseas researchers in the Unites States (US). Submit a collaborative research grant application within the remit of AHRC and NSF-SBE. There is no limit on the value of the grant, the value specified within the summary page is an example You must be based at a UK rese"
+  },
+  {
+   "title": "Pushing the frontiers of environmental research (Grant)",
+   "org": "UK Research and Innovation, Natural Environment Research Council",
+   "closes": "2027-09-22T16:00",
+   "posted": "2026-09-23T09:00",
+   "valueText": "Up to £950,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/pushing-the-frontiers-of-environmental-research-grant-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Apply for funding to pursue an adventurous, ambitious curiosity-driven project in environmental research. You must be based at a UK research organisation eligible for Natural Environment Research Council (NERC) funding and in a role that meets the individual eligibility requirements. There is no lim"
+  },
+  {
+   "title": "AHRC Working with Brazilian researchers: Applicant-led mode (Grant)",
+   "org": "UK Research and Innovation, Arts and Humanities Research Council, State of São Paulo Research Foundation",
+   "closes": "2028-09-21T16:00",
+   "posted": "2026-09-23T09:00",
+   "valueText": "Up to £1.5 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/ahrc-working-with-brazilian-researchers-applicant-led-mode-grant-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Apply for funding to work with overseas researchers in the State of São Paulo, Brazil. Submit a collaborative research grant application within the remit of Arts and Humanities Research Council (AHRC) and State of São Paulo Research Foundation (FAPESP). You must be based at a UK research organisatio"
+  },
+  {
+   "title": "AHRC Collaborate with researchers in Luxembourg: applicant-led mode (Grant)",
+   "org": "UK Research and Innovation, Arts and Humanities Research Council",
+   "closes": "2028-09-21T16:00",
+   "posted": "2026-09-23T09:00",
+   "valueText": "Up to £1.5 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/ahrc-collaborate-with-researchers-in-luxembourg-applicant-led-mode-grant-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Apply for funding to work with overseas researchers in Luxembourg. Submit a collaborative research grant application within the remit of AHRC and Fonds National de la Recherche (FNR). You must be based at a UK research organisation eligible for AHRC funding. There is no limit on the value of the gra"
+  },
+  {
+   "title": "Centres of Excellence for Regulatory Science and Innovation (Grant)",
+   "org": "UK Research and Innovation, Medical Research Council",
+   "closes": "2027-01-12T16:00",
+   "posted": "2026-09-22T09:00",
+   "valueText": "Up to £20 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/centres-of-excellence-for-regulatory-science-and-innovation-grant-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Apply for funding to establish a Centre of Excellence for Regulatory Science and Innovation (CERSI) to address strategic regulatory science priorities through sustained programmes of research. You must be based at a UK research organisation eligible for Medical Research Council (MRC) funding."
+  },
+  {
+   "title": "Gambling harms research grants (Grant)",
+   "org": "UK Research and Innovation, Arts and Humanities Research Council, Medical Research Council, Economic and Social Research Council, Biotechnology and Biological Sciences Research Council",
+   "closes": "2026-12-08T16:00",
+   "posted": "2026-09-21T09:00",
+   "valueText": "Up to £2 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/gambling-harms-research-grants-grant-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Apply for funding that deepens understanding or supports solutions for the prevention and treatment of gambling-related harms. To lead an application, you must be based at a research organisation eligible for UKRI funding."
+  },
+  {
+   "title": "Small molecule high throughput screen using AstraZeneca facilities (Grant)",
+   "org": "UK Research and Innovation, Medical Research Council",
+   "closes": "2027-09-08T16:00",
+   "posted": "2026-09-10T09:00",
+   "valueText": "Up to £270,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/small-molecule-high-throughput-screen-using-astrazeneca-facilities-grant-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Apply for funding to run a high throughput screen (HTS) using AstraZeneca’s compound library and screening robots. There are two funding opportunities per year that are open to all targets."
+  },
+  {
+   "title": "UKRI: Integration of AI/HPC with quantum computing (Grant)",
+   "org": "UK Research and Innovation, Engineering and Physical Sciences Research Council, Science and Technology Facilities Council",
+   "closes": "2026-12-08T16:00",
+   "posted": "2026-09-04T09:00",
+   "valueText": "Up to £3.75 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/ukri-integration-of-aihpc-with-quantum-computing-grant-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Apply for funding to deliver collaborative research projects to develop and test integration of quantum computing into high-performance computational workflows, enabling user access and widespread adoption. You must be based at a UK research organisation eligible for EPSRC funding."
+  },
+  {
+   "title": "BBSRC Brazil pump-priming award (FAPPA) (Grant)",
+   "org": "UK Research and Innovation, Biotechnology and Biological Sciences Research Council (BBSRC)",
+   "closes": "2027-07-28T16:00",
+   "posted": "2026-07-29T09:00",
+   "valueText": "Up to £35,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/bbsrc-brazil-pump-priming-award-fappa-grant-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "This award is for BBSRC-funded research groups to pump-prime interactions with FAPESP scientists in Brazil. Applications must be made by a project lead who is currently in receipt of BBSRC research funding. There is no limit on the value of the grant, the value specified within the summary page is a"
+  },
+  {
+   "title": "Youth Jobs Grant",
+   "org": "Department for Work and Pensions",
+   "closes": "2028-11-01T00:00",
+   "posted": "2026-06-30T09:00",
+   "valueText": "Up to £25 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/youth-jobs-grant-2",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "The Youth Jobs Grant is part of the Youth Guarantee and provides financial support to employers to encourage the recruitment of young people who may otherwise find it difficult to enter the labour market. It is intended to complement, not replace, existing recruitment activity. Eligible employers ma"
+  },
+  {
+   "title": "Youth Jobs Grant",
+   "org": "Department for Work and Pensions",
+   "closes": "2028-11-01T00:00",
+   "posted": "2026-06-30T09:00",
+   "valueText": "Up to £25 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/youth-jobs-grant-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "The Youth Jobs Grant is part of the Youth Guarantee and provides financial support to employers to encourage the recruitment of young people who may otherwise find it difficult to enter the labour market. It is intended to complement, not replace, existing recruitment activity. Eligible employers ma"
+  },
+  {
+   "title": "Mathematical Sciences Early Independence Fellowship (Fellowship)",
+   "org": "UK Research and Innovation, Engineering and Physical Sciences Research Council (EPSRC)",
+   "closes": "2027-03-31T16:00",
+   "posted": "2026-05-21T09:00",
+   "valueText": "Up to £1.25 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/mathematical-sciences-early-independence-fellowship-fellowship-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Apply for an early independence fellowship if your research focus is within EPSRC Mathematical Sciences remit. You must have: a PhD evidence of career consolidation and past productivity plans for establishing your own research niche that enables a step-change towards independence"
+  },
+  {
+   "title": "Heritage at Risk Capital Fund",
+   "org": "Historic England",
+   "closes": "2030-04-01T00:00",
+   "posted": "2026-05-20T10:00",
+   "valueText": "Up to £1 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/heritage-at-risk-capital-fund-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "The Heritage at Risk Capital Fund (HARCF) supports the repair and conservation of historic buildings and sites at risk across England. Following the successful first year of the fund, which saw £15 million invested in projects across England, up to £60 million remains available for allocation over t"
+  },
+  {
+   "title": "Places of Worship Renewal Fund",
+   "org": "Historic England",
+   "closes": "2030-04-01T00:00",
+   "posted": "2026-05-20T10:00",
+   "valueText": "Up to £1 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/places-of-worship-renewal-fund-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "The Places of Worship Renewal Fund (PWRF) supports urgent repairs and essential improvements to listed places of worship in England. Grants ranging from £10,000 to £1,000,000 will be awarded for capital works that keep buildings safe, open and in public use. Any listed place of worship in England ca"
+  },
+  {
+   "title": "Heritage Revival Fund",
+   "org": "Architectural Heritage Fund",
+   "closes": "2030-04-01T00:00",
+   "posted": "2026-05-20T10:00",
+   "valueText": "Up to £500,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/heritage-revival-fund-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "The Heritage Revival Fund will help communities across England rescue and repurpose neglected historic buildings. It will do this by supporting community organisations to take ownership of, adapt and reuse the local heritage assets that matter to them, transforming them into thriving spaces that mee"
+  },
+  {
+   "title": "BBSRC standard research grant: applicant-led mode (Grant)",
+   "org": "UK Research and Innovation, Biotechnology and Biological Sciences Research Council",
+   "closes": "2027-04-29T16:00",
+   "posted": "2026-05-01T09:00",
+   "valueText": "Up to £2 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/bbsrc-standard-research-grant-applicant-led-mode-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Apply for funding for a research grant in any area within the remit of the Biotechnology and Biological Sciences Research Council (BBSRC). You must be based at a UK research organisation eligible for BBSRC funding. There is no limit on the value of the grant, the value specified within the summary p"
+  },
+  {
+   "title": "BBSRC new investigator award: applicant-led mode (Grant)",
+   "org": "UK Research and Innovation, Biotechnology and Biological Sciences Research Council",
+   "closes": "2027-04-29T16:00",
+   "posted": "2026-05-01T09:00",
+   "valueText": "Up to £2 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/bbsrc-new-investigator-award-applicant-led-mode-grant-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Apply for funding for a research grant in any area within the remit of the Biotechnology and Biological Sciences Research Council (BBSRC). You must be based at a UK research organisation eligible for BBSRC funding. There is no limit on the value of the grant, the value specified within the summary p"
+  },
+  {
+   "title": "Places grants",
+   "org": "Historic England",
+   "closes": "2027-04-01T00:00",
+   "posted": "2026-04-01T00:00",
+   "valueText": "Up to £1 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/places-grants-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Grants for projects that repair, conserve and care for historic places including buildings, structures, monuments, landscapes and areas."
+  },
+  {
+   "title": "People and Research",
+   "org": "Historic England",
+   "closes": "2027-04-01T00:00",
+   "posted": "2026-04-01T00:00",
+   "valueText": "Up to £300,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/people-and-research-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "The People and Research Scheme offers grants for activities that help people understand and champion the historic environment through, engagement, skills, training, education and heritage project-based posts. It also offers grants for research activities related to the historic environment sector in"
+  },
+  {
+   "title": "UK Global Screen Fund (UKGSF) International Distribution Video Game Release funding",
+   "org": "British Film Institute",
+   "closes": "2029-04-01T00:00",
+   "posted": "2026-04-01T00:00",
+   "valueText": "Up to £50,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/uk-global-screen-fund-international-distribution-video-game-release-funding-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Growing exports and global demand for UK independent narrative video games, enabling them to secure wider and higher profile releases."
+  },
+  {
+   "title": "Spruce Site Assessment",
+   "org": "Forestry Commission",
+   "closes": "2029-04-01T00:00",
+   "posted": "2025-10-01T00:00",
+   "valueText": "Up to £2,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/spruce-site-assessment-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Spruce Site Assessment can help to evaluate costs involved in felling spruce in the proactive spruce removal area and identify funding available to help with the cost."
+  },
+  {
+   "title": "Community Hub Bursaries",
+   "org": "The National Archives",
+   "closes": "2027-07-04T00:00",
+   "posted": "2025-09-15T00:00",
+   "valueText": "Up to £1,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/community-hub-bursaries-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Skills Bursaries provide grants of up to £1,000 for people seeking to grow their expertise in community heritage work. Open to applicants at any stage of their personal or professional journey, these bursaries can be used for training, mentoring, attending workshops, or other professional developmen"
+  },
+  {
+   "title": "Electric Car Grant",
+   "org": "Department for Transport",
+   "closes": "2030-04-01T00:00",
+   "posted": "2025-07-15T00:00",
+   "valueText": "Up to £3,750",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/electric-car-grant-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "The Electric Car Grant will support the industry and drivers by reducing the prices of new, eligible EVs priced at or under £37,000."
+  },
+  {
+   "title": "Heat Network Efficiency Scheme (HNES)",
+   "org": "Department for Energy Security and Net Zero",
+   "closes": "2030-04-01T00:00",
+   "posted": "2025-04-01T00:00",
+   "valueText": "Up to £10 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/heat-network-efficiency-scheme-hnes-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "The Heat Network Efficiency Scheme (HNES) provides funding to public, private and third sector applicants, to support improvements to existing district heating or communal heating projects in England and Wales that are operating sub-optimally and resulting in poor outcomes for customers and operator"
+  },
+  {
+   "title": "Opportunities for the Advanced Research and Invention Agency (ARIA)",
+   "org": "Advanced Research and Invention Agency",
+   "closes": "2028-01-17T00:00",
+   "posted": "2025-01-14T10:00",
+   "valueText": "Up to £10 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/opportunities-for-the-advanced-research-and-invention-agency-aria-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Society’s most important advances have stemmed from those willing to think differently about what might be possible. ARIA is an R&D funding agency built to unlock scientific and technological breakthroughs that benefit everyone. Created by an Act of Parliament, and sponsored by the Department for Sc"
+  },
+  {
+   "title": "Cladding Safety Scheme",
+   "org": "Homes England (England), Department for Levelling up, Housing & Communities (NI)",
+   "closes": "2030-04-01T00:00",
+   "posted": "2023-07-24T00:00",
+   "valueText": "Up to £20 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/cladding-safety-scheme-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "The Cladding Safety Scheme (CSS) will meet the cost of addressing life safety fire risks associated with cladding on residential buildings over 11m in height (11-18m in London)."
+  },
+  {
+   "title": "UK Global Screen Fund International Distribution Festival Launch Support",
+   "org": "British Film Institute",
+   "closes": "2029-04-01T00:00",
+   "posted": "2023-04-01T00:01",
+   "valueText": "Up to £15,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/uk-global-screen-fund-international-distribution-festival-launch-support-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Supporting the festival launch of UK films in order to enhance their promotion, reach and value internationally."
+  },
+  {
+   "title": "UK Global Screen Fund: International Business Development",
+   "org": "British Film Institute",
+   "closes": "2029-04-01T00:00",
+   "posted": "2023-04-01T00:00",
+   "valueText": "Up to £100,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/uk-global-screen-fund-business-development-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Supporting UK screen content businesses across film, TV, animation and interactive narrative video games to enhance their international activities."
+  },
+  {
+   "title": "UK Global Screen Fund: International Co-production",
+   "org": "British Film Institute",
+   "closes": "2029-04-01T00:00",
+   "posted": "2023-04-01T00:00",
+   "valueText": "Up to £300,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/uk-global-screen-fund-co-production-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Supporting UK producers to work as partners on international co-productions and help create new global projects."
+  },
+  {
+   "title": "UK Global Screen Fund: International Distribution (P&A Support)",
+   "org": "British Film Institute",
+   "closes": "2028-04-01T00:00",
+   "posted": "2023-04-01T00:00",
+   "valueText": "Up to £100,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/uk-global-screen-fund-international-distribution-pa-support-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Supporting UK films to reach international audiences."
+  },
+  {
+   "title": "National Highways Lorry Parking Facilities Improvements Scheme",
+   "org": "National Highways",
+   "closes": "2031-04-01T00:00",
+   "posted": "2023-03-06T00:01",
+   "valueText": "Up to £20 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/national-highways-lorry-parking-facilities-improvements-scheme-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "This grant provides lorry parking operators with support to improve HGV driver facilities, including improvements to welfare facilities, driver and site security, and HGV parking amenities and capacity."
+  },
+  {
+   "title": "Business Support for Scotland",
+   "org": "Scottish Government",
+   "closes": "2030-09-30T23:59+00:00",
+   "posted": "2022-09-23T00:01+00:00",
+   "valueText": "Up to Various",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/business-support-for-scotland",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "FindBusinessSupport.gov.scot gives an overview of grants, loans, funding, advice and other support available to businesses in Scotland, offered by over 100 Scottish public sector organisations, conveniently in one place. Information is available for businesses of all sizes and sectors, from start-up"
+  },
+  {
+   "title": "Commissioned Rehabilitative Services General Grant Scheme",
+   "org": "Ministry of Justice",
+   "closes": "2027-03-29T17:00",
+   "posted": "2022-07-22T12:00",
+   "valueText": "Up to £450,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/commissioned-rehabilitative-services-general-grant-scheme-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Commissioned Rehabilitative Services General Grant Scheme for support for people with shared protected characteristics or shared experiences or to promote rehabilitation and desistance to support the aims of Her Majesty’s Prison and Probation Service (HMPPS) to protect the public and reduce reoffend"
+  },
+  {
+   "title": "International Travel Award Scheme for the Biological Sciences (Grant)",
+   "org": "UK Research and Innovation, Biotechnology and Biological Sciences Research Council",
+   "closes": "2028-10-19T16:00",
+   "posted": "2021-10-21T09:00",
+   "valueText": "Up to £3,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/international-travel-award-scheme-for-the-biological-sciences-grant-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Apply for funding to visit international partners to initiate collaborations, prepare joint funding proposals, visit overseas facilities or attend European consortia-building events. Stays may be of up to one month in duration. You must be a current BBSRC-supported researcher to apply for funding. T"
+  },
+  {
+   "title": "Community and Environment Fund (CEF) and Business and Local Economy Fund (BLEF)",
+   "org": "HS2 Ltd",
+   "closes": "2035-03-31T23:59",
+   "posted": "2017-03-08T00:01",
+   "valueText": "Up to £250,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/community-and-environment-fund-cef-and-business-and-local-economy-fund-blef-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "This funding programme provides grants to local communities and economies that are disrupted by the construction of Phase One and Phase 2a of HS2 between London and Crewe."
+  },
+  {
+   "title": "Connect Fund",
+   "org": "Northern Ireland Office",
+   "closes": "2026-12-18T17:00",
+   "posted": "1016-11-02T00:00",
+   "valueText": "Up to £50,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/connect-fund-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "The Connect Fund offers grants from £300 up to £50,000 aiming to support work in sectors directly affecting Northern Ireland communities, encouraging east-west collaboration across the UK, and equipping local groups to tackle challenges and access opportunities shared by communities in Great Britain"
   }
  ]
 }
