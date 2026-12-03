@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sageconsulting.github.io/sitemap.xml
