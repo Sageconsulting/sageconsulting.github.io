@@ -1,0 +1,55 @@
+{
+ "updated": "2026-12-02T23:30:00Z",
+ "items": [
+  {
+   "title": "Connect Fund",
+   "org": "Northern Ireland Office",
+   "closes": "2026-12-18T17:00:00Z",
+   "valueText": "\u00a3300 to \u00a350,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/connect-fund-1",
+   "source": "Find a Grant",
+   "tag": "Grant"
+  },
+  {
+   "title": "Commissioned Rehabilitative Services General Grant Scheme",
+   "org": "Ministry of Justice",
+   "closes": "2027-03-29T17:00:00Z",
+   "valueText": "\u00a38,000 to \u00a3450,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/commissioned-rehabilitative-services-general-grant-scheme-1",
+   "source": "Find a Grant",
+   "tag": "Grant"
+  },
+  {
+   "title": "Community and Environment Fund (CEF) and Business and Local Economy Fund (BLEF)",
+   "org": "HS2 Ltd",
+   "closes": "2035-03-31T23:59:00Z",
+   "valueText": "\u00a31 to \u00a3250,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/community-and-environment-fund-cef-and-business-and-local-economy-fund-blef-1",
+   "source": "Find a Grant",
+   "tag": "Grant"
+  },
+  {
+   "title": "Employability Services Procured Service Arrangement - Phase 5",
+   "org": "South Lanarkshire Council",
+   "closes": "2027-06-03T12:00:00+01:00",
+   "value": {
+    "amount": 4000000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-02T11:59:54Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114044-2026",
+   "source": "Find a Tender",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "Wellbeing Services for Black & Minority Ethnic Women who have Experienced Domestic Abuse",
+   "org": "The City of Edinburgh Council",
+   "closes": "2027-01-14T12:00:00Z",
+   "value": null,
+   "posted": "2026-12-01T16:13:52Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/113760-2026",
+   "source": "Find a Tender",
+   "tag": "Tender (VCSE-relevant)"
+  }
+ ]
+}
