@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-04T06:08:57.477Z",
+ "updated": "2026-12-04T18:07:56.100Z",
  "items": [
+  {
+   "title": "Annual Program Statement (APS) for Fiscal Year 2027",
+   "org": "U.S. Mission to Tunisia",
+   "ref": "PDS-TUNIS-FY2027-01",
+   "closes": "2027-01-08",
+   "closesText": "",
+   "posted": "2026-12-04",
+   "url": "https://www.grants.gov/search-results-detail/364343",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
+   "org": "National Institutes of Health",
+   "ref": "PAR-28-010",
+   "closes": "2029-11-09",
+   "closesText": "",
+   "posted": "2026-12-04",
+   "url": "https://www.grants.gov/search-results-detail/362108",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 Clinical Trial Required)",
+   "org": "National Institutes of Health",
+   "ref": "PAR-28-087",
+   "closes": "2029-11-07",
+   "closesText": "",
+   "posted": "2026-12-04",
+   "url": "https://www.grants.gov/search-results-detail/361522",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-MH-28-100",
+   "closes": "2029-06-26",
+   "closesText": "",
+   "posted": "2026-12-04",
+   "url": "https://www.grants.gov/search-results-detail/361448",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
+   "org": "Environmental Protection Agency",
+   "ref": "EPA-OA-OASES-26-11",
+   "closes": "2027-02-03",
+   "closesText": "",
+   "posted": "2026-12-04",
+   "url": "https://www.grants.gov/search-results-detail/364344",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Recovery and Recycling of Critical Minerals from Waste Materials",
+   "org": "Environmental Protection Agency",
+   "ref": "EPA-OA-OASES-26-12",
+   "closes": "2027-02-03",
+   "closesText": "",
+   "posted": "2026-12-04",
+   "url": "https://www.grants.gov/search-results-detail/364345",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence",
+   "org": "Environmental Protection Agency",
+   "ref": "EPA-OA-OASES-26-13",
+   "closes": "2027-02-03",
+   "closesText": "",
+   "posted": "2026-12-04",
+   "url": "https://www.grants.gov/search-results-detail/364346",
+   "source": "Grants.gov"
+  },
   {
    "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)",
    "org": "National Institutes of Health",
@@ -39,16 +109,6 @@
    "closesText": "Forecast",
    "posted": "2026-12-03",
    "url": "https://www.grants.gov/search-results-detail/364337",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Accelerated Bachelor's to PhD (AccelPhD)",
-   "org": "U.S. National Science Foundation",
-   "ref": "27-503",
-   "closes": "2027-03-03",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/364341",
    "source": "Grants.gov"
   },
   {
@@ -165,20 +225,10 @@
    "title": "Port of Colombo Digitalization Project",
    "org": "Bureau of South and Central Asian Affairs",
    "ref": "DFOP0020022",
-   "closes": "2028-02-01",
+   "closes": "2027-02-01",
    "closesText": "",
    "posted": "2026-12-03",
    "url": "https://www.grants.gov/search-results-detail/364308",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "NASA Innovative Advanced Concepts (NIAC) Phase III",
-   "org": "NASA Headquarters",
-   "ref": "NNH26ZTR001N-27NIAC-A3",
-   "closes": "2027-04-22",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/364332",
    "source": "Grants.gov"
   },
   {
@@ -189,6 +239,26 @@
    "closesText": "",
    "posted": "2026-12-03",
    "url": "https://www.grants.gov/search-results-detail/364340",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Accelerated Bachelor's to PhD (AccelPhD)",
+   "org": "U.S. National Science Foundation",
+   "ref": "27-503",
+   "closes": "2027-03-03",
+   "closesText": "",
+   "posted": "2026-12-03",
+   "url": "https://www.grants.gov/search-results-detail/364341",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "NASA Innovative Advanced Concepts (NIAC) Phase III",
+   "org": "NASA Headquarters",
+   "ref": "NNH26ZTR001N-27NIAC-A3",
+   "closes": "2027-04-22",
+   "closesText": "",
+   "posted": "2026-12-03",
+   "url": "https://www.grants.gov/search-results-detail/364332",
    "source": "Grants.gov"
   },
   {
@@ -529,76 +599,6 @@
    "closesText": "",
    "posted": "2026-11-17",
    "url": "https://www.grants.gov/search-results-detail/364278",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Fiscal Years 2025 and 2026 Congestion Relief Program",
-   "org": "DOT Federal Highway Administration",
-   "ref": "FHWA-CRPP-27-001",
-   "closes": "2026-12-17",
-   "closesText": "",
-   "posted": "2026-11-17",
-   "url": "https://www.grants.gov/search-results-detail/364277",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Evidence-Informed Practices in the Management of Women&rsquo;s Prisons",
-   "org": "National Institute of Corrections",
-   "ref": "27PR30C1",
-   "closes": "2026-12-16",
-   "closesText": "",
-   "posted": "2026-11-17",
-   "url": "https://www.grants.gov/search-results-detail/364276",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Educational Hub for Expanding the Computational Genomics and Data Science Workforce (U24 Clinical Trials Not Allowed)",
-   "org": "National Institutes of Health",
-   "ref": "RFA-HG-28-008",
-   "closes": null,
-   "closesText": "Forecast",
-   "posted": "2026-11-16",
-   "url": "https://www.grants.gov/search-results-detail/364269",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "NIH Research Center Core Grants",
-   "org": "National Institutes of Health",
-   "ref": "PA-28-086",
-   "closes": null,
-   "closesText": "Forecast",
-   "posted": "2026-11-16",
-   "url": "https://www.grants.gov/search-results-detail/364268",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Research Facilities Act Program",
-   "org": "National Institute of Food and Agriculture",
-   "ref": "USDA-NIFA-OP-012541",
-   "closes": "2027-03-15",
-   "closesText": "",
-   "posted": "2026-11-16",
-   "url": "https://www.grants.gov/search-results-detail/364271",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Strengthening U.S. Public Health Infrastructure, Workforce, and Data Systems",
-   "org": "Centers for Disease Control-PHIC",
-   "ref": "CDC-RFA-PW-27-0038",
-   "closes": null,
-   "closesText": "Forecast",
-   "posted": "2026-11-16",
-   "url": "https://www.grants.gov/search-results-detail/364270",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "The State Component of the National Cooperative Geologic Mapping Program",
-   "org": "Geological Survey",
-   "ref": "G27AS00148",
-   "closes": "2027-02-17",
-   "closesText": "",
-   "posted": "2026-11-13",
-   "url": "https://www.grants.gov/search-results-detail/364265",
    "source": "Grants.gov"
   }
  ]

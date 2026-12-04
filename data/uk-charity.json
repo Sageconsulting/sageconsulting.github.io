@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-04T06:08:57.477Z",
+ "updated": "2026-12-04T18:07:56.100Z",
  "items": [
+  {
+   "title": "TD2449 - Concessions Contract for the Operation of Derby City Council Alvaston Park Facilities",
+   "org": "Derby City Council",
+   "closes": "2027-01-11T12:00:00Z",
+   "value": {
+    "amount": 4836665,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-04T14:57:12Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/a88e2d07-2c23-4b0a-b3c5-e020347451dc",
+   "source": "Contracts Finder",
+   "text": "Derby City Council (the Council) is undertaking this procurement to establish a Concessions Contract for the Operation of Derby City Council Alvaston Park Community Building, Sport Courts and Café (the Facilities). The scope of the Contract will include the management of: • The building (which inclu",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "Software - On Premise",
+   "org": "The City of Liverpool College",
+   "closes": "2026-12-05",
+   "value": null,
+   "posted": "2026-12-04T09:49:38Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/114959-2026",
+   "source": "Find a Tender",
+   "text": "Direct award via Vertical Application Solutions framework ref RM6259, Lot 2: Education, Community Health and Social Care Solutions. Services include ProSolution software and related subscriptions. This contract is for 3 years, with the option to extend for an additional 2 x 1 years",
+   "tag": "Tender (VCSE-relevant)"
+  },
   {
    "title": "26100 Smoking Cessation for those with Mental Health Challenges",
    "org": "Cambridgeshire County Council",
@@ -152,76 +177,6 @@
    "url": "https://www.find-tender.service.gov.uk/Notice/113301-2026",
    "source": "Find a Tender",
    "text": "Somerset NHS Foundation Trust is seeking to procure a Mental Health Community Rehabilitation Service to provide flexible, person-centred support for adults with moderate to severe mental health conditions across Somerset.",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
-   "title": "TD2431 - For the Provision of a Domestic Abuse Service",
-   "org": "DERBY CITY COUNCIL",
-   "closes": "2027-01-11T12:00:00Z",
-   "value": {
-    "amount": 2210000,
-    "currency": "GBP"
-   },
-   "posted": "2026-11-27T14:48:12Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/d311c7b6-087f-4e73-86ba-2416fb4cbf86",
-   "source": "Contracts Finder",
-   "text": "Derby City Council is seeking to appoint domestic abuse safe accommodation and support for people experiencing domestic abuse. The Domestic Abuse Safe Accommodation Refuge Service will deliver safe accommodation to people who are fleeing current or recent domestic abuse. Derby City Council are seeki",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
-   "title": "Public Toilet Refurbishment",
-   "org": "Winchcombe Town Council",
-   "closes": "2027-01-20T12:00:00Z",
-   "value": {
-    "amount": 100000,
-    "currency": "GBP"
-   },
-   "posted": "2026-11-27T12:30:38Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/767a7046-1385-4b94-be80-8ceb9214447f",
-   "source": "Contracts Finder",
-   "text": "Tenders are invited for the refurbishment of, public toilets, Back Lane car park, Winchcombe, Gloucestershire, GL54 5PZ. A tender specification and application documents can be obtained by contacting: The Clerk, Winchcombe Town Council, Abbey Fields Community Centre, Back Lane, Winchcombe, GL54 5QH.",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
-   "title": "CA18750 - Marketing Partner Services",
-   "org": "The King's Trust",
-   "closes": "2026-12-22T12:00:00Z",
-   "value": {
-    "amount": 738883,
-    "currency": "GBP"
-   },
-   "posted": "2026-11-27T11:57:09Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/f1d21bc7-48cf-45bc-970e-fba25511fa18",
-   "source": "Contracts Finder",
-   "text": "The King's Trust is seeking a marketing agency to provide services as a partner on a new programme focused on mentoring of young people and engagement of Trusted Adults. To access this competition: Registered: Login to https://suppliers.multiquote.com and view the opportunity CA18750. Not registered",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
-   "title": "Pre Vocational and Vocational Training for People with Mental Health Needs",
-   "org": "CARIDFF AND VALE UNIVERSITY HEALTH BOARD",
-   "closes": "2027-01-04T12:00:00Z",
-   "value": {
-    "amount": 607500,
-    "currency": "GBP"
-   },
-   "posted": "2026-11-27T10:10:45Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/112445-2026",
-   "source": "Find a Tender",
-   "text": "The service will provide a Pre-Vocational and Vocational Mental Health Day Service for people with mental health needs across Cardiff and the Vale of Glamorgan. The service will support recovery, social inclusion and independence through vocational and avocational training, skills development, peer ",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
-   "title": "Design Assistance to prepare specifications for a number of structures projects",
-   "org": "Durham County Council",
-   "closes": "2026-12-16T12:00:00Z",
-   "value": {
-    "amount": 50000,
-    "currency": "GBP"
-   },
-   "posted": "2026-11-27T08:23:26Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/112379-2026",
-   "source": "Find a Tender",
-   "text": "Design Assistance to prepare specifications for a number of structures projects NEPO212 - Support Services for the development of the Built Environment",
    "tag": "Tender (VCSE-relevant)"
   },
   {
