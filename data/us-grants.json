@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-03T17:51:43.944Z",
+ "updated": "2026-12-04T06:08:57.477Z",
  "items": [
+  {
+   "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)",
+   "org": "National Institutes of Health",
+   "ref": "PAR-28-054",
+   "closes": "2029-10-01",
+   "closesText": "",
+   "posted": "2026-12-03",
+   "url": "https://www.grants.gov/search-results-detail/361369",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Characterization and Data Analysis Centers for the Clinical Proteomic Tumor Analysis Consortium (U24 Clinical Trial Not Allowed)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-CA-28-010",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-03",
+   "url": "https://www.grants.gov/search-results-detail/364339",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Translational Centers for the Clinical Proteomic Tumor Analysis Consortium (U01 Clinical Trial Not Allowed)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-CA-28-009",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-03",
+   "url": "https://www.grants.gov/search-results-detail/364338",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Seamless Early-Stage Clinical Drug Development (Phase 1 to 2a) for Novel therapeutic Agents for the Spectrum of Alzheimer's Disease (AD) and AD-related Dementias (ADRD) (UG3/UH3 Clinical Trial Required)",
+   "org": "National Institutes of Health",
+   "ref": "PAR-28-078",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-03",
+   "url": "https://www.grants.gov/search-results-detail/364337",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Accelerated Bachelor's to PhD (AccelPhD)",
+   "org": "U.S. National Science Foundation",
+   "ref": "27-503",
+   "closes": "2027-03-03",
+   "closesText": "",
+   "posted": "2026-12-03",
+   "url": "https://www.grants.gov/search-results-detail/364341",
+   "source": "Grants.gov"
+  },
   {
    "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
    "org": "National Institutes of Health",
@@ -62,13 +112,23 @@
    "source": "Grants.gov"
   },
   {
-   "title": "Research Council of Finland (RCF) &ndash; National Institutes of Health (NIH) Partnership Program (R01 Clinical Trial Optional)",
+   "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Therapeutic Agent Characterization and Preclinical Efficacy Studies (R61/R33 Clinical Trial Not Allowed)",
    "org": "National Institutes of Health",
-   "ref": "PA-28-023",
-   "closes": "2030-03-05",
+   "ref": "PAR-28-053",
+   "closes": "2029-10-01",
    "closesText": "",
    "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/360639",
+   "url": "https://www.grants.gov/search-results-detail/361370",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)",
+   "org": "National Institutes of Health",
+   "ref": "PAR-28-030",
+   "closes": "2029-05-25",
+   "closesText": "",
+   "posted": "2026-12-03",
+   "url": "https://www.grants.gov/search-results-detail/359827",
    "source": "Grants.gov"
   },
   {
@@ -82,23 +142,13 @@
    "source": "Grants.gov"
   },
   {
-   "title": "NASA Innovative Advanced Concepts (NIAC) Phase III",
-   "org": "NASA Headquarters",
-   "ref": "NNH26ZTR001N-27NIAC-A3",
-   "closes": "2027-04-22",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/364332",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)",
+   "title": "Research Council of Finland (RCF) &ndash; National Institutes of Health (NIH) Partnership Program (R01 Clinical Trial Optional)",
    "org": "National Institutes of Health",
-   "ref": "PAR-28-030",
-   "closes": "2029-05-25",
+   "ref": "PA-28-023",
+   "closes": "2030-03-05",
    "closesText": "",
    "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/359827",
+   "url": "https://www.grants.gov/search-results-detail/360639",
    "source": "Grants.gov"
   },
   {
@@ -119,6 +169,46 @@
    "closesText": "",
    "posted": "2026-12-03",
    "url": "https://www.grants.gov/search-results-detail/364308",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "NASA Innovative Advanced Concepts (NIAC) Phase III",
+   "org": "NASA Headquarters",
+   "ref": "NNH26ZTR001N-27NIAC-A3",
+   "closes": "2027-04-22",
+   "closesText": "",
+   "posted": "2026-12-03",
+   "url": "https://www.grants.gov/search-results-detail/364332",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Data Driven Approaches to Crime and Traffic Safety (&ldquo;DDACTS&rdquo;) 2.0",
+   "org": "National Highway Traffic Safety Administration",
+   "ref": "NHTSA-693JJ927R000014-FY27",
+   "closes": "2027-01-07",
+   "closesText": "",
+   "posted": "2026-12-03",
+   "url": "https://www.grants.gov/search-results-detail/364340",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "BJA FY 2026 Bridging Immigration-Related Deficits Experienced Nationwide Program: Memphis Safe Initiative Invitation to Apply (Tennessee Bureau of Investigation)",
+   "org": "Bureau of Justice Assistance",
+   "ref": "O-BJA-2026-172834",
+   "closes": "2026-12-09",
+   "closesText": "",
+   "posted": "2026-12-03",
+   "url": "https://www.grants.gov/search-results-detail/364342",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants",
+   "org": "Administration for Children and Families",
+   "ref": "HHS-2027-ACF-ECD-TH-0003",
+   "closes": "2027-03-05",
+   "closesText": "",
+   "posted": "2026-12-03",
+   "url": "https://www.grants.gov/search-results-detail/363222",
    "source": "Grants.gov"
   },
   {
@@ -302,6 +392,16 @@
    "source": "Grants.gov"
   },
   {
+   "title": "Facilitating Behavior Change Training for Trainers",
+   "org": "National Institute of Corrections",
+   "ref": "27CS30",
+   "closes": "2027-01-19",
+   "closesText": "",
+   "posted": "2026-11-20",
+   "url": "https://www.grants.gov/search-results-detail/364298",
+   "source": "Grants.gov"
+  },
+  {
    "title": "HIV/AIDS Clinical Trials Network Leadership and Operations Centers (UM1 Clinical Trial Required)",
    "org": "National Institutes of Health",
    "ref": "RFA-AI-28-001",
@@ -362,16 +462,6 @@
    "source": "Grants.gov"
   },
   {
-   "title": "Facilitating Behavior Change Training for Trainers",
-   "org": "National Institute of Corrections",
-   "ref": "27CS30",
-   "closes": "2027-01-19",
-   "closesText": "",
-   "posted": "2026-11-20",
-   "url": "https://www.grants.gov/search-results-detail/364298",
-   "source": "Grants.gov"
-  },
-  {
    "title": "Addressing Uncertainties in the Evidence for Health Effects of Lower Air Pollution Exposures",
    "org": "Environmental Protection Agency",
    "ref": "EPA-OA-OASES-26-10",
@@ -402,6 +492,16 @@
    "source": "Grants.gov"
   },
   {
+   "title": "Single Source Competition for Biostatistical and Coordinating Center Renewal of the NIDDK CLEAR Study Consortium (Closed-Loop and Education for Hypoglycemia Awareness Restoration) (U24- Resource-Related Research Project, Cooperative Agreements)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-DK-28-117",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-11-18",
+   "url": "https://www.grants.gov/search-results-detail/364279",
+   "source": "Grants.gov"
+  },
+  {
    "title": "Cooperative Agreement for affiliated Partner with Californian Cooperative Ecosystem Studies Unit",
    "org": "Geological Survey",
    "ref": "G27AS00063",
@@ -419,16 +519,6 @@
    "closesText": "",
    "posted": "2026-11-18",
    "url": "https://www.grants.gov/search-results-detail/364280",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Single Source Competition for Biostatistical and Coordinating Center Renewal of the NIDDK CLEAR Study Consortium (Closed-Loop and Education for Hypoglycemia Awareness Restoration) (U24- Resource-Related Research Project, Cooperative Agreements)",
-   "org": "National Institutes of Health",
-   "ref": "RFA-DK-28-117",
-   "closes": null,
-   "closesText": "Forecast",
-   "posted": "2026-11-18",
-   "url": "https://www.grants.gov/search-results-detail/364279",
    "source": "Grants.gov"
   },
   {
@@ -509,96 +599,6 @@
    "closesText": "",
    "posted": "2026-11-13",
    "url": "https://www.grants.gov/search-results-detail/364265",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Research on Complex Generics",
-   "org": "Food and Drug Administration",
-   "ref": "RFA-FD-27-001",
-   "closes": "2026-12-14",
-   "closesText": "",
-   "posted": "2026-11-13",
-   "url": "https://www.grants.gov/search-results-detail/364267",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Advancing Real-World Effectiveness Evidence for Rapid-Acting Psychotropic Interventional Drugs (RAPIDs) (UM1 Clinical Trial Required)",
-   "org": "National Institutes of Health",
-   "ref": "RFA-MH-27-150",
-   "closes": "2027-06-10",
-   "closesText": "",
-   "posted": "2026-11-12",
-   "url": "https://www.grants.gov/search-results-detail/363875",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "US-Greece &amp; US-UK Artist Exchange, FY 2027",
-   "org": "National Endowment for the Arts",
-   "ref": "NEAPS2604",
-   "closes": "2026-12-14",
-   "closesText": "",
-   "posted": "2026-11-12",
-   "url": "https://www.grants.gov/search-results-detail/364253",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Fiscal Year 2026 Great American Digital Corridors (GADC) Program",
-   "org": "DOT Federal Highway Administration",
-   "ref": "FHWA-GADC-27-001",
-   "closes": "2026-12-28",
-   "closesText": "",
-   "posted": "2026-11-12",
-   "url": "https://www.grants.gov/search-results-detail/364263",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Small Business Innovation Research / Small Business Technology Transfer Phase I, Phase II, Fast-Track Programs: Developing Deep Technologies that Advance U.S. Competitiveness and Security",
-   "org": "U.S. National Science Foundation",
-   "ref": "26-510",
-   "closes": "2027-03-04",
-   "closesText": "",
-   "posted": "2026-11-12",
-   "url": "https://www.grants.gov/search-results-detail/364255",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Social Impact Partnerships to Pay for Results Act Demonstration Projects",
-   "org": "SIPPRA",
-   "ref": "UST-SIPPRA-2027-003",
-   "closes": "2027-04-06",
-   "closesText": "",
-   "posted": "2026-11-12",
-   "url": "https://www.grants.gov/search-results-detail/364003",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "National Services for State Arts Agencies and Regional Arts Organizations",
-   "org": "National Endowment for the Arts",
-   "ref": "NEAPANS26",
-   "closes": "2027-01-14",
-   "closesText": "",
-   "posted": "2026-11-10",
-   "url": "https://www.grants.gov/search-results-detail/364245",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "NASA SPACE TECHNOLOGY GRADUATE RESEARCH OPPORTUNITIES &ndash; FALL 2027 (NSTGRO27)",
-   "org": "NASA Headquarters",
-   "ref": "NNH26ZTR001N-26NSTGRO-B4",
-   "closes": "2027-03-18",
-   "closesText": "",
-   "posted": "2026-11-10",
-   "url": "https://www.grants.gov/search-results-detail/364247",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Drug Development Infrastructure Supporting the Research Community in Medication Repurposing for Substance Use Disorders",
-   "org": "National Institutes of Health",
-   "ref": "RFA-DA-28-009",
-   "closes": null,
-   "closesText": "Forecast",
-   "posted": "2026-11-10",
-   "url": "https://www.grants.gov/search-results-detail/364252",
    "source": "Grants.gov"
   }
  ]
