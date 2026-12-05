@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:07:56.100Z",
+ "updated": "2026-12-05T06:07:29.306Z",
  "items": [
   {
    "title": "Annual Program Statement (APS) for Fiscal Year 2027",
@@ -9,16 +9,6 @@
    "closesText": "",
    "posted": "2026-12-04",
    "url": "https://www.grants.gov/search-results-detail/364343",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
-   "org": "National Institutes of Health",
-   "ref": "PAR-28-010",
-   "closes": "2029-11-09",
-   "closesText": "",
-   "posted": "2026-12-04",
-   "url": "https://www.grants.gov/search-results-detail/362108",
    "source": "Grants.gov"
   },
   {
@@ -32,6 +22,16 @@
    "source": "Grants.gov"
   },
   {
+   "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
+   "org": "National Institutes of Health",
+   "ref": "PAR-28-010",
+   "closes": "2029-11-09",
+   "closesText": "",
+   "posted": "2026-12-04",
+   "url": "https://www.grants.gov/search-results-detail/362108",
+   "source": "Grants.gov"
+  },
+  {
    "title": "BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)",
    "org": "National Institutes of Health",
    "ref": "RFA-MH-28-100",
@@ -39,16 +39,6 @@
    "closesText": "",
    "posted": "2026-12-04",
    "url": "https://www.grants.gov/search-results-detail/361448",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
-   "org": "Environmental Protection Agency",
-   "ref": "EPA-OA-OASES-26-11",
-   "closes": "2027-02-03",
-   "closesText": "",
-   "posted": "2026-12-04",
-   "url": "https://www.grants.gov/search-results-detail/364344",
    "source": "Grants.gov"
   },
   {
@@ -69,6 +59,46 @@
    "closesText": "",
    "posted": "2026-12-04",
    "url": "https://www.grants.gov/search-results-detail/364346",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
+   "org": "Environmental Protection Agency",
+   "ref": "EPA-OA-OASES-26-11",
+   "closes": "2027-02-03",
+   "closesText": "",
+   "posted": "2026-12-04",
+   "url": "https://www.grants.gov/search-results-detail/364344",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
+   "org": "U.S. National Science Foundation",
+   "ref": "27-504",
+   "closes": "2027-02-01",
+   "closesText": "",
+   "posted": "2026-12-04",
+   "url": "https://www.grants.gov/search-results-detail/364347",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "OJJDP FY 2026 Invited to Apply - Regional Children&rsquo;s Advocacy Centers Program",
+   "org": "Office of Juvenile Justice Delinquency Prevention",
+   "ref": "O-OJJDP-2026-172835",
+   "closes": "2026-12-15",
+   "closesText": "",
+   "posted": "2026-12-04",
+   "url": "https://www.grants.gov/search-results-detail/364348",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-ES-27-009",
+   "closes": "2027-02-03",
+   "closesText": "",
+   "posted": "2026-12-04",
+   "url": "https://www.grants.gov/search-results-detail/363861",
    "source": "Grants.gov"
   },
   {
@@ -569,36 +599,6 @@
    "closesText": "Forecast",
    "posted": "2026-11-18",
    "url": "https://www.grants.gov/search-results-detail/364279",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Cooperative Agreement for affiliated Partner with Californian Cooperative Ecosystem Studies Unit",
-   "org": "Geological Survey",
-   "ref": "G27AS00063",
-   "closes": "2026-12-18",
-   "closesText": "",
-   "posted": "2026-11-18",
-   "url": "https://www.grants.gov/search-results-detail/364288",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "ROSES 2025: D.11 U.S. Contributions to Ariel Preparatory Science",
-   "org": "NASA Headquarters",
-   "ref": "NNH25ZDA001N-USCAPS",
-   "closes": "2027-02-18",
-   "closesText": "",
-   "posted": "2026-11-18",
-   "url": "https://www.grants.gov/search-results-detail/364280",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "WATER RESOURCES RESEARCH ACT PROGRAM ANNUAL BASE GRANTS",
-   "org": "Geological Survey",
-   "ref": "G27AS00170",
-   "closes": "2026-12-30",
-   "closesText": "",
-   "posted": "2026-11-17",
-   "url": "https://www.grants.gov/search-results-detail/364278",
    "source": "Grants.gov"
   }
  ]
