@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-06T17:53:25.577Z",
+ "updated": "2026-12-07T06:24:40.178Z",
  "items": [
+  {
+   "title": "Janitorial Service - Santa Fe, New Mexico",
+   "ref": "70FB8027Q00000006",
+   "org": "HOMELAND SECURITY, DEPARTMENT OF · FEDERAL EMERGENCY MANAGEMENT AGENCY",
+   "closes": "2026-12-09T15:00:00.000Z",
+   "posted": "2026-12-06T22:12:15.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/d0a007d329f44796b24b798aa6563c4b/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "J091--Aboveground Fuel Tank Inspection Services - Kansas City VAMC",
+   "ref": "36C25527Q0047",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2026-12-11T19:00:00.000Z",
+   "posted": "2026-12-06T20:23:06.000Z",
+   "tag": "Solicitation",
+   "url": "https://sam.gov/workspace/contract/opp/23aae98a7e5f46c0829b8157af1ffb8f/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "REPLACEMENT OF HVAC UNITS FOR B606, CFAC",
+   "ref": "N40084-27-Q-4004",
+   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
+   "closes": "2026-12-22T05:00:00.000Z",
+   "posted": "2026-12-06T19:30:03.000Z",
+   "tag": "Solicitation · No Set aside used",
+   "url": "https://sam.gov/workspace/contract/opp/0108d2b54266485a8e339159d389e685/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Asbestos and Lead Management Services",
+   "ref": "75N99027R00007",
+   "org": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF · NATIONAL INSTITUTES OF HEALTH",
+   "closes": "2027-01-06T21:30:00.000Z",
+   "posted": "2026-12-06T08:38:04.000Z",
+   "tag": "Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/6c3b43d9ceac410fa49f64f6e6134136/view",
+   "source": "SAM.gov"
+  },
   {
    "title": "Janitorial Service - Santa Fe, New Mexico",
    "ref": "70FB8027Q00000006",
@@ -959,46 +999,6 @@
    "posted": "2026-12-04T10:18:38.000Z",
    "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
    "url": "https://sam.gov/workspace/contract/opp/b70c505fbeaa4b809abbbdb61964ca8d/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Endo Air Compressor Replacement (VA-27-00018834)",
-   "ref": "36C25627Q0191",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-09T21:00:00.000Z",
-   "posted": "2026-12-04T10:15:04.000Z",
-   "tag": "Sources Sought",
-   "url": "https://sam.gov/workspace/contract/opp/8fa74e211a3649629258554e43dfe9b2/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "N043--564-27-1-560-0188 Endo Air Compressor Replacement (VA-27-00018834) 36C256-27-AP-1438 POC: Tammie Chaney - Sources Sought 30 day requirement",
-   "ref": "36C25627Q0191",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-09T21:00:00.000Z",
-   "posted": "2026-12-04T10:12:27.000Z",
-   "tag": "Sources Sought",
-   "url": "https://sam.gov/workspace/contract/opp/c2910e3dd8d74c9c97b14a3e530ca0e5/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Catered Meals Subsistence Support BPA (IL-ARNG)",
-   "ref": "W91SMC27Q9000",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2026-12-21T20:00:00.000Z",
-   "posted": "2026-12-04T10:11:15.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/10d32a712b884b3dbf5f7dbe02899e78/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Joint Base McGuire-Dix-Lakehurst, NJ Barracks",
-   "ref": "W912QR27JBMDL",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2026-12-18T22:00:00.000Z",
-   "posted": "2026-12-04T10:09:47.000Z",
-   "tag": "Sources Sought",
-   "url": "https://sam.gov/workspace/contract/opp/c6242064401c41dab97138b0f2efdb88/view",
    "source": "SAM.gov"
   }
  ]
