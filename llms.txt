@@ -1,0 +1,26 @@
+# S.A.G.E Consulting
+
+> Wise bids. Winning proposals. S.A.G.E Consulting is a proposal, tender and grant writing consultancy for organisations in the United States and the United Kingdom, founded by Ameerah Balogun.
+
+S.A.G.E stands for Strategy, Accuracy, Growth and Excellence. We help small businesses, startups, charities and nonprofits win public contracts and grant funding, and the website lists live contract and grant opportunities from official US and UK sources, updated twice a day.
+
+## Services
+- [US Government Contracts](https://sageconsulting.github.io/us-government-contracts.html): proposals, capability statements and SAM.gov readiness for small contractors
+- [US Grant Writing](https://sageconsulting.github.io/us-grant-writing.html): federal, foundation and corporate grant proposals
+- [UK Tenders](https://sageconsulting.github.io/uk-tenders.html): tender search, questionnaires, method statements and social value
+- [UK Charity & Grants](https://sageconsulting.github.io/uk-charity-grants.html): trust, foundation, lottery and government grant applications
+- [All services](https://sageconsulting.github.io/services.html): including capability statements, business plans, proposal design and opportunity research
+
+## More
+- [Proposal samples](https://sageconsulting.github.io/samples.html)
+- [About S.A.G.E and the team](https://sageconsulting.github.io/about.html)
+- [Clients and reviews](https://sageconsulting.github.io/clients.html)
+- [Blog](https://sageconsulting.github.io/blog.html)
+- [Contact and free fit check](https://sageconsulting.github.io/contact.html)
+
+## Contact
+- Email: sagefreelanceconsulting@gmail.com
+- Phone: UK +44 7456 062311 · US +1 (765) 290-4778 · Nigeria +234 915 842 5246
+- LinkedIn: https://www.linkedin.com/company/s-a-g-e-consulting/
+- Upwork: https://www.upwork.com/freelancers/~016094a1c273938b0f
+- Fiverr: https://www.fiverr.com/ameerahba
