@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-08T06:08:57.297Z",
+ "updated": "2026-12-08T17:59:51.206Z",
  "items": [
+  {
+   "title": "Cooperative Program for Modeling Clinical Transplantation (CPMCT) (U01 Clinical Trial Not Allowed)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-AI-28-030",
+   "closes": "2027-03-08",
+   "closesText": "",
+   "posted": "2026-12-08",
+   "url": "https://www.grants.gov/search-results-detail/361831",
+   "source": "Grants.gov"
+  },
   {
    "title": "BRAIN Initiative: Brain Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)",
    "org": "National Institutes of Health",
@@ -152,16 +162,6 @@
    "source": "Grants.gov"
   },
   {
-   "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)",
-   "org": "National Institutes of Health",
-   "ref": "RFA-AA-28-007",
-   "closes": "2027-02-10",
-   "closesText": "",
-   "posted": "2026-12-07",
-   "url": "https://www.grants.gov/search-results-detail/358827",
-   "source": "Grants.gov"
-  },
-  {
    "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia Research Resource (U24 Clinical Trial Optional)",
    "org": "National Institutes of Health",
    "ref": "RFA-AA-28-006",
@@ -169,6 +169,16 @@
    "closesText": "",
    "posted": "2026-12-07",
    "url": "https://www.grants.gov/search-results-detail/358826",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Integrative Neuroscience Initiative on Alcoholism (INIA) Consortia (U01 Clinical Trial Optional)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-AA-28-007",
+   "closes": "2027-02-10",
+   "closesText": "",
+   "posted": "2026-12-07",
+   "url": "https://www.grants.gov/search-results-detail/358827",
    "source": "Grants.gov"
   },
   {
@@ -242,16 +252,6 @@
    "source": "Grants.gov"
   },
   {
-   "title": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
-   "org": "U.S. National Science Foundation",
-   "ref": "27-504",
-   "closes": "2027-02-01",
-   "closesText": "",
-   "posted": "2026-12-04",
-   "url": "https://www.grants.gov/search-results-detail/364347",
-   "source": "Grants.gov"
-  },
-  {
    "title": "OJJDP FY 2026 Invited to Apply - Regional Children&rsquo;s Advocacy Centers Program",
    "org": "Office of Juvenile Justice Delinquency Prevention",
    "ref": "O-OJJDP-2026-172835",
@@ -269,6 +269,16 @@
    "closesText": "",
    "posted": "2026-12-04",
    "url": "https://www.grants.gov/search-results-detail/363861",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
+   "org": "U.S. National Science Foundation",
+   "ref": "27-504",
+   "closes": "2027-02-01",
+   "closesText": "",
+   "posted": "2026-12-04",
+   "url": "https://www.grants.gov/search-results-detail/364347",
    "source": "Grants.gov"
   },
   {
@@ -589,16 +599,6 @@
    "closesText": "Forecast",
    "posted": "2026-11-25",
    "url": "https://www.grants.gov/search-results-detail/364311",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Media Projects",
-   "org": "National Endowment for the Humanities",
-   "ref": "20270505-TD-TR",
-   "closes": null,
-   "closesText": "Forecast",
-   "posted": "2026-11-25",
-   "url": "https://www.grants.gov/search-results-detail/364309",
    "source": "Grants.gov"
   }
  ]
