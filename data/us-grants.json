@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:10:12.469Z",
+ "updated": "2026-12-08T06:08:57.297Z",
  "items": [
   {
    "title": "BRAIN Initiative: Brain Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed)",
@@ -39,6 +39,46 @@
    "closesText": "",
    "posted": "2026-12-07",
    "url": "https://www.grants.gov/search-results-detail/362276",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-DK-28-112",
+   "closes": "2030-05-30",
+   "closesText": "",
+   "posted": "2026-12-07",
+   "url": "https://www.grants.gov/search-results-detail/363052",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "HEAL Initiative: Pain Management Effectiveness Research Network: Clinical Trial Planning and Implementation Cooperative Agreement (UG3/UH3 Clinical Trial Required)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-NS-28-017",
+   "closes": "2028-09-28",
+   "closesText": "",
+   "posted": "2026-12-07",
+   "url": "https://www.grants.gov/search-results-detail/360385",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Clinical Data, Safety, and Statistical Centers (CDSSC) (UM1 Clinical Trial Not Allowed)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-AI-28-006",
+   "closes": "2027-06-17",
+   "closesText": "",
+   "posted": "2026-12-07",
+   "url": "https://www.grants.gov/search-results-detail/362957",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "OJJDP FY 2026 Invited to Apply - Children's Advocacy Centers National Subgrants Program",
+   "org": "Office of Juvenile Justice Delinquency Prevention",
+   "ref": "O-OJJDP-2026-172836",
+   "closes": "2026-12-16",
+   "closesText": "",
+   "posted": "2026-12-07",
+   "url": "https://www.grants.gov/search-results-detail/364352",
    "source": "Grants.gov"
   },
   {
@@ -89,6 +129,16 @@
    "closesText": "",
    "posted": "2026-12-07",
    "url": "https://www.grants.gov/search-results-detail/361452",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Exposomic Contributions to ADRD Pathology and Resilience (R61/R33 Clinical Trial Not Allowed)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-NS-28-018",
+   "closes": "2027-10-21",
+   "closesText": "",
+   "posted": "2026-12-07",
+   "url": "https://www.grants.gov/search-results-detail/361451",
    "source": "Grants.gov"
   },
   {
@@ -549,56 +599,6 @@
    "closesText": "Forecast",
    "posted": "2026-11-25",
    "url": "https://www.grants.gov/search-results-detail/364309",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "U.S. Mission to the Kingdom of Bahrain Annual Program Statement (Public Diplomacy Small Grants Program)",
-   "org": "U.S. Mission to Bahrain",
-   "ref": "DOS-MANAMA-PD-2027-001",
-   "closes": "2027-08-15",
-   "closesText": "",
-   "posted": "2026-11-25",
-   "url": "https://www.grants.gov/search-results-detail/364307",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "NEA Jazz Masters Tribute Concert and Related Events, FY 2027",
-   "org": "National Endowment for the Arts",
-   "ref": "NEAPS2605",
-   "closes": "2027-01-14",
-   "closesText": "",
-   "posted": "2026-11-24",
-   "url": "https://www.grants.gov/search-results-detail/364303",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Cooperative Agreement for affiliated Partner with Rocky Mountain Cooperative Ecosystem Studies Unit",
-   "org": "Geological Survey",
-   "ref": "G27AS00041",
-   "closes": "2027-01-08",
-   "closesText": "",
-   "posted": "2026-11-24",
-   "url": "https://www.grants.gov/search-results-detail/364305",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "ROSES 2025: E.3 Space Biology: Research Studies",
-   "org": "NASA Headquarters",
-   "ref": "NNH25ZDA001N-SBR",
-   "closes": "2027-03-19",
-   "closesText": "",
-   "posted": "2026-11-24",
-   "url": "https://www.grants.gov/search-results-detail/364304",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "ROSES 2025: B.9 Heliophysics Flight Opportunities in Research and Technology",
-   "org": "NASA Headquarters",
-   "ref": "NNH25ZDA001N-HFORT",
-   "closes": "2027-06-25",
-   "closesText": "",
-   "posted": "2026-11-23",
-   "url": "https://www.grants.gov/search-results-detail/364302",
    "source": "Grants.gov"
   }
  ]
