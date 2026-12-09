@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-09T06:49:05.019Z",
+ "updated": "2026-12-09T18:27:15.157Z",
  "items": [
-  {
-   "title": "Janitorial Service - Santa Fe, New Mexico",
-   "ref": "70FB8027Q00000006",
-   "org": "HOMELAND SECURITY, DEPARTMENT OF · FEDERAL EMERGENCY MANAGEMENT AGENCY",
-   "closes": "2026-12-09T15:00:00.000Z",
-   "posted": "2026-12-08T23:15:03.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/4ec548670ed64594bb21f4db55a1345d/view",
-   "source": "SAM.gov"
-  },
   {
    "title": "Sources Sought - Mold Remediation",
    "ref": "FA524027REMEDIATION",
@@ -999,6 +989,16 @@
    "posted": "2026-12-08T11:08:48.000Z",
    "tag": "Combined Synopsis/Solicitation · Indian Small Business Economic Enterprise",
    "url": "https://sam.gov/workspace/contract/opp/8b7df854e5b9421d945f945acec201ea/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Northwest Joint Regional Correctional Facility FFS",
+   "ref": "W5168W-27-R-A020",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2027-01-08T18:01:00.000Z",
+   "posted": "2026-12-08T11:06:40.000Z",
+   "tag": "Solicitation",
+   "url": "https://sam.gov/workspace/contract/opp/7fd1335088ea4eaa9d8f51e948c3a124/view",
    "source": "SAM.gov"
   }
  ]

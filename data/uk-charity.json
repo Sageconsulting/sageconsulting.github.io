@@ -1,15 +1,43 @@
 {
- "updated": "2026-12-09T06:49:05.019Z",
+ "updated": "2026-12-09T18:27:15.157Z",
  "items": [
   {
-   "title": "Teledermatology, Advice & Guidance & eTriage Services",
-   "org": "University Hospitals of Leicester NHS Trust",
-   "closes": "2027-01-20T12:00:00Z",
-   "value": null,
-   "posted": "2026-12-08T14:25:40Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/116145-2026",
+   "title": "Stop Smoking Service",
+   "org": "London Borough of Ealing Council",
+   "closes": "2027-01-15T14:00:00Z",
+   "value": {
+    "amount": 3625000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-09T14:49:26Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116676-2026",
    "source": "Find a Tender",
-   "text": "Contract for the provision of Teledermatology, Advice & Guidance and eTriage services for University Hospitals of Leicester NHS Trust's Dermatology department.",
+   "text": "The Council is looking for a suitably qualified lead organisation to provide a Universal Stop Smoking Service and will support Ealing’s Tobacco Control Strategy. This will include stop smoking support, including specialist and behavioural support, pharmacotherapy, youth vaping prevention and cessati",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "P87- Project Fusion: Assessment Platforms",
+   "org": "NCFE",
+   "closes": "2027-01-08T12:00:00Z",
+   "value": null,
+   "posted": "2026-12-09T12:46:23Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/8b81adf1-6112-401f-b571-dd778b0854b7",
+   "source": "Contracts Finder",
+   "text": "NCFE is a leading educational charity and awarding organisation, providing vocational and technical qualifications and assessment services across the UK. We are undertaking Project Fusion, a major business and technology transformation programme to support the delivery of our future awarding and ass",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "Healthier Minds Wellbeing Service",
+   "org": "East Renfrewshire Council",
+   "closes": "2027-01-14T12:00:00Z",
+   "value": {
+    "amount": 900000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-09T10:28:19Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116445-2026",
+   "source": "Find a Tender",
+   "text": "East Renfrewshire Council on behalf of the Health & Social Care Partnership is inviting tenders, from suitably qualified providers for the Provision of a Healthier Minds Wellbeing Service. East Renfrewshire Council, on behalf of the Health and Social Care Partnership, are commissioning a refreshed s",
    "tag": "Tender (VCSE-relevant)"
   },
   {
@@ -20,10 +48,21 @@
     "amount": 241000,
     "currency": "GBP"
    },
-   "posted": "2026-12-08T13:21:48Z",
+   "posted": "2026-12-09T09:40:56Z",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/1bd97557-910c-4d2c-ac0e-d6a970960597",
    "source": "Contracts Finder",
    "text": "Youth Futures Foundation, the national What Works Centre for youth employment, is seeking an experienced partner to design and build a model of the number of young people aged 16-24 in England who are not in education, employment or training (NEET). The model will be used mainly to compare policy sc",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "Teledermatology, Advice & Guidance & eTriage Services",
+   "org": "University Hospitals of Leicester NHS Trust",
+   "closes": "2027-01-20T12:00:00Z",
+   "value": null,
+   "posted": "2026-12-08T14:25:40Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/116145-2026",
+   "source": "Find a Tender",
+   "text": "Contract for the provision of Teledermatology, Advice & Guidance and eTriage services for University Hospitals of Leicester NHS Trust's Dermatology department.",
    "tag": "Tender (VCSE-relevant)"
   },
   {
