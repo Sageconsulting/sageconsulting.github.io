@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-10T06:54:30.008Z",
+ "updated": "2026-12-10T18:35:00.275Z",
  "items": [
+  {
+   "title": "NEET Model Design and Build: a model of young people not in education, employment or training, to project NEET rates and test the impact of policies, including effects at different geographies.",
+   "org": "YOUTH FUTURES FOUNDATION LIMITED",
+   "closes": "2027-01-18T12:00:00Z",
+   "value": {
+    "amount": 241000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-10T08:28:00Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/1bd97557-910c-4d2c-ac0e-d6a970960597",
+   "source": "Contracts Finder",
+   "text": "Youth Futures Foundation, the national What Works Centre for youth employment, is seeking an experienced partner to design and build a model of the number of young people aged 16-24 in England who are not in education, employment or training (NEET). The model will be used mainly to compare policy sc",
+   "tag": "Tender (VCSE-relevant)"
+  },
   {
    "title": "Stop Smoking Service",
    "org": "London Borough of Ealing Council",
@@ -38,20 +52,6 @@
    "url": "https://www.find-tender.service.gov.uk/Notice/116445-2026",
    "source": "Find a Tender",
    "text": "East Renfrewshire Council on behalf of the Health & Social Care Partnership is inviting tenders, from suitably qualified providers for the Provision of a Healthier Minds Wellbeing Service. East Renfrewshire Council, on behalf of the Health and Social Care Partnership, are commissioning a refreshed s",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
-   "title": "NEET Model Design and Build: a model of young people not in education, employment or training, to project NEET rates and test the impact of policies, including effects at different geographies.",
-   "org": "YOUTH FUTURES FOUNDATION LIMITED",
-   "closes": "2027-01-18T12:00:00Z",
-   "value": {
-    "amount": 241000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-09T09:40:56Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/1bd97557-910c-4d2c-ac0e-d6a970960597",
-   "source": "Contracts Finder",
-   "text": "Youth Futures Foundation, the national What Works Centre for youth employment, is seeking an experienced partner to design and build a model of the number of young people aged 16-24 in England who are not in education, employment or training (NEET). The model will be used mainly to compare policy sc",
    "tag": "Tender (VCSE-relevant)"
   },
   {
@@ -119,82 +119,15 @@
    "tag": "Tender (VCSE-relevant)"
   },
   {
-   "title": "26100 Smoking Cessation for those with Mental Health Challenges",
-   "org": "Cambridgeshire County Council",
-   "closes": "2027-01-11T12:00:00Z",
-   "value": {
-    "amount": 390000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-03T16:04:07Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/114820-2026",
-   "source": "Find a Tender",
-   "text": "The existing specialist stop smoking service for people with mental health challenges was established to address smoking-related inequalities amongst people experiencing mental ill health, including people with severe mental illness, who are significantly more likely to smoke than the general popula",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
-   "title": "26099 Smoking Cessation for Fenland Homelessness",
-   "org": "Cambridgeshire County Council",
-   "closes": "2027-01-11T12:00:00Z",
-   "value": {
-    "amount": 375000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-03T14:53:49Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/114746-2026",
-   "source": "Find a Tender",
-   "text": "The service aims to reduce smoking-related health inequalities amongst people experiencing homelessness and other socially excluded groups in Fenland by providing accessible, effective and targeted tobacco dependence treatment that reaches those most at risk of smoking-related harm.",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
-   "title": "Healthy Lives Dynamic Purchasing Vehicle - Category 3 Round 16 - Onboarding",
-   "org": "London Borough of Newham",
-   "closes": "2027-01-13T12:00:00Z",
-   "value": null,
-   "posted": "2026-12-03T12:04:37Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/114584-2026",
-   "source": "Find a Tender",
-   "text": "This is an opening of the Onboarding Round 16 for Category 3 - Community projects for health and wellbeing Rounds will open and close throughout the lifetime of the Healthy Lives Dynamic Purchasing Vehicle at the Authorities discretion. The initial \"Round\" for this Healthy Lives Dynamic Purchasing V",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
-   "title": "Dorset Community Ophthalmology Service",
-   "org": "NHS Dorset Integrated Care Board",
-   "closes": "2027-01-12T17:00:00Z",
-   "value": {
-    "amount": 6300000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-03T11:56:08Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/114574-2026",
-   "source": "Find a Tender",
-   "text": "NHS Dorset is seeking a Prime Provider to deliver a Community Ophthalmology Service to the population of Dorset The expected service commencement date is 01 April 2027 for a two year initial term with an extension option of 12 months.",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
-   "title": "Transitional Surge Beds Services",
-   "org": "Lincolnshire Community Health Services NHS Trust",
-   "closes": "2026-12-31T12:00:00Z",
-   "value": null,
-   "posted": "2026-12-03T11:19:28Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/02fa41e6-2df5-44d4-a12d-9204e822ea83",
-   "source": "Contracts Finder",
-   "text": "Lincolnshire Community Health Services NHS Trust (LCHS) is seeking suitably qualified providers to deliver Transitional Surge Bed Services to support timely hospital discharge, improve patient flow and provide short-term care for patients who no longer require acute hospital treatment. The service w",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
-   "title": "Fostering & Continuing Care Services for Children and Young People",
-   "org": "West Dunbartonshire Council",
-   "closes": "2027-02-25T12:00:00Z",
-   "value": {
-    "amount": 25200000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-03T09:33:33Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/114434-2026",
-   "source": "Find a Tender",
-   "text": "West Dunbartonshire Council is committed to Keeping the Promise for children and young people and improving outcomes for those with care experience. The Council intends to establish a framework for Fostering and Continuing Care Services for Children and Young People. The service specification has be",
-   "tag": "Tender (VCSE-relevant)"
+   "title": "UK Space Agency & Space Florida - Space Innovation Partnership",
+   "org": "Department for Business, Innovation, Science & Trade",
+   "closes": "2027-01-11T15:00",
+   "posted": "2026-09-29T00:00",
+   "valueText": "Up to £75,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/uk-space-agency--space-florida-space-innovation-partnership-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "The goal of the Space Florida – UK Space Agency Space Innovation Partnership is to promote joint R&D collaboration amongst companies in the State of Florida and the United Kingdom. The partnership builds on the longstanding UK-US relationship, translating our shared commitment to innovation and econ"
   },
   {
    "title": "AHRC Curiosity Award: applicant-led mode (Grant)",

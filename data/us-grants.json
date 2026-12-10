@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-10T06:54:30.008Z",
+ "updated": "2026-12-10T18:35:00.275Z",
  "items": [
+  {
+   "title": "NEA Grants for Arts Projects 1, FY 2028",
+   "org": "National Endowment for the Arts",
+   "ref": "2027NEA01GAP1",
+   "closes": "2027-02-11",
+   "closesText": "",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/364363",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "NEA Research Labs, FY 2028",
+   "org": "National Endowment for the Arts",
+   "ref": "2027NEA01RESEARCHLABS",
+   "closes": "2027-03-29",
+   "closesText": "",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/364365",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "NEA Research Grants in the Arts, FY 2028",
+   "org": "National Endowment for the Arts",
+   "ref": "2027NEA01RESEARCHGRANTS",
+   "closes": "2027-03-29",
+   "closesText": "",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/364364",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Consortium for Advancing Healthy Aging Interventions",
+   "org": "National Institutes of Health",
+   "ref": "RFA-AG-28-004",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/364366",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Consortium for Advancing Healthy Aging Interventions &ndash; Coordination Center",
+   "org": "National Institutes of Health",
+   "ref": "RFA-AG-28-005",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/364367",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Field Initiated Projects Program (Development)",
+   "org": "Administration for Community Living",
+   "ref": "HHS-2027-ACL-NIDILRR-IFDV-0304",
+   "closes": "2027-02-08",
+   "closesText": "",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/363971",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Field Initiated Projects Program (Research)",
+   "org": "Administration for Community Living",
+   "ref": "HHS-2027-ACL-NIDILRR-IFRE-0303",
+   "closes": "2027-02-08",
+   "closesText": "",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/363972",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "High-Priority Research in Tobacco Regulatory Science (R01 Clinical Trial Optional)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-OD-27-007",
+   "closes": "2028-02-11",
+   "closesText": "",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/360546",
+   "source": "Grants.gov"
+  },
   {
    "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
    "org": "Health Resources and Services Administration",
@@ -302,16 +382,6 @@
    "source": "Grants.gov"
   },
   {
-   "title": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence",
-   "org": "Environmental Protection Agency",
-   "ref": "EPA-OA-OASES-26-13",
-   "closes": "2027-02-03",
-   "closesText": "",
-   "posted": "2026-12-04",
-   "url": "https://www.grants.gov/search-results-detail/364346",
-   "source": "Grants.gov"
-  },
-  {
    "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
    "org": "Environmental Protection Agency",
    "ref": "EPA-OA-OASES-26-11",
@@ -339,6 +409,16 @@
    "closesText": "",
    "posted": "2026-12-04",
    "url": "https://www.grants.gov/search-results-detail/364347",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence",
+   "org": "Environmental Protection Agency",
+   "ref": "EPA-OA-OASES-26-13",
+   "closes": "2027-02-03",
+   "closesText": "",
+   "posted": "2026-12-04",
+   "url": "https://www.grants.gov/search-results-detail/364346",
    "source": "Grants.gov"
   },
   {
@@ -519,86 +599,6 @@
    "closesText": "",
    "posted": "2026-12-03",
    "url": "https://www.grants.gov/search-results-detail/364341",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "NASA Innovative Advanced Concepts (NIAC) Phase III",
-   "org": "NASA Headquarters",
-   "ref": "NNH26ZTR001N-27NIAC-A3",
-   "closes": "2027-04-22",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/364332",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants",
-   "org": "Administration for Children and Families",
-   "ref": "HHS-2027-ACF-ECD-TH-0003",
-   "closes": "2027-03-05",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/363222",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Single Source: Coordinating Center (CC) for the Small Cell Lung Cancer (SCLC) Consortium (U24 Clinical Trial Not Allowed)",
-   "org": "National Institutes of Health",
-   "ref": "PAR-28-032",
-   "closes": "2027-01-25",
-   "closesText": "",
-   "posted": "2026-12-02",
-   "url": "https://www.grants.gov/search-results-detail/361606",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "FSIS FERN Cooperative Agreement Program - Proficiency Testing",
-   "org": "Food Safety Inspection Service",
-   "ref": "12022026",
-   "closes": "2027-01-22",
-   "closesText": "",
-   "posted": "2026-12-02",
-   "url": "https://www.grants.gov/search-results-detail/364329",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "OJP FY 2026 Invited to Apply Kayla Hamilton Grant Program",
-   "org": "Office for Victims of Crime",
-   "ref": "O-OVC-2026-172830",
-   "closes": "2027-01-07",
-   "closesText": "",
-   "posted": "2026-12-01",
-   "url": "https://www.grants.gov/search-results-detail/364328",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-   "org": "Health Resources and Services Administration",
-   "ref": "HRSA-27-006",
-   "closes": "2026-12-30",
-   "closesText": "",
-   "posted": "2026-11-30",
-   "url": "https://www.grants.gov/search-results-detail/363419",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "FY 2027 National Infrastructure Investments",
-   "org": "Office of the Secretary - Policy",
-   "ref": "DOT-OST-27-A933-001",
-   "closes": "2027-02-28",
-   "closesText": "",
-   "posted": "2026-11-30",
-   "url": "https://www.grants.gov/search-results-detail/364322",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-   "org": "Health Resources and Services Administration",
-   "ref": "HRSA-27-007",
-   "closes": "2026-12-30",
-   "closesText": "",
-   "posted": "2026-11-30",
-   "url": "https://www.grants.gov/search-results-detail/363420",
    "source": "Grants.gov"
   }
  ]
