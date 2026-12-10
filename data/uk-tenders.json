@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-09T18:27:15.157Z",
+ "updated": "2026-12-10T06:54:30.008Z",
  "items": [
+  {
+   "title": "Reprocurement - ServiceNow Licenses",
+   "org": "Food Standards Agency",
+   "closes": "2026-12-21T15:00:00Z",
+   "value": {
+    "amount": 250000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-09T19:43:06Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/8f269bb8-42ce-42f2-be2a-d5359e917cde",
+   "source": "Contracts Finder",
+   "text": "provision of ServiceNow reseller services, comprising ServiceNow software subscription licences and associated licence management services Additional information: To express interest and participate in the tender, please register and apply via Atamis e-sourcing portal https://health-family.force.com"
+  },
   {
    "title": "Survey Data Processing",
    "org": "Ferrovial BAM Rail Systems",
