@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-10T18:35:00.275Z",
+ "updated": "2026-12-11T06:45:32.677Z",
  "items": [
+  {
+   "title": "High-Priority Research in Tobacco Regulatory Science (R01 Clinical Trial Optional)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-OD-27-007",
+   "closes": "2028-02-11",
+   "closesText": "",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/360546",
+   "source": "Grants.gov"
+  },
   {
    "title": "NEA Grants for Arts Projects 1, FY 2028",
    "org": "National Endowment for the Arts",
@@ -32,6 +42,26 @@
    "source": "Grants.gov"
   },
   {
+   "title": "Field Initiated Projects Program (Research)",
+   "org": "Administration for Community Living",
+   "ref": "HHS-2027-ACL-NIDILRR-IFRE-0303",
+   "closes": "2027-02-08",
+   "closesText": "",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/363972",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Field Initiated Projects Program (Development)",
+   "org": "Administration for Community Living",
+   "ref": "HHS-2027-ACL-NIDILRR-IFDV-0304",
+   "closes": "2027-02-08",
+   "closesText": "",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/363971",
+   "source": "Grants.gov"
+  },
+  {
    "title": "Consortium for Advancing Healthy Aging Interventions",
    "org": "National Institutes of Health",
    "ref": "RFA-AG-28-004",
@@ -52,33 +82,73 @@
    "source": "Grants.gov"
   },
   {
-   "title": "Field Initiated Projects Program (Development)",
-   "org": "Administration for Community Living",
-   "ref": "HHS-2027-ACL-NIDILRR-IFDV-0304",
-   "closes": "2027-02-08",
+   "title": "SMART FY 2026 Maintenance and Operation of the Dru Sjodin National Sex Offender Public Website (NSOPW) - Invited to Apply",
+   "org": "SMART",
+   "ref": "O-SMART-2026-172841",
+   "closes": "2026-12-14",
    "closesText": "",
    "posted": "2026-12-10",
-   "url": "https://www.grants.gov/search-results-detail/363971",
+   "url": "https://www.grants.gov/search-results-detail/364368",
    "source": "Grants.gov"
   },
   {
-   "title": "Field Initiated Projects Program (Research)",
-   "org": "Administration for Community Living",
-   "ref": "HHS-2027-ACL-NIDILRR-IFRE-0303",
-   "closes": "2027-02-08",
-   "closesText": "",
-   "posted": "2026-12-10",
-   "url": "https://www.grants.gov/search-results-detail/363972",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "High-Priority Research in Tobacco Regulatory Science (R01 Clinical Trial Optional)",
+   "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Data and Resource Coordination Center (CAP-IT DRCC) (U24 Clinical Trial Not Allowed)",
    "org": "National Institutes of Health",
-   "ref": "RFA-OD-27-007",
-   "closes": "2028-02-11",
+   "ref": "RFA-CA-28-008",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/364369",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "SMART FY26 Invited to Apply - Keep Young Athletes Safe Continuation",
+   "org": "SMART",
+   "ref": "O-SMART-2026-172840",
+   "closes": "2026-12-14",
    "closesText": "",
    "posted": "2026-12-10",
-   "url": "https://www.grants.gov/search-results-detail/360546",
+   "url": "https://www.grants.gov/search-results-detail/364370",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Centers (U54 Clinical Trial Not Allowed)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-CA-28-007",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/364371",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards",
+   "org": "Health Resources and Services Administration",
+   "ref": "HRSA-27-063",
+   "closes": "2027-02-08",
+   "closesText": "",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/363160",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions",
+   "org": "Health Resources and Services Administration",
+   "ref": "HRSA-27-064",
+   "closes": "2027-02-08",
+   "closesText": "",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/363275",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "OJJDP FY 2024 &amp; FY 2025 Invited to Apply - Prison Rape Elimination Act (PREA) Reallocation Program",
+   "org": "Office of Juvenile Justice Delinquency Prevention",
+   "ref": "O-OJJDP-2025-172837",
+   "closes": "2027-01-15",
+   "closesText": "",
+   "posted": "2026-12-09",
+   "url": "https://www.grants.gov/search-results-detail/364358",
    "source": "Grants.gov"
   },
   {
@@ -129,16 +199,6 @@
    "closesText": "Forecast",
    "posted": "2026-12-09",
    "url": "https://www.grants.gov/search-results-detail/364359",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "OJJDP FY 2024 &amp; FY 2025 Invited to Apply - Prison Rape Elimination Act (PREA) Reallocation Program",
-   "org": "Office of Juvenile Justice Delinquency Prevention",
-   "ref": "O-OJJDP-2025-172837",
-   "closes": "2027-01-15",
-   "closesText": "",
-   "posted": "2026-12-09",
-   "url": "https://www.grants.gov/search-results-detail/364358",
    "source": "Grants.gov"
   },
   {
@@ -322,6 +382,16 @@
    "source": "Grants.gov"
   },
   {
+   "title": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence",
+   "org": "Environmental Protection Agency",
+   "ref": "EPA-OA-OASES-26-13",
+   "closes": "2027-02-03",
+   "closesText": "",
+   "posted": "2026-12-04",
+   "url": "https://www.grants.gov/search-results-detail/364346",
+   "source": "Grants.gov"
+  },
+  {
    "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
    "org": "National Institutes of Health",
    "ref": "RFA-ES-27-009",
@@ -409,16 +479,6 @@
    "closesText": "",
    "posted": "2026-12-04",
    "url": "https://www.grants.gov/search-results-detail/364347",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence",
-   "org": "Environmental Protection Agency",
-   "ref": "EPA-OA-OASES-26-13",
-   "closes": "2027-02-03",
-   "closesText": "",
-   "posted": "2026-12-04",
-   "url": "https://www.grants.gov/search-results-detail/364346",
    "source": "Grants.gov"
   },
   {
@@ -539,66 +599,6 @@
    "closesText": "",
    "posted": "2026-12-03",
    "url": "https://www.grants.gov/search-results-detail/359827",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Feasibility Studies to Inform the Design of Future Clinical Trials (R34 Clinical Trial Required)",
-   "org": "National Institutes of Health",
-   "ref": "PAR-28-011",
-   "closes": "2030-03-16",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/362101",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Research Council of Finland (RCF) &ndash; National Institutes of Health (NIH) Partnership Program (R01 Clinical Trial Optional)",
-   "org": "National Institutes of Health",
-   "ref": "PA-28-023",
-   "closes": "2030-03-05",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/360639",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Single Source: Resource Center for the Support for Research Excellence (SuRE) Program (R24 - Clinical Trial Not Allowed)",
-   "org": "National Institutes of Health",
-   "ref": "PAR-28-025",
-   "closes": "2027-05-25",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/362575",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Port of Colombo Digitalization Project",
-   "org": "Bureau of South and Central Asian Affairs",
-   "ref": "DFOP0020022",
-   "closes": "2027-02-01",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/364308",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Data Driven Approaches to Crime and Traffic Safety (&ldquo;DDACTS&rdquo;) 2.0",
-   "org": "National Highway Traffic Safety Administration",
-   "ref": "NHTSA-693JJ927R000014-FY27",
-   "closes": "2027-01-07",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/364340",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Accelerated Bachelor's to PhD (AccelPhD)",
-   "org": "U.S. National Science Foundation",
-   "ref": "27-503",
-   "closes": "2027-03-03",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/364341",
    "source": "Grants.gov"
   }
  ]
