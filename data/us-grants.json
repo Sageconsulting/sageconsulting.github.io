@@ -1,6 +1,136 @@
 {
- "updated": "2026-12-11T06:45:32.677Z",
+ "updated": "2026-12-11T18:30:26.212Z",
  "items": [
+  {
+   "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-LM-28-003",
+   "closes": "2027-02-19",
+   "closesText": "",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/361282",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-LM-28-004",
+   "closes": "2027-02-19",
+   "closesText": "",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/361281",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "OJP FY 2026 Special Attorneys Program Round 13",
+   "org": "Bureau of Justice Assistance",
+   "ref": "O-BJA-2026-172838",
+   "closes": "2027-01-06",
+   "closesText": "",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/364375",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Preventive Health and Health Services Block Grant - 2027",
+   "org": "Centers for Disease Control-PHIC",
+   "ref": "CDC-RFA-PW-27-2700",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/364377",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-LM-28-002",
+   "closes": "2027-02-19",
+   "closesText": "",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/361284",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Childhood Asthma in Urban Settings Clinical Research Network (UM1 Clinical Trial Required)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-AI-28-007",
+   "closes": "2027-05-28",
+   "closesText": "",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/362950",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Chesapeake Bay Program 2027/28 Submerged Aquatic Vegetation Aerial Survey",
+   "org": "Environmental Protection Agency",
+   "ref": "EPA-R3-CBP-26-04",
+   "closes": "2027-02-05",
+   "closesText": "",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/364378",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)",
+   "org": "Centers for Disease Control - NCHHSTP",
+   "ref": "CDC-RFA-PS-27-0009",
+   "closes": "2027-02-16",
+   "closesText": "",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/362731",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "FY 2026 Competitive Funding Opportunity: Accelerating Innovative Mobility Program",
+   "org": "DOT - Federal Transit Administration",
+   "ref": "FTA-2026-013-TRI-AIM",
+   "closes": "2027-02-09",
+   "closesText": "",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/364376",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "WATER RESOURCES RESEARCH ACT PROGRAM NATIONAL COMPETITIVE GRANTS (PER &ndash; AND POLYFLUOROALKYL SUBSTANCES (PFAS))",
+   "org": "Geological Survey",
+   "ref": "G27AS00172",
+   "closes": "2027-02-03",
+   "closesText": "",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/364380",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Data Sharing for Demographic Research Infrastructure Program (R24 Clinical Trial Not Allowed)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-HD-28-007",
+   "closes": "2027-06-01",
+   "closesText": "",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/360582",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2027",
+   "org": "DOC NOAA - ERA Production",
+   "ref": "NOAA-NOS-OCM-2027-35150",
+   "closes": "2027-02-12",
+   "closesText": "",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/364383",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Limited Competition: NIMHD Initiative for Improving American Indian and Alaska Native Cancer Outcomes (U19 - Clinical Trial Optional)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-MD-27-001",
+   "closes": "2027-01-29",
+   "closesText": "",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/363217",
+   "source": "Grants.gov"
+  },
   {
    "title": "High-Priority Research in Tobacco Regulatory Science (R01 Clinical Trial Optional)",
    "org": "National Institutes of Health",
@@ -62,16 +192,6 @@
    "source": "Grants.gov"
   },
   {
-   "title": "Consortium for Advancing Healthy Aging Interventions",
-   "org": "National Institutes of Health",
-   "ref": "RFA-AG-28-004",
-   "closes": null,
-   "closesText": "Forecast",
-   "posted": "2026-12-10",
-   "url": "https://www.grants.gov/search-results-detail/364366",
-   "source": "Grants.gov"
-  },
-  {
    "title": "Consortium for Advancing Healthy Aging Interventions &ndash; Coordination Center",
    "org": "National Institutes of Health",
    "ref": "RFA-AG-28-005",
@@ -82,13 +202,23 @@
    "source": "Grants.gov"
   },
   {
-   "title": "SMART FY 2026 Maintenance and Operation of the Dru Sjodin National Sex Offender Public Website (NSOPW) - Invited to Apply",
-   "org": "SMART",
-   "ref": "O-SMART-2026-172841",
-   "closes": "2026-12-14",
-   "closesText": "",
+   "title": "Consortium for Advancing Healthy Aging Interventions",
+   "org": "National Institutes of Health",
+   "ref": "RFA-AG-28-004",
+   "closes": null,
+   "closesText": "Forecast",
    "posted": "2026-12-10",
-   "url": "https://www.grants.gov/search-results-detail/364368",
+   "url": "https://www.grants.gov/search-results-detail/364366",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Centers (U54 Clinical Trial Not Allowed)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-CA-28-007",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/364371",
    "source": "Grants.gov"
   },
   {
@@ -112,13 +242,13 @@
    "source": "Grants.gov"
   },
   {
-   "title": "Cancer Prevention-Interception Targeted Agent Discovery Program (CAP-IT) Centers (U54 Clinical Trial Not Allowed)",
-   "org": "National Institutes of Health",
-   "ref": "RFA-CA-28-007",
-   "closes": null,
-   "closesText": "Forecast",
+   "title": "SMART FY 2026 Maintenance and Operation of the Dru Sjodin National Sex Offender Public Website (NSOPW) - Invited to Apply",
+   "org": "SMART",
+   "ref": "O-SMART-2026-172841",
+   "closes": "2026-12-14",
+   "closesText": "",
    "posted": "2026-12-10",
-   "url": "https://www.grants.gov/search-results-detail/364371",
+   "url": "https://www.grants.gov/search-results-detail/364368",
    "source": "Grants.gov"
   },
   {
@@ -162,16 +292,6 @@
    "source": "Grants.gov"
   },
   {
-   "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
-   "org": "Health Resources and Services Administration",
-   "ref": "HRSA-27-009",
-   "closes": "2027-01-08",
-   "closesText": "",
-   "posted": "2026-12-09",
-   "url": "https://www.grants.gov/search-results-detail/363777",
-   "source": "Grants.gov"
-  },
-  {
    "title": "FY 2027 Sports Visitor Program",
    "org": "Bureau Of Educational and Cultural Affairs",
    "ref": "DFOP0020063",
@@ -199,6 +319,16 @@
    "closesText": "Forecast",
    "posted": "2026-12-09",
    "url": "https://www.grants.gov/search-results-detail/364359",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Fiscal Year (FY) 2027 Service Area Competition (SAC)",
+   "org": "Health Resources and Services Administration",
+   "ref": "HRSA-27-009",
+   "closes": "2027-01-08",
+   "closesText": "",
+   "posted": "2026-12-09",
+   "url": "https://www.grants.gov/search-results-detail/363777",
    "source": "Grants.gov"
   },
   {
@@ -442,26 +572,6 @@
    "source": "Grants.gov"
   },
   {
-   "title": "Recovery and Recycling of Critical Minerals from Waste Materials",
-   "org": "Environmental Protection Agency",
-   "ref": "EPA-OA-OASES-26-12",
-   "closes": "2027-02-03",
-   "closesText": "",
-   "posted": "2026-12-04",
-   "url": "https://www.grants.gov/search-results-detail/364345",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
-   "org": "Environmental Protection Agency",
-   "ref": "EPA-OA-OASES-26-11",
-   "closes": "2027-02-03",
-   "closesText": "",
-   "posted": "2026-12-04",
-   "url": "https://www.grants.gov/search-results-detail/364344",
-   "source": "Grants.gov"
-  },
-  {
    "title": "Annual Program Statement (APS) for Fiscal Year 2027",
    "org": "U.S. Mission to Tunisia",
    "ref": "PDS-TUNIS-FY2027-01",
@@ -482,123 +592,13 @@
    "source": "Grants.gov"
   },
   {
-   "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Assay Development and Therapeutic Agent Identification (R61/R33 Clinical Trial Not Allowed)",
-   "org": "National Institutes of Health",
-   "ref": "PAR-28-054",
-   "closes": "2029-10-01",
+   "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
+   "org": "Environmental Protection Agency",
+   "ref": "EPA-OA-OASES-26-11",
+   "closes": "2027-02-03",
    "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/361369",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Characterization and Data Analysis Centers for the Clinical Proteomic Tumor Analysis Consortium (U24 Clinical Trial Not Allowed)",
-   "org": "National Institutes of Health",
-   "ref": "RFA-CA-28-010",
-   "closes": null,
-   "closesText": "Forecast",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/364339",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Translational Centers for the Clinical Proteomic Tumor Analysis Consortium (U01 Clinical Trial Not Allowed)",
-   "org": "National Institutes of Health",
-   "ref": "RFA-CA-28-009",
-   "closes": null,
-   "closesText": "Forecast",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/364338",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Seamless Early-Stage Clinical Drug Development (Phase 1 to 2a) for Novel therapeutic Agents for the Spectrum of Alzheimer's Disease (AD) and AD-related Dementias (ADRD) (UG3/UH3 Clinical Trial Required)",
-   "org": "National Institutes of Health",
-   "ref": "PAR-28-078",
-   "closes": null,
-   "closesText": "Forecast",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/364337",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Research Resource for a National Swine Resource and Research Center (U42 Clinical Trial Not Allowed)",
-   "org": "National Institutes of Health",
-   "ref": "PAR-28-018",
-   "closes": "2028-01-25",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/362278",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Morris K. Udall Discovery Centers without Walls (DCWoW) for Parkinson's Disease Research (RM1 Clinical Trial Optional)",
-   "org": "National Institutes of Health",
-   "ref": "RFA-NS-28-016",
-   "closes": "2027-01-26",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/356204",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "NEI Collaborative Clinical Vision Research (UG1 - Clinical Trial Optional)",
-   "org": "National Institutes of Health",
-   "ref": "PAR-28-068",
-   "closes": "2029-09-25",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/361394",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Early-Stage Investigator Visionary Award (DP2 Clinical Trial Not Allowed)",
-   "org": "National Institutes of Health",
-   "ref": "PAR-28-066",
-   "closes": "2030-01-25",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/360646",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "NEI Center Core Grant for Vision Research (P30 Clinical Trial Not Allowed)",
-   "org": "National Institutes of Health",
-   "ref": "PAR-28-067",
-   "closes": "2029-09-25",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/361426",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "English Speakers Job Fair &ndash; Third Edition",
-   "org": "U.S. Mission to Morocco",
-   "ref": "PAS-MOROCCO-FY27-01",
-   "closes": "2027-02-02",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/364333",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Innovation Grants to Nurture Initial Translational Efforts (IGNITE): Therapeutic Agent Characterization and Preclinical Efficacy Studies (R61/R33 Clinical Trial Not Allowed)",
-   "org": "National Institutes of Health",
-   "ref": "PAR-28-053",
-   "closes": "2029-10-01",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/361370",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "ClinGen Genomic Curation Expert Panels (R24 Clinical Trial Not Allowed)",
-   "org": "National Institutes of Health",
-   "ref": "PAR-28-030",
-   "closes": "2029-05-25",
-   "closesText": "",
-   "posted": "2026-12-03",
-   "url": "https://www.grants.gov/search-results-detail/359827",
+   "posted": "2026-12-04",
+   "url": "https://www.grants.gov/search-results-detail/364344",
    "source": "Grants.gov"
   }
  ]

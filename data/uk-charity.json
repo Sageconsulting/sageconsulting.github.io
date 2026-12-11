@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-11T06:45:32.677Z",
+ "updated": "2026-12-11T18:30:26.212Z",
  "items": [
+  {
+   "title": "FTS061 Technical Accounting Advice and Support Framework",
+   "org": "Highlands and Islands Enterprise",
+   "closes": "2027-01-26T12:00:00Z",
+   "value": {
+    "amount": 200000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-11T10:04:24Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/117434-2026",
+   "source": "Find a Tender",
+   "text": "HIE is looking to procure a supplier to supplement our internal knowledge with specialist technical accounting advice and, when needed, get on-site support in Inverness to prepare and review HIE’s annual accounts. Although HIE will be the primary user, the Framework will also be available for use by",
+   "tag": "Tender (VCSE-relevant)"
+  },
   {
    "title": "NEET Model Design and Build: a model of young people not in education, employment or training, to project NEET rates and test the impact of policies, including effects at different geographies.",
    "org": "YOUTH FUTURES FOUNDATION LIMITED",
@@ -105,31 +119,6 @@
    "tag": "Tender (VCSE-relevant)"
   },
   {
-   "title": "TD2449 - Concessions Contract for the Operation of Derby City Council Alvaston Park Facilities",
-   "org": "Derby City Council",
-   "closes": "2027-01-11T12:00:00Z",
-   "value": {
-    "amount": 4836665,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-04T14:57:12Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/a88e2d07-2c23-4b0a-b3c5-e020347451dc",
-   "source": "Contracts Finder",
-   "text": "Derby City Council (the Council) is undertaking this procurement to establish a Concessions Contract for the Operation of Derby City Council Alvaston Park Community Building, Sport Courts and Café (the Facilities). The scope of the Contract will include the management of: • The building (which inclu",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
-   "title": "UK Space Agency & Space Florida - Space Innovation Partnership",
-   "org": "Department for Business, Innovation, Science & Trade",
-   "closes": "2027-01-11T15:00",
-   "posted": "2026-09-29T00:00",
-   "valueText": "Up to £75,000",
-   "url": "https://www.find-government-grants.service.gov.uk/grants/uk-space-agency--space-florida-space-innovation-partnership-1",
-   "source": "Find a Grant",
-   "tag": "Grant",
-   "text": "The goal of the Space Florida – UK Space Agency Space Innovation Partnership is to promote joint R&D collaboration amongst companies in the State of Florida and the United Kingdom. The partnership builds on the longstanding UK-US relationship, translating our shared commitment to innovation and econ"
-  },
-  {
    "title": "AHRC Curiosity Award: applicant-led mode (Grant)",
    "org": "UK Research and Innovation, Arts and Humanities Research Council",
    "closes": "2028-09-21T16:00",
@@ -185,28 +174,6 @@
    "text": "Apply for funding to work with overseas researchers in Luxembourg. Submit a collaborative research grant application within the remit of AHRC and Fonds National de la Recherche (FNR). You must be based at a UK research organisation eligible for AHRC funding. There is no limit on the value of the gra"
   },
   {
-   "title": "AHRC Catalyst Awards: applicant-led mode (Grant)",
-   "org": "UK Research and Innovation, Arts and Humanities Research Council",
-   "closes": "2028-09-21T16:00",
-   "posted": "2026-09-23T09:00",
-   "valueText": "Up to £300,000",
-   "url": "https://www.find-government-grants.service.gov.uk/grants/ahrc-catalyst-awards-applicant-led-mode-grant-1",
-   "source": "Find a Grant",
-   "tag": "Grant",
-   "text": "Apply for funding to support researchers without prior experience of leading a significant research project to accelerate their trajectory as independent researchers, to unlock their potential and build leadership and convenor experience. You must be based at a UK research organisation eligible for "
-  },
-  {
-   "title": "AHRC Standard research grant: applicant-led mode (Grant)",
-   "org": "UK Research and Innovation, Arts and Humanities Research Council",
-   "closes": "2028-09-21T16:00",
-   "posted": "2026-09-23T09:00",
-   "valueText": "Up to £1.5 million",
-   "url": "https://www.find-government-grants.service.gov.uk/grants/ahrc-standard-research-grant-applicant-led-mode-grant-1",
-   "source": "Find a Grant",
-   "tag": "Grant",
-   "text": "Apply for AHRC standard research grant funding to support well-defined collaborative projects across the arts and humanities, in areas covered by our remit. You must be based at a UK research organisation eligible for AHRC funding. There is no limit on the value of the grant, the value specified wit"
-  },
-  {
    "title": "Centres of Excellence for Regulatory Science and Innovation (Grant)",
    "org": "UK Research and Innovation, Medical Research Council",
    "closes": "2027-01-12T16:00",
@@ -238,6 +205,28 @@
    "source": "Find a Grant",
    "tag": "Grant",
    "text": "This award is for BBSRC-funded research groups to pump-prime interactions with FAPESP scientists in Brazil. Applications must be made by a project lead who is currently in receipt of BBSRC research funding. There is no limit on the value of the grant, the value specified within the summary page is a"
+  },
+  {
+   "title": "Cynllun Grant Technoleg Di-Wifr Uwch",
+   "org": "Uchelgais Gogledd Cymru / Ambition North Wales",
+   "closes": "2030-04-01T00:00",
+   "posted": "2026-06-30T16:00",
+   "valueText": "Up to £2 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/cynllun-grant-technoleg-di-wifr-uwch-uchelgais-gogledd-cymru---datganiad-o-ddiddordeb-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Mae’r Cynllun Grant Technoleg Di-Wifr Uwch yn cynnig cefnogaeth i sefydliadau sy’n gweithredu yng ngogledd Cymru i uwchraddio eu systemau di-wifr uwch, i wella cynhyrchiant ac effeithiolrwydd."
+  },
+  {
+   "title": "Ambition North Wales Advanced Wireless Grant Scheme - EOI",
+   "org": "Ambition North Wales",
+   "closes": "2030-04-01T00:00",
+   "posted": "2026-06-30T16:00",
+   "valueText": "Up to £2 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/ambition-north-wales-advanced-wireless-grant-scheme---eoi-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "The Advanced Wireless Technology Grant Fund supports organisations operating in north Wales to improve productivity and efficiency using wireless connectivity systems."
   },
   {
    "title": "Youth Jobs Grant",
