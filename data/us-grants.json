@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:30:26.212Z",
+ "updated": "2026-12-12T06:37:34.417Z",
  "items": [
   {
    "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
@@ -42,6 +42,66 @@
    "source": "Grants.gov"
   },
   {
+   "title": "Healthy Start Supplement: Maternal Hypertension Care Coordination Program",
+   "org": "Health Resources and Services Administration",
+   "ref": "HRSA-27-061",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/364389",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Pediatric Pulmonary Centers (PPC) Program",
+   "org": "Health Resources and Services Administration",
+   "ref": "HRSA-27-086",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/364390",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "National Coordinating Center for Regional Excellence for Access to Comprehensive Care for Hemophilia (NCC REACH)",
+   "org": "Health Resources and Services Administration",
+   "ref": "HRSA-27-049",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/364387",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Supporting Healthy Start Performance Project: Tribal Technical Assistance Supplement",
+   "org": "Health Resources and Services Administration",
+   "ref": "HRSA-27-060",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/364388",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Autism Secondary Data Analysis Research (Autism SDAR)",
+   "org": "Health Resources and Services Administration",
+   "ref": "HRSA-27-024",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/364391",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Tribal Healthy Start Initiative",
+   "org": "Health Resources and Services Administration",
+   "ref": "HRSA-27-059",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/364386",
+   "source": "Grants.gov"
+  },
+  {
    "title": "Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed)",
    "org": "National Institutes of Health",
    "ref": "RFA-LM-28-002",
@@ -62,33 +122,13 @@
    "source": "Grants.gov"
   },
   {
-   "title": "Chesapeake Bay Program 2027/28 Submerged Aquatic Vegetation Aerial Survey",
-   "org": "Environmental Protection Agency",
-   "ref": "EPA-R3-CBP-26-04",
-   "closes": "2027-02-05",
+   "title": "Limited Competition: NIMHD Initiative for Improving American Indian and Alaska Native Cancer Outcomes (U19 - Clinical Trial Optional)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-MD-27-001",
+   "closes": "2027-01-29",
    "closesText": "",
    "posted": "2026-12-11",
-   "url": "https://www.grants.gov/search-results-detail/364378",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)",
-   "org": "Centers for Disease Control - NCHHSTP",
-   "ref": "CDC-RFA-PS-27-0009",
-   "closes": "2027-02-16",
-   "closesText": "",
-   "posted": "2026-12-11",
-   "url": "https://www.grants.gov/search-results-detail/362731",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "FY 2026 Competitive Funding Opportunity: Accelerating Innovative Mobility Program",
-   "org": "DOT - Federal Transit Administration",
-   "ref": "FTA-2026-013-TRI-AIM",
-   "closes": "2027-02-09",
-   "closesText": "",
-   "posted": "2026-12-11",
-   "url": "https://www.grants.gov/search-results-detail/364376",
+   "url": "https://www.grants.gov/search-results-detail/363217",
    "source": "Grants.gov"
   },
   {
@@ -122,13 +162,33 @@
    "source": "Grants.gov"
   },
   {
-   "title": "Limited Competition: NIMHD Initiative for Improving American Indian and Alaska Native Cancer Outcomes (U19 - Clinical Trial Optional)",
-   "org": "National Institutes of Health",
-   "ref": "RFA-MD-27-001",
-   "closes": "2027-01-29",
+   "title": "FY 2026 Competitive Funding Opportunity: Accelerating Innovative Mobility Program",
+   "org": "DOT - Federal Transit Administration",
+   "ref": "FTA-2026-013-TRI-AIM",
+   "closes": "2027-02-09",
    "closesText": "",
    "posted": "2026-12-11",
-   "url": "https://www.grants.gov/search-results-detail/363217",
+   "url": "https://www.grants.gov/search-results-detail/364376",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Chesapeake Bay Program 2027/28 Submerged Aquatic Vegetation Aerial Survey",
+   "org": "Environmental Protection Agency",
+   "ref": "EPA-R3-CBP-26-04",
+   "closes": "2027-02-05",
+   "closesText": "",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/364378",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (IVH-STTP)",
+   "org": "Centers for Disease Control - NCHHSTP",
+   "ref": "CDC-RFA-PS-27-0009",
+   "closes": "2027-02-16",
+   "closesText": "",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/362731",
    "source": "Grants.gov"
   },
   {
@@ -539,66 +599,6 @@
    "closesText": "",
    "posted": "2026-12-04",
    "url": "https://www.grants.gov/search-results-detail/364348",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Clinical Trials Conducted within NIH-Funded Clinical Trial Research Networks (UG3/UH3 Clinical Trial Required)",
-   "org": "National Institutes of Health",
-   "ref": "PAR-28-087",
-   "closes": "2029-11-07",
-   "closesText": "",
-   "posted": "2026-12-04",
-   "url": "https://www.grants.gov/search-results-detail/361522",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
-   "org": "National Institutes of Health",
-   "ref": "PAR-28-010",
-   "closes": "2029-11-09",
-   "closesText": "",
-   "posted": "2026-12-04",
-   "url": "https://www.grants.gov/search-results-detail/362108",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)",
-   "org": "National Institutes of Health",
-   "ref": "RFA-MH-28-100",
-   "closes": "2029-06-26",
-   "closesText": "",
-   "posted": "2026-12-04",
-   "url": "https://www.grants.gov/search-results-detail/361448",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Annual Program Statement (APS) for Fiscal Year 2027",
-   "org": "U.S. Mission to Tunisia",
-   "ref": "PDS-TUNIS-FY2027-01",
-   "closes": "2027-01-08",
-   "closesText": "",
-   "posted": "2026-12-04",
-   "url": "https://www.grants.gov/search-results-detail/364343",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
-   "org": "U.S. National Science Foundation",
-   "ref": "27-504",
-   "closes": "2027-02-01",
-   "closesText": "",
-   "posted": "2026-12-04",
-   "url": "https://www.grants.gov/search-results-detail/364347",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "National Priorities: Assessing the Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Water",
-   "org": "Environmental Protection Agency",
-   "ref": "EPA-OA-OASES-26-11",
-   "closes": "2027-02-03",
-   "closesText": "",
-   "posted": "2026-12-04",
-   "url": "https://www.grants.gov/search-results-detail/364344",
    "source": "Grants.gov"
   }
  ]
