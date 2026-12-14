@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:09:57.621Z",
+ "updated": "2026-12-14T18:28:20.379Z",
  "items": [
   {
    "title": "Naval Base Guam Portable Toilets and Handwash Stations",
@@ -782,16 +782,6 @@
    "source": "SAM.gov"
   },
   {
-   "title": "S218--New Snow & Ice Removal - VA Des Moines, Iowa RFQ",
-   "ref": "36C26327Q0129_1",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-14T16:00:00.000Z",
-   "posted": "2026-12-11T12:21:35.000Z",
-   "tag": "Combined Synopsis/Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
-   "url": "https://sam.gov/workspace/contract/opp/3271ec9cb65d47de98714c55fa2536ea/view",
-   "source": "SAM.gov"
-  },
-  {
    "title": "Underground Storage Tank Fuel Cleaning",
    "ref": "36C24427Q0094",
    "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
@@ -999,6 +989,16 @@
    "posted": "2026-12-11T10:58:16.000Z",
    "tag": "Solicitation · 8(a) Set-Aside (FAR 19.8)",
    "url": "https://sam.gov/workspace/contract/opp/706bbf07df664e38b032e88285282670/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Employee Assistance Program – Human Resources Office (HRO)",
+   "ref": "W91SMC27RA001",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2026-12-16T17:00:00.000Z",
+   "posted": "2026-12-11T10:56:39.000Z",
+   "tag": "Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/63fe0d3cdaba4bdaa3e0bc0a2339c69a/view",
    "source": "SAM.gov"
   }
  ]

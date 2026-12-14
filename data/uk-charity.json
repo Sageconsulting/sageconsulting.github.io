@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-14T07:09:57.621Z",
+ "updated": "2026-12-14T18:28:20.379Z",
  "items": [
+  {
+   "title": "Provision of Naval Architecture Services for Shetland Islands Council",
+   "org": "Shetland Islands Council",
+   "closes": "2027-01-25T12:00:00Z",
+   "value": {
+    "amount": 1000000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-14T13:19:09Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118104-2026",
+   "source": "Find a Tender",
+   "text": "Shetland Islands Council invites tenders from suitably qualified and experienced organisations for appointment to a multi-supplier Framework Agreement for the provision of naval architecture and vessel construction support services. The Framework Agreement is intended to provide the Council with acc",
+   "tag": "Tender (VCSE-relevant)"
+  },
+  {
+   "title": "Support Services To The Convener Of The School Closure Review Panels",
+   "org": "Scottish Government",
+   "closes": "2027-01-19T12:00:00Z",
+   "value": {
+    "amount": 270000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-14T13:18:09Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/118103-2026",
+   "source": "Find a Tender",
+   "text": "The Schools (Consultation) (Scotland) Act 2010 (“the 2010 Act”) sets out the statutory process that education authorities are required to follow when proposing to close a school or a stage of education. Education authorities must notify Scottish Ministers of a decision to implement a school closure ",
+   "tag": "Tender (VCSE-relevant)"
+  },
   {
    "title": "FTS061 Technical Accounting Advice and Support Framework",
    "org": "Highlands and Islands Enterprise",
@@ -102,20 +130,6 @@
    "url": "https://www.find-tender.service.gov.uk/Notice/116027-2026",
    "source": "Find a Tender",
    "text": "East Renfrewshire Council on behalf of the Health & Social Care Partnership is inviting tenders, from suitably qualified providers for the Provision of a Healthier Minds Wellbeing Service. East Renfrewshire Council, on behalf of the Health and Social Care Partnership, are commissioning a refreshed s",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
-   "title": "GB-Sheffield: Autism Support Services",
-   "org": "The University of Sheffield",
-   "closes": "2027-01-18T13:00:00Z",
-   "value": {
-    "amount": 500000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-07T14:30:06Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/6f52b1ed-6ba4-4cf8-8231-94948a35e208",
-   "source": "Contracts Finder",
-   "text": "NOTE: This notice was updated on 07 December 2026 for the following reason: For more information about this opportunity, please visit the North Eastern Universities Purchasing Consortium portal at: https://neupc.delta-esourcing.com/tenders/GB-Sheffield:-Autism-Support-Services/Q97T9YDU2J To respond ",
    "tag": "Tender (VCSE-relevant)"
   },
   {
