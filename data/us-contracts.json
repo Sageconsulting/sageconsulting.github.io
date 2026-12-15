@@ -1,14 +1,854 @@
 {
- "updated": "2026-12-14T18:28:20.379Z",
+ "updated": "2026-12-15T06:45:52.895Z",
  "items": [
   {
-   "title": "Naval Base Guam Portable Toilets and Handwash Stations",
-   "ref": "N6264927QH005",
+   "title": "RENOVATION OF BUILDING 704 FOR CNRK OFFICE USE AT CFAC",
+   "ref": "N40084-27-Q-4001",
    "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
-   "closes": "2026-12-15T01:00:00.000Z",
-   "posted": "2026-12-13T20:03:17.000Z",
+   "closes": "2026-12-18T05:00:00.000Z",
+   "posted": "2026-12-14T23:05:21.000Z",
+   "tag": "Solicitation · No Set aside used",
+   "url": "https://sam.gov/workspace/contract/opp/e78f45d3679848ee855547bb8b749edf/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "FY26 MCN P309, School Age Care Centers Replacement, Camp Foster and McTureous, Okinawa, Japan",
+   "ref": "W912HV26BA007",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2027-03-15T04:45:00.000Z",
+   "posted": "2026-12-14T21:08:41.000Z",
+   "tag": "Solicitation",
+   "url": "https://sam.gov/workspace/contract/opp/c1aae7a5d4c7432eae75947cac24cd24/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Logistics Analyst (TOA Support) and Administrative Assistant Services",
+   "ref": "N0024427Q0018",
+   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
+   "closes": "2026-12-29T01:00:00.000Z",
+   "posted": "2026-12-14T20:24:05.000Z",
+   "tag": "Combined Synopsis/Solicitation · SBA Certified Women-Owned Small Business (WOSB) Program Set-Aside (FAR 19.15)",
+   "url": "https://sam.gov/workspace/contract/opp/6687d37c192b419da78e9cbb01e6f8fd/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Small Boat / High Speed Maneuvering Surface Threat Profile Support",
+   "ref": "N0024427Q0014",
+   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
+   "closes": "2026-12-29T01:00:00.000Z",
+   "posted": "2026-12-14T20:14:27.000Z",
+   "tag": "Combined Synopsis/Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/8510f626ba514d4ba7df1f2d5c4a6a60/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Janitorial Services for TSA at Pensacola International Airport (PNS)",
+   "ref": "70T01027Q8404N001",
+   "org": "HOMELAND SECURITY, DEPARTMENT OF · TRANSPORTATION SECURITY ADMINISTRATION",
+   "closes": "2026-12-21T17:00:00.000Z",
+   "posted": "2026-12-14T19:26:13.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/ed1cef140ae94ce8b589acf4d9a704a2/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "KUNS Wolfpack Cafe Renovation (NAF)",
+   "ref": "KUNSF27Q0003",
+   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
+   "closes": "2026-12-28T18:00:00.000Z",
+   "posted": "2026-12-14T18:58:13.000Z",
+   "tag": "Solicitation · No Set aside used",
+   "url": "https://sam.gov/workspace/contract/opp/8b18c5a071d34e0cb2c4a72b3c3f74b1/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Z2DA--Bldg. 100 Roof Top AHU-8 Repair",
+   "ref": "36C26127Q0033",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2026-12-30T20:00:00.000Z",
+   "posted": "2026-12-14T18:54:21.000Z",
+   "tag": "Solicitation",
+   "url": "https://sam.gov/workspace/contract/opp/ae7817627047477d8210dab7bb25c140/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Landscape maintenance contract for USDA-ARS in Corvallis, OR",
+   "ref": "124PSA27Q0033",
+   "org": "AGRICULTURE, DEPARTMENT OF · USDA, DEPARTMENTAL ADMINISTRATION",
+   "closes": "2027-01-08T20:00:00.000Z",
+   "posted": "2026-12-14T18:47:51.000Z",
    "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/210616f300ac45e4bbf5ee92f63779da/view",
+   "url": "https://sam.gov/workspace/contract/opp/f6559ca35ad54965ab4b6aca7981f524/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "FY27 Air Show Master Concessionaire",
+   "ref": "FA480927Q0006",
+   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
+   "closes": "2027-01-05T17:00:00.000Z",
+   "posted": "2026-12-14T18:27:45.000Z",
+   "tag": "Solicitation",
+   "url": "https://sam.gov/workspace/contract/opp/5f69ccd2740c48afa31f6e7499a85eef/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Veterans Affairs Building MB4 Fire Alarm Panel: Palo Alto, California",
+   "ref": "36C26127Q0197",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2026-12-17T16:00:00.000Z",
+   "posted": "2026-12-14T18:26:45.000Z",
+   "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/a3d783f5b4eb443780c066c790f32041/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Eyewash Stations Maintenance",
+   "ref": "36C26227Q0189",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2027-01-05T21:00:00.000Z",
+   "posted": "2026-12-14T18:17:47.000Z",
+   "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/e4405a20c2d0414c8bf81eb028a6a9f6/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "SOFAM Live Tissue Training Services",
+   "ref": "H9229527QE008",
+   "org": "DEPT OF DEFENSE · US SPECIAL OPERATIONS COMMAND (USSOCOM)",
+   "closes": "2026-12-17T17:00:00.000Z",
+   "posted": "2026-12-14T18:14:54.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/73d0bee0dcb2442c95ab2eaf45dca6f2/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "SOFAM Live Tissue Training Services",
+   "ref": "H9229527QE008",
+   "org": "DEPT OF DEFENSE · US SPECIAL OPERATIONS COMMAND (USSOCOM)",
+   "closes": "2026-12-17T17:00:00.000Z",
+   "posted": "2026-12-14T18:13:02.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/1ca095985129481aa2a93a7bc3487906/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Construction-NUWCDIVNPT-Interior Renovations",
+   "ref": "N6660427Q0033",
+   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
+   "closes": "2026-12-18T19:00:00.000Z",
+   "posted": "2026-12-14T17:52:53.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/4f6c70119867447bb72c6ad8d0e831d7/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Z2DA--CON-NRM-668-19-100 Renovate Second Floor OR",
+   "ref": "36C26027R0016",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": null,
+   "posted": "2026-12-14T17:40:19.000Z",
+   "tag": "Presolicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/ee81cdca06094c8fbfd3a664b53f3a1e/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Snow and Ice Removal Services in - Staten Island, NY (NY024)",
+   "ref": "W15QKN27RA001",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2026-12-18T17:00:00.000Z",
+   "posted": "2026-12-14T17:22:50.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/8eaf313e58aa493da1a5c3fdab5f971d/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Landscape maintenance contract for USDA-ARS in Corvallis, OR",
+   "ref": "124PSA27Q0033",
+   "org": "AGRICULTURE, DEPARTMENT OF · USDA, DEPARTMENTAL ADMINISTRATION",
+   "closes": "2027-01-08T20:00:00.000Z",
+   "posted": "2026-12-14T17:10:42.000Z",
+   "tag": "Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/05aeca2b40274437bc6da468eb18bf6b/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "J065--FY27- Medical Dental House Air and Med Vacuum Service (Base + 4)",
+   "ref": "36C24227Q0034",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2026-12-18T17:00:00.000Z",
+   "posted": "2026-12-14T17:10:26.000Z",
+   "tag": "Combined Synopsis/Solicitation",
+   "url": "https://sam.gov/workspace/contract/opp/1683c491a018459aa544e0063430a37d/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Source Sought On-campus Housing for Faculty and Staff of the US Merchant Marine Academy, Kings Point, New York",
+   "ref": "W912DS27S0014",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2026-12-29T21:00:00.000Z",
+   "posted": "2026-12-14T17:03:40.000Z",
+   "tag": "Sources Sought",
+   "url": "https://sam.gov/workspace/contract/opp/2bd67cd899d94c91aa2d41fd0d423df6/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Source Sought On-campus Housing for Faculty and Staff of the US Merchant Marine Academy, Kings Point, New York",
+   "ref": "W912DS27S0014",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2026-12-29T21:00:00.000Z",
+   "posted": "2026-12-14T16:57:50.000Z",
+   "tag": "Sources Sought",
+   "url": "https://sam.gov/workspace/contract/opp/6856c77a9b8e40629f56d690a80eb4b5/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Tree Removal Services for Public Use Areas at Tenkiller Lake, OK",
+   "ref": "W912BV27QA021",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2027-01-15T19:00:00.000Z",
+   "posted": "2026-12-14T16:56:39.000Z",
+   "tag": "Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/56bec615a9db49fc9267cd2a142713cd/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Building 105 Install Electrical Circuits",
+   "ref": "N0025327Q0011",
+   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
+   "closes": "2027-01-15T23:00:00.000Z",
+   "posted": "2026-12-14T16:49:55.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/6b0e5bae1b0a40678fdf59309eb78dac/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "S222--FY27: Asbestos Abatement, Building 64 Lake City VAMC Lake City, FL",
+   "ref": "36C24827Q0199",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2026-12-22T20:00:00.000Z",
+   "posted": "2026-12-14T16:36:12.000Z",
+   "tag": "Sources Sought · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/fc08d51653484ef494b5d5151ce18b92/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Gardening Services for the U.S. Consulate General Matamoros, Mexico",
+   "ref": "19MX5027R0001",
+   "org": "STATE, DEPARTMENT OF · STATE, DEPARTMENT OF",
+   "closes": "2026-12-28T18:00:00.000Z",
+   "posted": "2026-12-14T16:27:42.000Z",
+   "tag": "Presolicitation · No Set aside used",
+   "url": "https://sam.gov/workspace/contract/opp/d5194d0b593545e98bbbfda553cb03fd/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Tree Removal Services for Public Use Areas at Fort Gibson, OK",
+   "ref": "W912BV27QA018",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2027-01-12T19:00:00.000Z",
+   "posted": "2026-12-14T16:25:18.000Z",
+   "tag": "Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/add95cbad84f4e79b611f30ab7cab885/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "FRF WINDOWS AND SIDING REPLACEMENT",
+   "ref": "W912HZ27QA018",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2027-01-28T20:00:00.000Z",
+   "posted": "2026-12-14T16:22:47.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/185e67563a4e4cc691cf9e95255a9916/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "COMMERCIAL PORTABLE LATRINE SERVICES — BLUE GRASS ARMY DEPOT (BGAD)",
+   "ref": "W519TC27T3004",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2026-12-21T22:00:00.000Z",
+   "posted": "2026-12-14T16:17:31.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/46dc7c97879f49be846f42e0039f4734/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "COMMERCIAL PORTABLE LATRINE SERVICES — BLUE GRASS ARMY DEPOT (BGAD)",
+   "ref": "W519TC27T3004",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2026-12-21T22:00:00.000Z",
+   "posted": "2026-12-14T16:15:07.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/82bed631c0314985b0681820ab77d81f/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Janitorial Services Base+4 - Florence SC",
+   "ref": "124PSA27Q0065",
+   "org": "AGRICULTURE, DEPARTMENT OF · USDA, DEPARTMENTAL ADMINISTRATION",
+   "closes": "2026-12-16T14:00:00.000Z",
+   "posted": "2026-12-14T16:13:49.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/2ea270b962b74ce68fb4413d505556e8/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Z1DA--528A8-22-814 Consolidate Primary Care Reception",
+   "ref": "36C24227B0006",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2026-12-18T16:00:00.000Z",
+   "posted": "2026-12-14T15:44:11.000Z",
+   "tag": "Solicitation",
+   "url": "https://sam.gov/workspace/contract/opp/c90cc857b04743faae7c9ad239f0ec29/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Snow Removal and Salting Annual Maintenance with 4 (1-year) Option periods at the Crescent House",
+   "ref": "36C24127Q0064",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2026-12-18T17:00:00.000Z",
+   "posted": "2026-12-14T15:32:07.000Z",
+   "tag": "Combined Synopsis/Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/1b8cf0f241944ef99a9d8fcaefa8aadd/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Texoma Custodial Services Buncombe Creek, Caney Creek, Juniper Point",
+   "ref": "W912BV27QA013",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2027-01-11T20:00:00.000Z",
+   "posted": "2026-12-14T15:16:39.000Z",
+   "tag": "Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/b42db8529c244f1887cb1ae6d9a6f382/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "COMMERCIAL PORTABLE LATRINE SERVICES — BLUE GRASS ARMY DEPOT (BGAD)",
+   "ref": "W519TC27T3004",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2026-12-21T22:00:00.000Z",
+   "posted": "2026-12-14T15:14:31.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/32ff309f0eb14a31b11905cb93f339c8/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "AXQD222730 Repair HAZMART HVAC",
+   "ref": "W50S8127BA010",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2027-02-02T19:00:00.000Z",
+   "posted": "2026-12-14T15:08:34.000Z",
+   "tag": "Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/84fceb6ecd0047a58dbe16bdc9b41a34/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "WCF Electrical Substation Upgrade",
+   "ref": "2031ZA27R00005",
+   "org": "TREASURY, DEPARTMENT OF THE · BUREAU OF ENGRAVING AND PRINTING",
+   "closes": "2027-02-01T22:00:00.000Z",
+   "posted": "2026-12-14T14:59:50.000Z",
+   "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/c19174d46685441c81ef8d8aacbc6947/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "R408--FY27 Mock Life Safety-Joint Commission Survey",
+   "ref": "36C24827Q0054",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2026-12-15T16:00:00.000Z",
+   "posted": "2026-12-14T14:57:09.000Z",
+   "tag": "Presolicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/c39a9b24b3c04a23b7dcd2c514927c48/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Herbicide application for control of noxious weeds.",
+   "ref": "W912ES27QA020",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2026-12-28T13:00:00.000Z",
+   "posted": "2026-12-14T14:54:38.000Z",
+   "tag": "Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/277ae2a997db415f99c45bbd2d71b1e8/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Business Operation Integration Administrative Services (BOIAS)",
+   "ref": "W911SF-27-R-A003",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2027-01-15T17:00:00.000Z",
+   "posted": "2026-12-14T14:31:29.000Z",
+   "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/a249269e02a14516b1300a4ec009e666/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "(Updated_December 14, 2026) EQPMBF-27-0019, Fish and Wildlife Conference Rm Door Removal. Anchorage AK",
+   "ref": "EQPMBF-27-0019",
+   "org": "GENERAL SERVICES ADMINISTRATION · PUBLIC BUILDINGS SERVICE",
+   "closes": "2026-12-19T01:00:00.000Z",
+   "posted": "2026-12-14T14:23:18.000Z",
+   "tag": "Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/3b552819cb984630bc5f01a9a60f127d/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "FCC Allenwood - Replace HVAC Units - Project 26Z2BE3",
+   "ref": "15BBNF26Q20100004",
+   "org": "JUSTICE, DEPARTMENT OF · FEDERAL PRISON SYSTEM / BUREAU OF PRISONS",
+   "closes": "2026-12-18T16:00:00.000Z",
+   "posted": "2026-12-14T14:21:00.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/430ecdbb8b43458aba850696a0e9a279/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Eagle RD/Holy Cross RD Janitorial Services",
+   "ref": "1240LP27Q0013",
+   "org": "AGRICULTURE, DEPARTMENT OF · FOREST SERVICE",
+   "closes": "2027-01-07T00:00:00.000Z",
+   "posted": "2026-12-14T14:19:09.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/b89b55bb4ceb4478b64413175a1d922c/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Request for Information: STO01 (Operations) SETA Support Services",
+   "ref": "HR001127RE005",
+   "org": "DEPT OF DEFENSE · DEFENSE ADVANCED RESEARCH PROJECTS AGENCY (DARPA)",
+   "closes": "2026-12-24T19:00:00.000Z",
+   "posted": "2026-12-14T14:18:54.000Z",
+   "tag": "Sources Sought · No Set aside used",
+   "url": "https://sam.gov/workspace/contract/opp/b37ab2545db8490bbfeac898a5f94a80/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Request for Information: STO02 (Program) SETA Support Services",
+   "ref": "HR001127RE004",
+   "org": "DEPT OF DEFENSE · DEFENSE ADVANCED RESEARCH PROJECTS AGENCY (DARPA)",
+   "closes": "2026-12-24T19:00:00.000Z",
+   "posted": "2026-12-14T14:16:37.000Z",
+   "tag": "Sources Sought · No Set aside used",
+   "url": "https://sam.gov/workspace/contract/opp/df0274dbf18048ae94bcc1112a84bda0/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Asbestos Abatement Services and Lead Dust Cleaning & Remediation",
+   "ref": "2031ZA27Q00014",
+   "org": "TREASURY, DEPARTMENT OF THE · BUREAU OF ENGRAVING AND PRINTING",
+   "closes": "2027-01-04T19:00:00.000Z",
+   "posted": "2026-12-14T14:00:24.000Z",
+   "tag": "Combined Synopsis/Solicitation · Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
+   "url": "https://sam.gov/workspace/contract/opp/0701e8a434954c37ad0a878574b4cf55/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Replacement of Park Headquarters Administrative Buildings, Lake Sonoma (Sonoma County, CA) and Lake Mendocino (Mendocino County, CA)",
+   "ref": "W912P727S0004",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2027-01-13T19:00:00.000Z",
+   "posted": "2026-12-14T13:54:43.000Z",
+   "tag": "Sources Sought",
+   "url": "https://sam.gov/workspace/contract/opp/e992d2a67e744fa4b988543fa61d5e74/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Z2DA--Install and Upgrade 2nd Floor Duct Work Project 612A4-18-202 VA Medical Center Mather, CA",
+   "ref": "36C26126Q1279",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2027-01-05T22:00:00.000Z",
+   "posted": "2026-12-14T13:42:22.000Z",
+   "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/b9805b0b89af427683aea94553f5d1ea/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Z2DA--Install and Upgrade 2nd Floor Duct Work Project 612A4-18-202 VA Medical Center Mather, CA",
+   "ref": "36C26126Q1279",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2027-01-05T22:00:00.000Z",
+   "posted": "2026-12-14T13:37:52.000Z",
+   "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/bd0d7be724374a898e8ca21be8cd6650/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Super Intelligence Program Support Services (SIPSS) Pre-Solicitation Meeting",
+   "ref": "SIPSSPre-SolicitationMeeting",
+   "org": "PENSION BENEFIT GUARANTY CORPORATION · PENSION BENEFIT GUARANTY CORPORATION",
+   "closes": "2026-12-17T22:00:00.000Z",
+   "posted": "2026-12-14T13:36:10.000Z",
+   "tag": "Presolicitation",
+   "url": "https://sam.gov/workspace/contract/opp/ccc05096e572414594c2d615f686c69c/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Multi-Function Support Services (MFSS) at Naval Hospital Beaufort, Marine Corps Recruit Depot Parris Island, and Marine Corps Air Station Beaufort, SC",
+   "ref": "N6945027R0001",
+   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
+   "closes": "2026-12-21T20:00:00.000Z",
+   "posted": "2026-12-14T13:32:58.000Z",
+   "tag": "Presolicitation · 8(a) Set-Aside (FAR 19.8)",
+   "url": "https://sam.gov/workspace/contract/opp/f9c10a9aa2c8409a892bac25139d619b/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "National Historic Preservation Act (NHPA) Survey and Evaluation",
+   "ref": "W9124827QA001",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2027-01-05T19:00:00.000Z",
+   "posted": "2026-12-14T13:30:51.000Z",
+   "tag": "Combined Synopsis/Solicitation · SBA Certified Women-Owned Small Business (WOSB) Program Set-Aside (FAR 19.15)",
+   "url": "https://sam.gov/workspace/contract/opp/2e29be39c5db478f86be77d6200ca4c8/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Hanscom’s Execution & Rapid Operations (HERO) Area of Interest (AOI) Work Tasks/Small Purchase Orders",
+   "ref": "HERO-FY27-AOI-WT",
+   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
+   "closes": "2027-01-15T04:59:00.000Z",
+   "posted": "2026-12-14T13:29:12.000Z",
+   "tag": "Solicitation · No Set aside used",
+   "url": "https://sam.gov/workspace/contract/opp/b58ea2a1b83349c4a665e3cb4f0bdab2/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Multi-Function Support Services (MFSS) at Naval Hospital Beaufort, Marine Corps Recruit Depot Parris Island, and Marine Corps Air Station Beaufort, SC",
+   "ref": "N6945027R0001",
+   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
+   "closes": "2026-12-21T20:00:00.000Z",
+   "posted": "2026-12-14T13:19:04.000Z",
+   "tag": "Presolicitation · 8(a) Set-Aside (FAR 19.8)",
+   "url": "https://sam.gov/workspace/contract/opp/de896d1e53114f77939d3fec39517f75/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Compensation Tool and Data Reports",
+   "ref": "19AQMM27Q0059",
+   "org": "STATE, DEPARTMENT OF · STATE, DEPARTMENT OF",
+   "closes": "2026-12-18T22:00:00.000Z",
+   "posted": "2026-12-14T13:11:50.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/642f1dc014d2473cb40aa7ce49c75e98/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "PN: 636-27-101-CON, Design-Build, Install Temporary Chillers {OM}",
+   "ref": "36C26327R0003",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2027-01-08T16:00:00.000Z",
+   "posted": "2026-12-14T12:48:05.000Z",
+   "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/5a1fcafebdde4a34bf6ecfa8b650a086/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Z2DZ--Project Number 653-105, Seismic Retrofit of Building 16, Roseburg VAMC, Oregon",
+   "ref": "36C10F26R0084",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2027-01-06T21:00:00.000Z",
+   "posted": "2026-12-14T12:27:49.000Z",
+   "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/66bdad8ae09b41aea83c29ee48a4d36a/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Construction Services for Richford LPOE, Vermont",
+   "ref": "EQPXCAA-27-0001",
+   "org": "GENERAL SERVICES ADMINISTRATION · PUBLIC BUILDINGS SERVICE",
+   "closes": "2027-02-17T19:00:00.000Z",
+   "posted": "2026-12-14T12:26:06.000Z",
+   "tag": "Solicitation · No Set aside used",
+   "url": "https://sam.gov/workspace/contract/opp/5dfcd67421ea4f1aaadfb787a28d444d/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Iowa High School Athletics Digital Advertising",
+   "ref": "W912LP-27-Q-4002",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2026-12-30T16:00:00.000Z",
+   "posted": "2026-12-14T12:20:43.000Z",
+   "tag": "Presolicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/5b197d1eb5d74dc786c4355a2998565a/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "FY27 Electronics and IED Neutralization Course",
+   "ref": "W9124727QA008",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2026-12-28T20:00:00.000Z",
+   "posted": "2026-12-14T12:12:42.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/1cb66baa83a54780bdb1ecddbdb4144e/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Post Wide Fire System Inspection, Testing, and Fire Suppression",
+   "ref": "W9124C27QA004",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2026-12-21T15:00:00.000Z",
+   "posted": "2026-12-14T12:08:11.000Z",
+   "tag": "Combined Synopsis/Solicitation · SBA Certified Women-Owned Small Business (WOSB) Program Set-Aside (FAR 19.15)",
+   "url": "https://sam.gov/workspace/contract/opp/0cc8544a318049279d2c5404bae40f02/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Iowa High School Athletics Digital Advertising",
+   "ref": "W912LP-27-Q-4002",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2026-12-30T16:00:00.000Z",
+   "posted": "2026-12-14T12:00:40.000Z",
+   "tag": "Presolicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/5991a9e9d4a447e8b400b66beb80969f/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "COMMERCIAL PORTABLE LATRINE SERVICES — BLUE GRASS ARMY DEPOT (BGAD)",
+   "ref": "W519TC27T3004",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2026-12-21T22:00:00.000Z",
+   "posted": "2026-12-14T11:58:15.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/c2b64bfeb82c4cd1be739bcff7b68ed8/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "TJRV Grounds Maintenance",
+   "ref": "FA470427R0002",
+   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
+   "closes": "2026-12-16T21:00:00.000Z",
+   "posted": "2026-12-14T11:57:57.000Z",
+   "tag": "Sources Sought · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/46261dc6d0874df0a5d0ac7099f52737/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Combat Arms Training and Maintenance (CATM) Range Cleaning and Filter Replacement Services",
+   "ref": "FA45282827Q0010",
+   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
+   "closes": "2027-01-04T21:00:00.000Z",
+   "posted": "2026-12-14T11:55:34.000Z",
+   "tag": "Sources Sought · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/4869f598996748c383b0d36cf38c3157/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Post Indicator Valve (PIV) Replacement at Togus, VAMC Maine",
+   "ref": "36C24127Q0102",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2027-01-15T20:00:00.000Z",
+   "posted": "2026-12-14T11:45:06.000Z",
+   "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/e7b2537254a9409082269c4f2521f800/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "P233 Air Traffic Control Tower And Flight Simulator Training Facility",
+   "ref": "N6945027R0008",
+   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
+   "closes": "2027-01-14T19:00:00.000Z",
+   "posted": "2026-12-14T11:36:38.000Z",
+   "tag": "Solicitation",
+   "url": "https://sam.gov/workspace/contract/opp/82120cb2f20a4f58b57af06c3cdaab05/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Z2LZ--626-25-104 Garage Suicide Protection",
+   "ref": "36C24927B0002-1",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2026-12-22T19:00:00.000Z",
+   "posted": "2026-12-14T11:30:38.000Z",
+   "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/3c7fb71e72454bbca67616e9db6f149e/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Portlets Service - Eglin AFB, FL",
+   "ref": "FA282327Q0005",
+   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
+   "closes": "2026-12-28T16:00:00.000Z",
+   "posted": "2026-12-14T11:15:43.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/ecf6cdb952464623b900f9108ca0ee20/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "5OWF Feeding the Troops",
+   "ref": "FA480327Q0007",
+   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
+   "closes": "2026-12-29T17:00:00.000Z",
+   "posted": "2026-12-14T09:56:23.000Z",
+   "tag": "Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/835115e81dba466f8fe4e2998008ba34/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Employee Assistance Program – Human Resources Office (HRO)",
+   "ref": "W91SMC27RA001",
+   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
+   "closes": "2026-12-16T17:00:00.000Z",
+   "posted": "2026-12-14T09:56:14.000Z",
+   "tag": "Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/62d4002f308c482ca50bdc96ae3be2ad/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "RFP - Maloney Canine Vet Clinic Addition",
+   "ref": "70US0927R70094253",
+   "org": "HOMELAND SECURITY, DEPARTMENT OF · US SECRET SERVICE",
+   "closes": "2027-01-11T18:00:00.000Z",
+   "posted": "2026-12-14T09:55:58.000Z",
+   "tag": "Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/c494fdd6549c4f41afc2d3bd6722a79c/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Eagle RD/Holy Cross RD Janitorial Services",
+   "ref": "1240LP27Q0013",
+   "org": "AGRICULTURE, DEPARTMENT OF · FOREST SERVICE",
+   "closes": "2027-01-07T00:00:00.000Z",
+   "posted": "2026-12-14T09:47:28.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/9baa00cde30445dc87dbc484007858cb/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "F105--Integrated Pest Control Services for the Oscar G Johnson VA Hospital",
+   "ref": "36C25227Q0064",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2026-12-21T14:00:00.000Z",
+   "posted": "2026-12-14T09:44:56.000Z",
+   "tag": "Solicitation",
+   "url": "https://sam.gov/workspace/contract/opp/2b30fc8dadd843438584d36a1245a678/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Snow removal for WFO Sioux Falls",
+   "ref": "1305M227Q0011",
+   "org": "COMMERCE, DEPARTMENT OF · NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
+   "closes": "2026-12-17T16:00:00.000Z",
+   "posted": "2026-12-14T09:44:09.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/cc5380d048f94e839fe3b9539c0bdf92/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Z1DA--FY27 STATION (PROJ M&O-WPB-27-210) BB CLC Hospice Roof Repairs",
+   "ref": "36C24827Q0189",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2026-12-30T19:00:00.000Z",
+   "posted": "2026-12-14T09:39:35.000Z",
+   "tag": "Combined Synopsis/Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/c88064b1f4cf4b21a6a4738e775b45bb/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Logistics and Maritime Support Services (LMSS), South Florida Ocean Measurement Facility, Dania Beach FL | Request for Information and Industry Day",
+   "ref": "N00167-27-R-RFI9",
+   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
+   "closes": "2027-02-11T00:00:00.000Z",
+   "posted": "2026-12-14T09:33:32.000Z",
+   "tag": "Sources Sought",
+   "url": "https://sam.gov/workspace/contract/opp/f15a21c74d864c978e8ee1883761dc24/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Deep Clean Building 2000 Joint Base San Antonio, TX",
+   "ref": "1835B200078234",
+   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
+   "closes": "2026-12-15T16:00:00.000Z",
+   "posted": "2026-12-14T09:32:56.000Z",
+   "tag": "Sources Sought",
+   "url": "https://sam.gov/workspace/contract/opp/a25d3b457782402ca81033cee02ff0cb/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Underground Storage Tank Fuel Cleaning",
+   "ref": "36C24427Q0094",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2026-12-16T17:00:00.000Z",
+   "posted": "2026-12-14T09:26:20.000Z",
+   "tag": "Solicitation · Veteran-Owned Small Business Set-Aside (specific to Department of Veterans Affairs)",
+   "url": "https://sam.gov/workspace/contract/opp/ef10cf43e9054eec8431d2ae58d5b3d1/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "J045--NEW | CTX Bldg. 94 Toilet and Sink Replacement",
+   "ref": "36C25727Q0145",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2027-01-05T21:00:00.000Z",
+   "posted": "2026-12-14T09:17:42.000Z",
+   "tag": "Combined Synopsis/Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/4c24c549404e48edbfcf8922c2a94265/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "WTX Elevator Inspections and Load Testing Services - Amended",
+   "ref": "36C25727Q0027",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2026-12-29T19:00:00.000Z",
+   "posted": "2026-12-14T09:14:14.000Z",
+   "tag": "Combined Synopsis/Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/afbb742bf8644ffb8343434124eb3965/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Increase Emergency Power",
+   "ref": "36C24126Q0707",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2027-01-15T20:30:00.000Z",
+   "posted": "2026-12-14T08:57:02.000Z",
+   "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/ecdf807431ae4238a0b4a94f6714f474/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "EBO Power Equipment Backup system Maintenance",
+   "ref": "19C02027Q0007",
+   "org": "STATE, DEPARTMENT OF · STATE, DEPARTMENT OF",
+   "closes": "2026-12-18T21:00:00.000Z",
+   "posted": "2026-12-14T08:33:44.000Z",
+   "tag": "Solicitation · No Set aside used",
+   "url": "https://sam.gov/workspace/contract/opp/b25ebe49108d4766be14a4d45c1008a6/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Custodial Services at Aviano Air Base, Italy",
+   "ref": "FA568227R0001",
+   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
+   "closes": "2027-01-15T14:00:00.000Z",
+   "posted": "2026-12-14T08:11:04.000Z",
+   "tag": "Combined Synopsis/Solicitation",
+   "url": "https://sam.gov/workspace/contract/opp/d544614858c34f2587af95a77af9db73/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Custodial Services at Aviano Air Base, Italy",
+   "ref": "FA568227R0001",
+   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
+   "closes": "2027-01-15T14:00:00.000Z",
+   "posted": "2026-12-14T07:57:49.000Z",
+   "tag": "Combined Synopsis/Solicitation",
+   "url": "https://sam.gov/workspace/contract/opp/53b891a028c5450fb445af6ba9f29f69/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "614-27-1-5643-0001 - Project 614-27-101 - Pharmacy USP 800 Phase 2",
+   "ref": "36C24927R0015",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2026-12-30T16:00:00.000Z",
+   "posted": "2026-12-14T07:23:25.000Z",
+   "tag": "Combined Synopsis/Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/9325e61f03124fa48bb34dab85e82dc0/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Bullet Traps Operation and Maintenance/Lead Cleaning for Breach and Shooting Houses",
+   "ref": "N4008527R0025",
+   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
+   "closes": null,
+   "posted": "2026-12-14T06:05:17.000Z",
+   "tag": "Presolicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/ca5a1b22814442cda76e8292350092b3/view",
    "source": "SAM.gov"
   },
   {
@@ -159,846 +999,6 @@
    "posted": "2026-12-11T18:58:21.000Z",
    "tag": "Sources Sought · 8(a) Set-Aside (FAR 19.8)",
    "url": "https://sam.gov/workspace/contract/opp/cbf97b49f7db4025a0989be268e39d77/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "J041--KITCHEN HOOD PMIR - Base 4 OY [605] | POP: 02/01/2027 - 01/31/2032",
-   "ref": "36C26227Q0146",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2027-01-15T17:00:00.000Z",
-   "posted": "2026-12-11T18:25:24.000Z",
-   "tag": "Combined Synopsis/Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
-   "url": "https://sam.gov/workspace/contract/opp/e9ffef2366c940aab5574519ec82db08/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "AEDQ Compliance Underground Fuel Storage",
-   "ref": "36C262-27-AP-1267",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-16T22:00:00.000Z",
-   "posted": "2026-12-11T17:55:49.000Z",
-   "tag": "Solicitation · No Set aside used",
-   "url": "https://sam.gov/workspace/contract/opp/7aac571f21e247c4a67e739bc447655b/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Y--Provide General Construction Services - CHCH",
-   "ref": "140PP027R0027",
-   "org": "INTERIOR, DEPARTMENT OF THE · NATIONAL PARK SERVICE",
-   "closes": "2026-12-26T18:00:00.000Z",
-   "posted": "2026-12-11T17:55:07.000Z",
-   "tag": "Presolicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/6e86a1411cad4e79a8a92d76112b605d/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Grand Jury & Deposition Court Reporting Services; USAO, District of Vermont",
-   "ref": "15JA0527Q00000028",
-   "org": "JUSTICE, DEPARTMENT OF · OFFICES, BOARDS AND DIVISIONS",
-   "closes": "2027-01-08T18:00:00.000Z",
-   "posted": "2026-12-11T17:49:05.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/9d6130071bdc450b93c8222cf919d263/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Z--Interior Painting Natl Weather Service Mobile,AL",
-   "ref": "1305M327Q0064",
-   "org": "COMMERCE, DEPARTMENT OF · NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
-   "closes": "2026-12-16T22:00:00.000Z",
-   "posted": "2026-12-11T17:39:25.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/e6cff21ff1344738861d12fb66d6a1ab/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "ICEX Program / Operation Ice Camp: Arctic Operations and Engineering Support",
-   "ref": "W911KB27RA018",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2027-01-11T23:00:00.000Z",
-   "posted": "2026-12-11T17:01:54.000Z",
-   "tag": "Combined Synopsis/Solicitation · 8(a) Set-Aside (FAR 19.8)",
-   "url": "https://sam.gov/workspace/contract/opp/23927b8052764d7fb7c505156a1dd104/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "232 Risk Mitigation Framework Consulting Services",
-   "ref": "APP-H-2027-082",
-   "org": "HOUSING AND URBAN DEVELOPMENT, DEPARTMENT OF · HOUSING AND URBAN DEVELOPMENT, DEPARTMENT OF",
-   "closes": "2027-01-04T19:00:00.000Z",
-   "posted": "2026-12-11T16:59:14.000Z",
-   "tag": "Sources Sought · No Set aside used",
-   "url": "https://sam.gov/workspace/contract/opp/751e62244ee14368b4a8330905406ee1/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Northwest Joint Regional Correctional Facility FFS",
-   "ref": "W5168W-27-R-A020",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2027-01-28T18:01:00.000Z",
-   "posted": "2026-12-11T16:41:08.000Z",
-   "tag": "Solicitation",
-   "url": "https://sam.gov/workspace/contract/opp/3dd42516e13f44dba35d6da13eecdcb8/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "R408--VA-27-00011003 - DIAMOND (New Requirement)",
-   "ref": "36C10B27Q0090",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-14T22:00:00.000Z",
-   "posted": "2026-12-11T16:28:42.000Z",
-   "tag": "Presolicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
-   "url": "https://sam.gov/workspace/contract/opp/9c4d39e770854d44a14c8a2e9bb3283a/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Demolition of an existing building, Site Improvements and construction of a Modular Office Building at the US Merchant Marine Academy Campus, Kings Point, NY",
-   "ref": "W912DS27BA004",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2026-12-15T19:00:00.000Z",
-   "posted": "2026-12-11T16:27:41.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/9f5d9a2fffdf4c22add1ae0fc2ba0a6e/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Information Management and Information Access Support Services",
-   "ref": "HQ003427RE007",
-   "org": "DEPT OF DEFENSE · WASHINGTON HEADQUARTERS SERVICES (WHS)",
-   "closes": "2026-12-23T15:00:00.000Z",
-   "posted": "2026-12-11T16:16:47.000Z",
-   "tag": "Solicitation",
-   "url": "https://sam.gov/workspace/contract/opp/1fcb46c4d02c4c72863ee70f9740316e/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Janitorial Services Base+4 - Florence SC",
-   "ref": "124PSA27Q0065",
-   "org": "AGRICULTURE, DEPARTMENT OF · USDA, DEPARTMENTAL ADMINISTRATION",
-   "closes": "2026-12-16T14:00:00.000Z",
-   "posted": "2026-12-11T16:12:28.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/e1d903600c264e5cb9e92d813ac17f5d/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "MCI West Barracks Industrialized Construction Projects for Barracks via Other Transaction Authority (10 USC 2808a)",
-   "ref": "N6247327R0012",
-   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
-   "closes": "2026-12-14T22:00:00.000Z",
-   "posted": "2026-12-11T16:09:28.000Z",
-   "tag": "Solicitation",
-   "url": "https://sam.gov/workspace/contract/opp/4645f41b7a154520b35b84802a18cd3a/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Grease, Sand Traps, Oil & Water Separator BPA",
-   "ref": "FA469027Q0003",
-   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
-   "closes": "2026-12-18T19:00:00.000Z",
-   "posted": "2026-12-11T16:02:15.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/6c94de094fd84b23bef68d48fcb34897/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Pest Control Support Services at Naval Weapons Station Earle",
-   "ref": "N4008527R0009",
-   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
-   "closes": "2026-12-16T16:00:00.000Z",
-   "posted": "2026-12-11T16:01:15.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/938241804a404686b48fb58fd2be5379/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "N059--FY27 Services (1X) - St. Albans VAMC Fire Alarm System Upgrade - 630",
-   "ref": "36C24227Q0199",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-18T17:00:00.000Z",
-   "posted": "2026-12-11T16:00:21.000Z",
-   "tag": "Sources Sought · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/d531f7c7845f4b51b7105efddd5a43a1/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "F--10551 AZRU TRIM AND REMOVE HAZARD TREE",
-   "ref": "140PP027Q0066",
-   "org": "INTERIOR, DEPARTMENT OF THE · DEPARTMENTAL OFFICES",
-   "closes": "2026-12-28T18:00:00.000Z",
-   "posted": "2026-12-11T15:57:19.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/4502550e5c1c4b59bbaecfeb4a33e518/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "S208--TREE CARE MANAGEMENT SERVICE",
-   "ref": "36C25227Q0054",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-16T16:00:00.000Z",
-   "posted": "2026-12-11T15:47:44.000Z",
-   "tag": "Solicitation",
-   "url": "https://sam.gov/workspace/contract/opp/042c323b72154ef2952f739ea84a384e/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "OHARNG Recruiting and Retention Broadcasting Advertising Services",
-   "ref": "W9136427QA009",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2026-12-18T17:00:00.000Z",
-   "posted": "2026-12-11T15:41:15.000Z",
-   "tag": "Sources Sought · No Set aside used",
-   "url": "https://sam.gov/workspace/contract/opp/fdb19c1c7817440bac2df9e0c373ca86/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Portable Latrines Rental- DLA San Diego, CA",
-   "ref": "SP3300-27-Q-0059",
-   "org": "DEPT OF DEFENSE · DEFENSE LOGISTICS AGENCY",
-   "closes": "2027-12-21T18:00:00.000Z",
-   "posted": "2026-12-11T15:38:00.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/a1a495e6a1314a35a34f9e8d3f777aba/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "J091--Aboveground Fuel Tank Inspection Services - Kansas City VAMC",
-   "ref": "36C25527Q0047",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-18T22:00:00.000Z",
-   "posted": "2026-12-11T15:36:49.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/0f64f431244342d19c92a87de4bcca68/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "MDVL219100 - Construct Base Supply Warehouse at the 186th ARW",
-   "ref": "W50S7J26BA004-PS",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2026-12-28T21:00:00.000Z",
-   "posted": "2026-12-11T15:33:29.000Z",
-   "tag": "Presolicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/7f65f241bc564e1cb7f83c49bec023b6/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "WCF Electrical Substation Upgrade",
-   "ref": "2031ZA27R00005",
-   "org": "TREASURY, DEPARTMENT OF THE · BUREAU OF ENGRAVING AND PRINTING",
-   "closes": "2027-02-01T22:00:00.000Z",
-   "posted": "2026-12-11T15:24:46.000Z",
-   "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
-   "url": "https://sam.gov/workspace/contract/opp/64433dceced349359a7319498e7fe6be/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "J091--Aboveground Fuel Tank Inspection Services - Kansas City VAMC",
-   "ref": "36C25527Q0047",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-18T22:00:00.000Z",
-   "posted": "2026-12-11T15:21:25.000Z",
-   "tag": "Solicitation",
-   "url": "https://sam.gov/workspace/contract/opp/7bc08bd0dac5428da40fcef92fa4fb3b/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "373 Mold Remediation",
-   "ref": "FA441727Q0010",
-   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
-   "closes": "2026-12-18T19:30:00.000Z",
-   "posted": "2026-12-11T15:20:54.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/45e8d024a37d4f61ad63c5413fd3f8d6/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "1305M327Q0066 Janitorial Services for the North Platte, NE Weather Forecast Office",
-   "ref": "1305M327Q066",
-   "org": "COMMERCE, DEPARTMENT OF · NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
-   "closes": "2026-12-17T21:00:00.000Z",
-   "posted": "2026-12-11T15:18:53.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/6145fc36c65141b48b4bb8eb873f4913/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Bridger-Teton HVAC Preventative Maintenance Service - Jackson Ranger District",
-   "ref": "1240LS27Q0007",
-   "org": "AGRICULTURE, DEPARTMENT OF · FOREST SERVICE",
-   "closes": "2026-12-18T21:00:00.000Z",
-   "posted": "2026-12-11T15:18:28.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/95b927a3668b4c4f8960aaa0f39783e8/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "S--Non-personal janitorial svcs for NWS Goodland KS",
-   "ref": "1305M327Q0032",
-   "org": "COMMERCE, DEPARTMENT OF · NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
-   "closes": "2026-12-16T17:00:00.000Z",
-   "posted": "2026-12-11T15:08:09.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/c87be49baf3a4c0186b8859790fb6265/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Asbestos Abatement",
-   "ref": "N0017827Q6638",
-   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
-   "closes": "2026-12-18T17:00:00.000Z",
-   "posted": "2026-12-11T14:58:17.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/b75b0ab666514316881fade619d94b69/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Z2DA--FY27 NRM RENOVATE SURGICAL SUITE PHASE II",
-   "ref": "36C24627B0002",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2027-01-15T14:00:00.000Z",
-   "posted": "2026-12-11T14:57:44.000Z",
-   "tag": "Solicitation · No Set aside used",
-   "url": "https://sam.gov/workspace/contract/opp/5a639298c4194dff9e86ea67ce706420/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "S--Janitorial Services for the North Platte, NE WFO",
-   "ref": "1305M327Q0066",
-   "org": "COMMERCE, DEPARTMENT OF · NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
-   "closes": "2026-12-17T21:00:00.000Z",
-   "posted": "2026-12-11T14:47:30.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/af2fa81b44024475b5bc376a98631823/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Janitorial Services for the North Platte, NE WFO",
-   "ref": "1305M327Q0066",
-   "org": "COMMERCE, DEPARTMENT OF · NATIONAL OCEANIC AND ATMOSPHERIC ADMINISTRATION",
-   "closes": "2026-12-17T21:00:00.000Z",
-   "posted": "2026-12-11T14:47:24.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/1dca9ca5771b455ba5b079dd95cee92b/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "TXARNG Catered Meal Services - January 2027 Event in North-Central Texas",
-   "ref": "W912L127Q1006",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2026-12-23T16:00:00.000Z",
-   "posted": "2026-12-11T14:44:51.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/3522515bdd38420bb850b30bcc0f9f71/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "ARIZONA-NEVADA GROUP OPTIMIZED REMEDIATION CONTRACT",
-   "ref": "W912PL27RA005",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2026-12-31T10:00:00.000Z",
-   "posted": "2026-12-11T14:44:37.000Z",
-   "tag": "Presolicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/b48b337bf1164cbcb29815c2849b12a9/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "RM16-1405 BUILDING 592 RENOVATIONS",
-   "ref": "N4008527R0017",
-   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
-   "closes": "2026-12-18T19:00:00.000Z",
-   "posted": "2026-12-11T14:35:18.000Z",
-   "tag": "Solicitation · 8(a) Set-Aside (FAR 19.8)",
-   "url": "https://sam.gov/workspace/contract/opp/ce7824b6b1fe48d1aa3dc068a6653469/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "RM16-1405 BUILDING 592 RENOVATIONS",
-   "ref": "N4008527R0017",
-   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
-   "closes": "2026-12-18T19:00:00.000Z",
-   "posted": "2026-12-11T14:32:46.000Z",
-   "tag": "Solicitation · 8(a) Set-Aside (FAR 19.8)",
-   "url": "https://sam.gov/workspace/contract/opp/0de9db80da9b41909302af75a365fd83/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "NTX VAMC Utility Tunnel Pump Room Amendment 0001",
-   "ref": "36C25727Q0097",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-16T16:00:00.000Z",
-   "posted": "2026-12-11T14:32:22.000Z",
-   "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
-   "url": "https://sam.gov/workspace/contract/opp/2417470982b04e0c82c04c796ed8aa20/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "FA445227R0003_43d Air Mobility Operations Group_Building 720 Cabling",
-   "ref": "FA445227R0003",
-   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
-   "closes": "2026-12-15T21:00:00.000Z",
-   "posted": "2026-12-11T14:29:53.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/889d8ffef41342aeaa968a23af1ef66e/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Translation Services BPA - IAAFA",
-   "ref": "FA301627Q0017",
-   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
-   "closes": "2026-12-17T20:00:00.000Z",
-   "posted": "2026-12-11T14:25:37.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/53fa77325fdd4fd1a62c85e0a165a533/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "TEGUC - Cold Rooms for Morgue in Choluteca",
-   "ref": "19H08027R0003",
-   "org": "STATE, DEPARTMENT OF · STATE, DEPARTMENT OF",
-   "closes": "2027-01-22T15:00:00.000Z",
-   "posted": "2026-12-11T14:14:06.000Z",
-   "tag": "Combined Synopsis/Solicitation · No Set aside used",
-   "url": "https://sam.gov/workspace/contract/opp/8749da479a91406fbc05d23309b40fac/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Z2DA--FY27 NRM - 509-22-700 EHRM IU Uptown - Construction",
-   "ref": "36C77627R0033",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2027-02-09T18:00:00.000Z",
-   "posted": "2026-12-11T14:11:38.000Z",
-   "tag": "Presolicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
-   "url": "https://sam.gov/workspace/contract/opp/6e492a9d105d4b15ac397f44e6bc61bd/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "JBER Range Control Sound System Repair & Upgrade (Record, Newton, Zero, & Grezellka Ranges)",
-   "ref": "W912D027QA004",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2027-01-09T02:00:00.000Z",
-   "posted": "2026-12-11T14:03:38.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/824a5c7bc6e04722a18352c0a0b7fc9c/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "B-21 Weapons Load Trainer (WLT)",
-   "ref": "W912DQ279A003",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": null,
-   "posted": "2026-12-11T13:54:57.000Z",
-   "tag": "Presolicitation",
-   "url": "https://sam.gov/workspace/contract/opp/25fdb04159e541f9abc6466bfec4b451/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Y--Loxahatchee NWR Multi-Container Quarters Project",
-   "ref": "140FF027Q0093",
-   "org": "INTERIOR, DEPARTMENT OF THE · DEPARTMENTAL OFFICES",
-   "closes": "2027-01-06T19:00:00.000Z",
-   "posted": "2026-12-11T13:53:51.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/e9b1888777384b579831267f6460f435/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Design/Build Maintenance and Repair Army Reserve (MRAR), Area Maintenance Support Activity (AMSA) 21, JBMDL, NJ",
-   "ref": "W912QR26RA062",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2027-02-21T19:00:00.000Z",
-   "posted": "2026-12-11T13:53:14.000Z",
-   "tag": "Presolicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/697686cec76849b582cb67b0d30bda3c/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "MCI West Barracks Industrialized Construction Projects for Barracks via Other Transaction Authority (10 USC 2808a)",
-   "ref": "N6247327R0012",
-   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
-   "closes": "2026-12-14T22:00:00.000Z",
-   "posted": "2026-12-11T13:50:41.000Z",
-   "tag": "Solicitation",
-   "url": "https://sam.gov/workspace/contract/opp/bacc58f6eab64a568839b23e717a7e87/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "W912HN27SA001 Joint Deployment Warfighting Complex (JDWC), Fort Bragg, NC, Progressive Design-Build OT Solicitation",
-   "ref": "W912HN27SA001",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2027-01-06T21:00:00.000Z",
-   "posted": "2026-12-11T13:44:36.000Z",
-   "tag": "Solicitation",
-   "url": "https://sam.gov/workspace/contract/opp/ea5c228e92434065a92a6a04b81f8834/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Portlets Service - Eglin AFB, FL",
-   "ref": "FA282327Q0005",
-   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
-   "closes": "2026-12-28T16:00:00.000Z",
-   "posted": "2026-12-11T13:43:16.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/9e7d64ab7b074074ae4e518f73240b57/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "DRAFT-W912HN27SA001 Joint Deployment Warfighting Complex (JDWC), Fort Bragg, NC, Progressive Design-Build OT Solicitation",
-   "ref": "W912HN27SA001",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2027-01-06T21:00:00.000Z",
-   "posted": "2026-12-11T13:37:05.000Z",
-   "tag": "Solicitation",
-   "url": "https://sam.gov/workspace/contract/opp/9954f119b8784c01b3506cb13496c547/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "F--10551 AZRU TRIM AND REMOVE HAZARD TREE",
-   "ref": "140PP027Q0066",
-   "org": "INTERIOR, DEPARTMENT OF THE · DEPARTMENTAL OFFICES",
-   "closes": "2026-12-28T18:00:00.000Z",
-   "posted": "2026-12-11T13:33:46.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/8986042e12ef46378027521fb0427fe2/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Z1DA--FY27 Services (1X) - Brooklyn Sliding Gate Installation - 630",
-   "ref": "36C24227Q0198",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-18T17:00:00.000Z",
-   "posted": "2026-12-11T13:30:43.000Z",
-   "tag": "Sources Sought",
-   "url": "https://sam.gov/workspace/contract/opp/aff532f9df5341fea7d8c8bfed4f41da/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "H245--FY27 - VA WNY Backflow Testing (B 4OPT)",
-   "ref": "36C24227Q0195",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2027-01-04T15:00:00.000Z",
-   "posted": "2026-12-11T13:21:05.000Z",
-   "tag": "Presolicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/9ddf47fa6b3b4a2b9317c23213db0ce7/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "12445127B0002 AZ Halfmoon Ranch House HVAC Installation",
-   "ref": "12445127B0002",
-   "org": "AGRICULTURE, DEPARTMENT OF · FOREST SERVICE",
-   "closes": "2027-01-15T19:00:00.000Z",
-   "posted": "2026-12-11T13:20:18.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/53e75168b1984402a0de9dbfcfe5bbaa/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Veteran Outreach Advertising Service",
-   "ref": "36C25027Q0081",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-18T17:00:00.000Z",
-   "posted": "2026-12-11T13:17:33.000Z",
-   "tag": "Combined Synopsis/Solicitation · No Set aside used",
-   "url": "https://sam.gov/workspace/contract/opp/fad1f65d7b83488a9f9f5baf51d07982/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Underground Storage Tank Cleaning, Inspection, Testing",
-   "ref": "36C24427Q0095",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-15T17:00:00.000Z",
-   "posted": "2026-12-11T13:09:21.000Z",
-   "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
-   "url": "https://sam.gov/workspace/contract/opp/220ade0144424822a73fbd64034aca33/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Marine Resource Technical Services Throughout the Naval Facilities Engineering Systems Command (NAVFAC) Pacific Area of Responsibility",
-   "ref": "N6274227R1801",
-   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
-   "closes": "2026-12-22T00:00:00.000Z",
-   "posted": "2026-12-11T13:01:56.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Partial",
-   "url": "https://sam.gov/workspace/contract/opp/4ab97d31c14046b2917b98478f0a893c/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "USCG Base Miami Beach Recurring Pool Maintenance Services",
-   "ref": "70ZL26-27-BMBPoolServices",
-   "org": "HOMELAND SECURITY, DEPARTMENT OF · US COAST GUARD",
-   "closes": "2026-12-26T13:00:00.000Z",
-   "posted": "2026-12-11T13:01:47.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/e8131aafcab848249547c9411e0bb642/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "S208--Grounds Maintenance Service/Snow Removal VA Oklahoma City health care Base With four yearly options",
-   "ref": "36C25927Q0014",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-16T20:00:00.000Z",
-   "posted": "2026-12-11T12:57:35.000Z",
-   "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
-   "url": "https://sam.gov/workspace/contract/opp/1bf8fbefb0124c4eb83215c9ebcfada7/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "ARIZONA-NEVADA GROUP OPTIMIZED REMEDIATION CONTRACT",
-   "ref": "W912PL27RA005",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2026-12-31T10:00:00.000Z",
-   "posted": "2026-12-11T12:57:02.000Z",
-   "tag": "Presolicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/4e15d741a439408b98c9f208b8e716b1/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Sources Sought",
-   "ref": "W912DR27RA014",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2026-12-29T16:00:00.000Z",
-   "posted": "2026-12-11T12:55:37.000Z",
-   "tag": "Sources Sought",
-   "url": "https://sam.gov/workspace/contract/opp/958e0c0717234796b69636b7b66b9f80/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Base Operations Support Services For NSA Annapolis and US Naval Academy, Annapolis, Maryland",
-   "ref": "N6247027R0017",
-   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
-   "closes": "2027-02-02T19:00:00.000Z",
-   "posted": "2026-12-11T12:37:46.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/146483611745404e9cb5e2ac38b6e37f/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "CAP 96800 Shipping and Receiving Building, Fort Bliss, Texas",
-   "ref": "W9126G27RA019",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2027-02-09T20:00:00.000Z",
-   "posted": "2026-12-11T12:28:26.000Z",
-   "tag": "Solicitation",
-   "url": "https://sam.gov/workspace/contract/opp/a2c8eec64d7448ebb3c193595ce9b366/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Underground Storage Tank Fuel Cleaning",
-   "ref": "36C24427Q0094",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-14T21:00:00.000Z",
-   "posted": "2026-12-11T12:17:14.000Z",
-   "tag": "Solicitation · Veteran-Owned Small Business Set-Aside (specific to Department of Veterans Affairs)",
-   "url": "https://sam.gov/workspace/contract/opp/d8a605fc2bef4e43b4216d9e979a6bca/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Z1DA--FY27 STATION (PROJ M&O-WPB-27-210) BB CLC Hospice Roof Repairs",
-   "ref": "36C24827Q0189",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-30T19:00:00.000Z",
-   "posted": "2026-12-11T12:14:54.000Z",
-   "tag": "Combined Synopsis/Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
-   "url": "https://sam.gov/workspace/contract/opp/7127d438f662438aa6581a12d92318e3/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "CAP 96800 Shipping and Receiving Building, Fort Bliss, Texas.",
-   "ref": "W9126G27RA019",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2027-02-09T20:00:00.000Z",
-   "posted": "2026-12-11T12:10:00.000Z",
-   "tag": "Solicitation",
-   "url": "https://sam.gov/workspace/contract/opp/677047f2da12432c86ef8237935fb664/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Z1DA--FY27 STATION (PROJ M&O-WPB-27-210) BB CLC Hospice Roof Repairs",
-   "ref": "36C24827Q0189",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-30T19:00:00.000Z",
-   "posted": "2026-12-11T12:08:12.000Z",
-   "tag": "Combined Synopsis/Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
-   "url": "https://sam.gov/workspace/contract/opp/0d75fcd9eb4a44dda30be10476bff41e/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Y1DA--598-CSI-121 OR 2F Hybrid Room Install - JLM",
-   "ref": "36C25627Q0222",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2027-01-04T22:00:00.000Z",
-   "posted": "2026-12-11T12:07:38.000Z",
-   "tag": "Sources Sought · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
-   "url": "https://sam.gov/workspace/contract/opp/95581bce0c314d168f3fa7cc175970e6/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "USAFA CADET FALCONRY SERVICES",
-   "ref": "USAFAFALCONRY",
-   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
-   "closes": "2026-12-28T23:00:00.000Z",
-   "posted": "2026-12-11T12:02:29.000Z",
-   "tag": "Sources Sought · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/8f647110a0cc40eb9327e14a40bd3a30/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Apache Alert Mission Complex",
-   "ref": "W912ER26RA016",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2027-02-26T16:00:00.000Z",
-   "posted": "2026-12-11T11:55:17.000Z",
-   "tag": "Solicitation",
-   "url": "https://sam.gov/workspace/contract/opp/81992a7413ef4fd799a5a321ef9ff245/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "5OWF Feeding the Troops",
-   "ref": "FA480327Q0007",
-   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
-   "closes": "2026-12-29T17:00:00.000Z",
-   "posted": "2026-12-11T11:51:56.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/7bca5f5714494c87bb85cb6d8ecc8b2d/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Landscaping, Grounds & Lawn Care, and Gardening Services – U.S. Consulate General Merida, Mexico",
-   "ref": "19MX5227Q0001",
-   "org": "STATE, DEPARTMENT OF · STATE, DEPARTMENT OF",
-   "closes": "2027-03-10T20:00:00.000Z",
-   "posted": "2026-12-11T11:50:21.000Z",
-   "tag": "Solicitation · No Set aside used",
-   "url": "https://sam.gov/workspace/contract/opp/77c806a2fa2a4dbe9bac121d3a6cb4a6/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "S--Estes Janitorial Service",
-   "ref": "140RR027Q0020",
-   "org": "INTERIOR, DEPARTMENT OF THE · DEPARTMENTAL OFFICES",
-   "closes": "2027-01-07T22:00:00.000Z",
-   "posted": "2026-12-11T11:43:31.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/0cb1fed511154aad805f1aeda31be655/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Equipment Hauling / Disposition Services via Flatbed Trailer",
-   "ref": "W91QV127QA004",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2026-12-16T14:00:00.000Z",
-   "posted": "2026-12-11T11:41:00.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/2463498be2a14eccb7fcc61a4fcd8454/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Class of 1961 Reconciliation Plaza Maintenance (UPDATED)",
-   "ref": "W911SD27QA021",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2026-12-22T12:00:00.000Z",
-   "posted": "2026-12-11T11:39:11.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/95de902425fb4e25bd62114834408b4a/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "PreSolicitation Step 1 Court Security Project Construction Colmer FBCT Hattiesburg, MS",
-   "ref": "47PB5227R0006",
-   "org": "GENERAL SERVICES ADMINISTRATION · PUBLIC BUILDINGS SERVICE",
-   "closes": "2027-01-08T22:00:00.000Z",
-   "posted": "2026-12-11T11:37:48.000Z",
-   "tag": "Presolicitation · No Set aside used",
-   "url": "https://sam.gov/workspace/contract/opp/4165027c5b1640fea6462e836ea7428e/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Pine Ridge LED Lighting Replacement",
-   "ref": "75H70127R00016",
-   "org": "HEALTH AND HUMAN SERVICES, DEPARTMENT OF · INDIAN HEALTH SERVICE",
-   "closes": "2027-01-29T20:00:00.000Z",
-   "posted": "2026-12-11T11:37:35.000Z",
-   "tag": "Presolicitation · Indian Small Business Economic Enterprise",
-   "url": "https://sam.gov/workspace/contract/opp/2215fb6809c842bdb788e0deae7327b8/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "PreSolicitation Step 1 Court Security Project Construction Colmer FBCT Hattiesburg, MS",
-   "ref": "47PB5227R0006",
-   "org": "GENERAL SERVICES ADMINISTRATION · PUBLIC BUILDINGS SERVICE",
-   "closes": "2027-01-08T22:00:00.000Z",
-   "posted": "2026-12-11T11:31:37.000Z",
-   "tag": "Presolicitation · No Set aside used",
-   "url": "https://sam.gov/workspace/contract/opp/d0cb2a6c00714b368d7cfff3d45815bb/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "NRCS Tennessee Archeological Site Investigations BPA Call Order",
-   "ref": "REQ1180532",
-   "org": "AGRICULTURE, DEPARTMENT OF · FARM PRODUCTION AND CONSERVATION BUSINESS CENTER",
-   "closes": "2026-12-26T22:00:00.000Z",
-   "posted": "2026-12-11T11:17:20.000Z",
-   "tag": "Presolicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/994d762e1d154b3c9dd2e33a91a1c0d1/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "VHA Black Hills Building 65 Bat Mitigation Solicitation",
-   "ref": "36C26327Q0168",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-28T23:00:00.000Z",
-   "posted": "2026-12-11T11:15:34.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/f486c0a56f9644e2b4cfde4a3f17a1ca/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Class of 1961 Reconciliation Plaza Maintenance (UPDATED)",
-   "ref": "W911SD27QA021",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2026-12-22T12:00:00.000Z",
-   "posted": "2026-12-11T11:13:54.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/440c38c140fc47008447bfe12b106066/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Fuel Cell Hangar Cosntruction",
-   "ref": "W50S8327BA002",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2027-01-12T15:00:00.000Z",
-   "posted": "2026-12-11T11:09:58.000Z",
-   "tag": "Solicitation",
-   "url": "https://sam.gov/workspace/contract/opp/c795bac3dd724a388e11f64664acbb83/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Catered Meals",
-   "ref": "M-27-A31-R-000064",
-   "org": "JUSTICE, DEPARTMENT OF · US MARSHALS SERVICE",
-   "closes": "2026-12-23T22:00:00.000Z",
-   "posted": "2026-12-11T10:59:20.000Z",
-   "tag": "Combined Synopsis/Solicitation · Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
-   "url": "https://sam.gov/workspace/contract/opp/ee145b4238b44571ab75d61d8ef2a1e0/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Building 434 Roof Repair",
-   "ref": "N40085-26-RFPRFQ-NEW-LONDON-ROICC-0049",
-   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
-   "closes": "2027-01-12T19:00:00.000Z",
-   "posted": "2026-12-11T10:58:16.000Z",
-   "tag": "Solicitation · 8(a) Set-Aside (FAR 19.8)",
-   "url": "https://sam.gov/workspace/contract/opp/706bbf07df664e38b032e88285282670/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Employee Assistance Program – Human Resources Office (HRO)",
-   "ref": "W91SMC27RA001",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2026-12-16T17:00:00.000Z",
-   "posted": "2026-12-11T10:56:39.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/63fe0d3cdaba4bdaa3e0bc0a2339c69a/view",
    "source": "SAM.gov"
   }
  ]
