@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:45:52.895Z",
+ "updated": "2026-12-15T18:26:42.005Z",
  "items": [
   {
    "title": "RENOVATION OF BUILDING 704 FOR CNRK OFFICE USE AT CFAC",
@@ -349,16 +349,6 @@
    "posted": "2026-12-14T14:59:50.000Z",
    "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
    "url": "https://sam.gov/workspace/contract/opp/c19174d46685441c81ef8d8aacbc6947/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "R408--FY27 Mock Life Safety-Joint Commission Survey",
-   "ref": "36C24827Q0054",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2026-12-15T16:00:00.000Z",
-   "posted": "2026-12-14T14:57:09.000Z",
-   "tag": "Presolicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
-   "url": "https://sam.gov/workspace/contract/opp/c39a9b24b3c04a23b7dcd2c514927c48/view",
    "source": "SAM.gov"
   },
   {
@@ -752,16 +742,6 @@
    "source": "SAM.gov"
   },
   {
-   "title": "Deep Clean Building 2000 Joint Base San Antonio, TX",
-   "ref": "1835B200078234",
-   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
-   "closes": "2026-12-15T16:00:00.000Z",
-   "posted": "2026-12-14T09:32:56.000Z",
-   "tag": "Sources Sought",
-   "url": "https://sam.gov/workspace/contract/opp/a25d3b457782402ca81033cee02ff0cb/view",
-   "source": "SAM.gov"
-  },
-  {
    "title": "Underground Storage Tank Fuel Cleaning",
    "ref": "36C24427Q0094",
    "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
@@ -999,6 +979,26 @@
    "posted": "2026-12-11T18:58:21.000Z",
    "tag": "Sources Sought · 8(a) Set-Aside (FAR 19.8)",
    "url": "https://sam.gov/workspace/contract/opp/cbf97b49f7db4025a0989be268e39d77/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "J041--KITCHEN HOOD PMIR - Base 4 OY [605] | POP: 02/01/2027 - 01/31/2032",
+   "ref": "36C26227Q0146",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2027-01-15T17:00:00.000Z",
+   "posted": "2026-12-11T18:25:24.000Z",
+   "tag": "Combined Synopsis/Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
+   "url": "https://sam.gov/workspace/contract/opp/e9ffef2366c940aab5574519ec82db08/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "AEDQ Compliance Underground Fuel Storage",
+   "ref": "36C262-27-AP-1267",
+   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
+   "closes": "2026-12-16T22:00:00.000Z",
+   "posted": "2026-12-11T17:55:49.000Z",
+   "tag": "Solicitation · No Set aside used",
+   "url": "https://sam.gov/workspace/contract/opp/7aac571f21e247c4a67e739bc447655b/view",
    "source": "SAM.gov"
   }
  ]

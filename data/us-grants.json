@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-15T06:45:52.895Z",
+ "updated": "2026-12-15T18:26:42.005Z",
  "items": [
+  {
+   "title": "Centers of Excellence in Genomic Science (RM1 Clinical Trial Optional)",
+   "org": "National Institutes of Health",
+   "ref": "PAR-28-064",
+   "closes": "2029-06-27",
+   "closesText": "",
+   "posted": "2026-12-15",
+   "url": "https://www.grants.gov/search-results-detail/360642",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)",
+   "org": "National Institutes of Health",
+   "ref": "PAR-28-096",
+   "closes": "2029-09-25",
+   "closesText": "",
+   "posted": "2026-12-15",
+   "url": "https://www.grants.gov/search-results-detail/362722",
+   "source": "Grants.gov"
+  },
   {
    "title": "Cultural Property Agreement Implementation Grants",
    "org": "Bureau Of Educational and Cultural Affairs",
@@ -49,46 +69,6 @@
    "closesText": "",
    "posted": "2026-12-14",
    "url": "https://www.grants.gov/search-results-detail/358942",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
-   "org": "National Institutes of Health",
-   "ref": "RFA-LM-28-003",
-   "closes": "2027-02-19",
-   "closesText": "",
-   "posted": "2026-12-11",
-   "url": "https://www.grants.gov/search-results-detail/361282",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)",
-   "org": "National Institutes of Health",
-   "ref": "RFA-LM-28-004",
-   "closes": "2027-02-19",
-   "closesText": "",
-   "posted": "2026-12-11",
-   "url": "https://www.grants.gov/search-results-detail/361281",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "OJP FY 2026 Special Attorneys Program Round 13",
-   "org": "Bureau of Justice Assistance",
-   "ref": "O-BJA-2026-172838",
-   "closes": "2027-01-06",
-   "closesText": "",
-   "posted": "2026-12-11",
-   "url": "https://www.grants.gov/search-results-detail/364375",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Preventive Health and Health Services Block Grant - 2027",
-   "org": "Centers for Disease Control-PHIC",
-   "ref": "CDC-RFA-PW-27-2700",
-   "closes": null,
-   "closesText": "Forecast",
-   "posted": "2026-12-11",
-   "url": "https://www.grants.gov/search-results-detail/364377",
    "source": "Grants.gov"
   },
   {
@@ -159,6 +139,46 @@
    "closesText": "",
    "posted": "2026-12-11",
    "url": "https://www.grants.gov/search-results-detail/364376",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-LM-28-003",
+   "closes": "2027-02-19",
+   "closesText": "",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/361282",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Network of the National Library of Medicine Training Center (U24 Clinical Trial Not Allowed)",
+   "org": "National Institutes of Health",
+   "ref": "RFA-LM-28-004",
+   "closes": "2027-02-19",
+   "closesText": "",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/361281",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "OJP FY 2026 Special Attorneys Program Round 13",
+   "org": "Bureau of Justice Assistance",
+   "ref": "O-BJA-2026-172838",
+   "closes": "2027-01-06",
+   "closesText": "",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/364375",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Preventive Health and Health Services Block Grant - 2027",
+   "org": "Centers for Disease Control-PHIC",
+   "ref": "CDC-RFA-PW-27-2700",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-11",
+   "url": "https://www.grants.gov/search-results-detail/364377",
    "source": "Grants.gov"
   },
   {
@@ -242,6 +262,26 @@
    "source": "Grants.gov"
   },
   {
+   "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions",
+   "org": "Health Resources and Services Administration",
+   "ref": "HRSA-27-064",
+   "closes": "2027-02-08",
+   "closesText": "",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/363275",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards",
+   "org": "Health Resources and Services Administration",
+   "ref": "HRSA-27-063",
+   "closes": "2027-02-08",
+   "closesText": "",
+   "posted": "2026-12-10",
+   "url": "https://www.grants.gov/search-results-detail/363160",
+   "source": "Grants.gov"
+  },
+  {
    "title": "Consortium for Advancing Healthy Aging Interventions &ndash; Coordination Center",
    "org": "National Institutes of Health",
    "ref": "RFA-AG-28-005",
@@ -279,26 +319,6 @@
    "closesText": "Forecast",
    "posted": "2026-12-10",
    "url": "https://www.grants.gov/search-results-detail/364369",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards: Pacific Islands Jurisdictions",
-   "org": "Health Resources and Services Administration",
-   "ref": "HRSA-27-064",
-   "closes": "2027-02-08",
-   "closesText": "",
-   "posted": "2026-12-10",
-   "url": "https://www.grants.gov/search-results-detail/363275",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards",
-   "org": "Health Resources and Services Administration",
-   "ref": "HRSA-27-063",
-   "closes": "2027-02-08",
-   "closesText": "",
-   "posted": "2026-12-10",
-   "url": "https://www.grants.gov/search-results-detail/363160",
    "source": "Grants.gov"
   },
   {
@@ -579,26 +599,6 @@
    "closesText": "",
    "posted": "2026-12-04",
    "url": "https://www.grants.gov/search-results-detail/361522",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
-   "org": "National Institutes of Health",
-   "ref": "PAR-28-010",
-   "closes": "2029-11-09",
-   "closesText": "",
-   "posted": "2026-12-04",
-   "url": "https://www.grants.gov/search-results-detail/362108",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "BRAIN Initiative: Data Archives for the BRAIN Initiative (R24 Clinical Trial Optional)",
-   "org": "National Institutes of Health",
-   "ref": "RFA-MH-28-100",
-   "closes": "2029-06-26",
-   "closesText": "",
-   "posted": "2026-12-04",
-   "url": "https://www.grants.gov/search-results-detail/361448",
    "source": "Grants.gov"
   }
  ]
