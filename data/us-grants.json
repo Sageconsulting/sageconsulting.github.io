@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-16T05:48:40.822Z",
+ "updated": "2026-12-16T17:42:11.259Z",
  "items": [
+  {
+   "title": "Cooperative Agreement for Affiliated Partner with the South Florida and Caribbean Cooperative Ecosystem Studies Unit (CESU)",
+   "org": "Geological Survey",
+   "ref": "G27AS00091",
+   "closes": "2027-01-18",
+   "closesText": "",
+   "posted": "2026-12-16",
+   "url": "https://www.grants.gov/search-results-detail/364425",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions",
+   "org": "DOC NOAA - ERA Production",
+   "ref": "NOAA-SEC-OED-2027-35058",
+   "closes": "2027-03-01",
+   "closesText": "",
+   "posted": "2026-12-16",
+   "url": "https://www.grants.gov/search-results-detail/364424",
+   "source": "Grants.gov"
+  },
   {
    "title": "Centers of Excellence in Genomic Science (RM1 Clinical Trial Optional)",
    "org": "National Institutes of Health",
@@ -579,26 +599,6 @@
    "closesText": "",
    "posted": "2026-12-07",
    "url": "https://www.grants.gov/search-results-detail/364352",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence",
-   "org": "Environmental Protection Agency",
-   "ref": "EPA-OA-OASES-26-13",
-   "closes": "2027-02-03",
-   "closesText": "",
-   "posted": "2026-12-04",
-   "url": "https://www.grants.gov/search-results-detail/364346",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Mechanistic Toxicology of METALS: Metal Exposure, Transport, Action, Localization, and Susceptibility (RP1 Clinical Trial Not Allowed)",
-   "org": "National Institutes of Health",
-   "ref": "RFA-ES-27-009",
-   "closes": "2027-02-03",
-   "closesText": "",
-   "posted": "2026-12-04",
-   "url": "https://www.grants.gov/search-results-detail/363861",
    "source": "Grants.gov"
   }
  ]

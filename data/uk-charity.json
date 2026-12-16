@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-16T05:48:40.822Z",
+ "updated": "2026-12-16T17:42:11.259Z",
  "items": [
+  {
+   "title": "Provision of a Community Mental Health and Wellbeing Support for Children and Young People",
+   "org": "Falkirk Council",
+   "closes": "2027-01-18T11:00:00Z",
+   "value": {
+    "amount": 1432000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-16T16:16:26Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/119410-2026",
+   "source": "Find a Tender",
+   "text": "The Council seeks to commission flexible, responsive and consistently high quality services. Providers shall have the capability to work with children & young people with mental health and wellbeing needs between the ages of 5 and 24 years (26 if care experienced). Service Users may have a range of ",
+   "tag": "Tender (VCSE-relevant)"
+  },
   {
    "title": "Complex Occupational Therapy Framework",
    "org": "Westminster City Council",
@@ -150,45 +164,6 @@
    "tag": "Tender (VCSE-relevant)"
   },
   {
-   "title": "Stop Smoking Service",
-   "org": "London Borough of Ealing Council",
-   "closes": "2027-01-15T14:00:00Z",
-   "value": {
-    "amount": 3625000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-09T14:49:26Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/116676-2026",
-   "source": "Find a Tender",
-   "text": "The Council is looking for a suitably qualified lead organisation to provide a Universal Stop Smoking Service and will support Ealing’s Tobacco Control Strategy. This will include stop smoking support, including specialist and behavioural support, pharmacotherapy, youth vaping prevention and cessati",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
-   "title": "P87- Project Fusion: Assessment Platforms",
-   "org": "NCFE",
-   "closes": "2027-01-08T12:00:00Z",
-   "value": null,
-   "posted": "2026-12-09T12:46:23Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/8b81adf1-6112-401f-b571-dd778b0854b7",
-   "source": "Contracts Finder",
-   "text": "NCFE is a leading educational charity and awarding organisation, providing vocational and technical qualifications and assessment services across the UK. We are undertaking Project Fusion, a major business and technology transformation programme to support the delivery of our future awarding and ass",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
-   "title": "Healthier Minds Wellbeing Service",
-   "org": "East Renfrewshire Council",
-   "closes": "2027-01-14T12:00:00Z",
-   "value": {
-    "amount": 900000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-09T10:28:19Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/116445-2026",
-   "source": "Find a Tender",
-   "text": "East Renfrewshire Council on behalf of the Health & Social Care Partnership is inviting tenders, from suitably qualified providers for the Provision of a Healthier Minds Wellbeing Service. East Renfrewshire Council, on behalf of the Health and Social Care Partnership, are commissioning a refreshed s",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
    "title": "AHRC Curiosity Award: applicant-led mode (Grant)",
    "org": "UK Research and Innovation, Arts and Humanities Research Council",
    "closes": "2028-09-21T16:00",
@@ -242,6 +217,17 @@
    "source": "Find a Grant",
    "tag": "Grant",
    "text": "Apply for funding to work with overseas researchers in Luxembourg. Submit a collaborative research grant application within the remit of AHRC and Fonds National de la Recherche (FNR). You must be based at a UK research organisation eligible for AHRC funding. There is no limit on the value of the gra"
+  },
+  {
+   "title": "AHRC Catalyst Awards: applicant-led mode (Grant)",
+   "org": "UK Research and Innovation, Arts and Humanities Research Council",
+   "closes": "2028-09-21T16:00",
+   "posted": "2026-09-23T09:00",
+   "valueText": "Up to £300,000",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/ahrc-catalyst-awards-applicant-led-mode-grant-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Apply for funding to support researchers without prior experience of leading a significant research project to accelerate their trajectory as independent researchers, to unlock their potential and build leadership and convenor experience. You must be based at a UK research organisation eligible for "
   },
   {
    "title": "Centres of Excellence for Regulatory Science and Innovation (Grant)",
