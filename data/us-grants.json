@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-16T17:42:11.259Z",
+ "updated": "2026-12-17T05:49:26.366Z",
  "items": [
-  {
-   "title": "Cooperative Agreement for Affiliated Partner with the South Florida and Caribbean Cooperative Ecosystem Studies Unit (CESU)",
-   "org": "Geological Survey",
-   "ref": "G27AS00091",
-   "closes": "2027-01-18",
-   "closesText": "",
-   "posted": "2026-12-16",
-   "url": "https://www.grants.gov/search-results-detail/364425",
-   "source": "Grants.gov"
-  },
   {
    "title": "Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions",
    "org": "DOC NOAA - ERA Production",
@@ -22,6 +12,36 @@
    "source": "Grants.gov"
   },
   {
+   "title": "Upward Bound Program (UB)",
+   "org": "Office of Postsecondary Education",
+   "ref": "ED-GRANT-27-014",
+   "closes": "2027-02-01",
+   "closesText": "",
+   "posted": "2026-12-16",
+   "url": "https://www.grants.gov/search-results-detail/364426",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Cooperative Agreement for Affiliated Partner with the South Florida and Caribbean Cooperative Ecosystem Studies Unit (CESU)",
+   "org": "Geological Survey",
+   "ref": "G27AS00091",
+   "closes": "2027-01-18",
+   "closesText": "",
+   "posted": "2026-12-16",
+   "url": "https://www.grants.gov/search-results-detail/364425",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Public Health Crisis Response Cooperative Agreement",
+   "org": "Centers for Disease Control - ORR",
+   "ref": "CDC-RFA-TU-27-0020",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-16",
+   "url": "https://www.grants.gov/search-results-detail/364430",
+   "source": "Grants.gov"
+  },
+  {
    "title": "Centers of Excellence in Genomic Science (RM1 Clinical Trial Optional)",
    "org": "National Institutes of Health",
    "ref": "PAR-28-064",
@@ -29,16 +49,6 @@
    "closesText": "",
    "posted": "2026-12-15",
    "url": "https://www.grants.gov/search-results-detail/360642",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)",
-   "org": "National Institutes of Health",
-   "ref": "PAR-28-096",
-   "closes": "2029-09-25",
-   "closesText": "",
-   "posted": "2026-12-15",
-   "url": "https://www.grants.gov/search-results-detail/362722",
    "source": "Grants.gov"
   },
   {
@@ -59,6 +69,16 @@
    "closesText": "Forecast",
    "posted": "2026-12-15",
    "url": "https://www.grants.gov/search-results-detail/364411",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional)",
+   "org": "National Institutes of Health",
+   "ref": "PAR-28-096",
+   "closes": "2029-09-25",
+   "closesText": "",
+   "posted": "2026-12-15",
+   "url": "https://www.grants.gov/search-results-detail/362722",
    "source": "Grants.gov"
   },
   {
@@ -579,26 +599,6 @@
    "closesText": "",
    "posted": "2026-12-07",
    "url": "https://www.grants.gov/search-results-detail/360385",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Clinical Data, Safety, and Statistical Centers (CDSSC) (UM1 Clinical Trial Not Allowed)",
-   "org": "National Institutes of Health",
-   "ref": "RFA-AI-28-006",
-   "closes": "2027-06-17",
-   "closesText": "",
-   "posted": "2026-12-07",
-   "url": "https://www.grants.gov/search-results-detail/362957",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "OJJDP FY 2026 Invited to Apply - Children's Advocacy Centers National Subgrants Program",
-   "org": "Office of Juvenile Justice Delinquency Prevention",
-   "ref": "O-OJJDP-2026-172836",
-   "closes": "2026-12-16",
-   "closesText": "",
-   "posted": "2026-12-07",
-   "url": "https://www.grants.gov/search-results-detail/364352",
    "source": "Grants.gov"
   }
  ]
