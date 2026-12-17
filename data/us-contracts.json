@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:49:26.366Z",
+ "updated": "2026-12-17T17:42:44.840Z",
  "items": [
   {
    "title": "Naval Supply Systems Command (NAVSUP) Worldwide Expeditionary Multiple Award Contract (WEXMAC) 2.3 Rolling Admissions Regions 1 through 26",
@@ -622,16 +622,6 @@
    "source": "SAM.gov"
   },
   {
-   "title": "Repair Salt Shed",
-   "ref": "60100PR270000028",
-   "org": "HOMELAND SECURITY, DEPARTMENT OF · US COAST GUARD",
-   "closes": "2026-12-17T17:00:00.000Z",
-   "posted": "2026-12-16T11:59:52.000Z",
-   "tag": "Solicitation · No Set aside used",
-   "url": "https://sam.gov/workspace/contract/opp/612619513b46466795cb9e5aa9f3e596/view",
-   "source": "SAM.gov"
-  },
-  {
    "title": "TXARNG Catered Meal Services - January 2027 Event in North-Central Texas",
    "ref": "W912L127Q1006",
    "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
@@ -999,6 +989,16 @@
    "posted": "2026-12-16T08:37:17.000Z",
    "tag": "Solicitation · Small Business Set Aside - Total",
    "url": "https://sam.gov/workspace/contract/opp/9a740d455b8643bf9af3abf2e0e6793e/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Small Business Set Aside for Electronic Fuel Delivery System (EFDS) Integration Facilities Support per attachments",
+   "ref": "N61331-27-Q-KS10",
+   "org": "DEPT OF DEFENSE · DEPT OF THE NAVY",
+   "closes": "2026-12-22T17:00:00.000Z",
+   "posted": "2026-12-16T08:22:40.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/89f7bdd866854bc48629ad339222a4c4/view",
    "source": "SAM.gov"
   }
  ]
