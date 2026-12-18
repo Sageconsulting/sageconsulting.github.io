@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-18T05:49:20.734Z",
+ "updated": "2026-12-18T17:42:09.577Z",
  "items": [
+  {
+   "title": "Ventilation and Water Consultancy Services",
+   "org": "NHS Lanarkshire",
+   "closes": "2027-01-20T12:00:00Z",
+   "value": {
+    "amount": 150000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-18T15:15:31Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120477-2026",
+   "source": "Find a Tender",
+   "text": "NHS Lanarkshire Health Board, a statutory body constituted pursuant to the National Health Service (Scotland) Act 1978 requires the services of a suitably qualified and experienced Water and Ventilation Consultant to provide independent professional advice, assurance, governance support and speciali",
+   "tag": "Tender (VCSE-relevant)"
+  },
   {
    "title": "What Would It Take? Community Support for Children Affected by Disabilities",
    "org": "West Dunbartonshire Council",
@@ -192,20 +206,6 @@
    "tag": "Tender (VCSE-relevant)"
   },
   {
-   "title": "FTS061 Technical Accounting Advice and Support Framework",
-   "org": "Highlands and Islands Enterprise",
-   "closes": "2027-01-26T12:00:00Z",
-   "value": {
-    "amount": 200000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-11T10:04:24Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/117434-2026",
-   "source": "Find a Tender",
-   "text": "HIE is looking to procure a supplier to supplement our internal knowledge with specialist technical accounting advice and, when needed, get on-site support in Inverness to prepare and review HIE’s annual accounts. Although HIE will be the primary user, the Framework will also be available for use by",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
    "title": "AHRC Curiosity Award: applicant-led mode (Grant)",
    "org": "UK Research and Innovation, Arts and Humanities Research Council",
    "closes": "2028-09-21T16:00",
@@ -270,6 +270,17 @@
    "source": "Find a Grant",
    "tag": "Grant",
    "text": "Apply for funding to support researchers without prior experience of leading a significant research project to accelerate their trajectory as independent researchers, to unlock their potential and build leadership and convenor experience. You must be based at a UK research organisation eligible for "
+  },
+  {
+   "title": "AHRC Standard research grant: applicant-led mode (Grant)",
+   "org": "UK Research and Innovation, Arts and Humanities Research Council",
+   "closes": "2028-09-21T16:00",
+   "posted": "2026-09-23T09:00",
+   "valueText": "Up to £1.5 million",
+   "url": "https://www.find-government-grants.service.gov.uk/grants/ahrc-standard-research-grant-applicant-led-mode-grant-1",
+   "source": "Find a Grant",
+   "tag": "Grant",
+   "text": "Apply for AHRC standard research grant funding to support well-defined collaborative projects across the arts and humanities, in areas covered by our remit. You must be based at a UK research organisation eligible for AHRC funding. There is no limit on the value of the grant, the value specified wit"
   },
   {
    "title": "Centres of Excellence for Regulatory Science and Innovation (Grant)",
@@ -611,17 +622,6 @@
    "source": "Find a Grant",
    "tag": "Grant",
    "text": "This funding programme provides grants to local communities and economies that are disrupted by the construction of Phase One and Phase 2a of HS2 between London and Crewe."
-  },
-  {
-   "title": "Connect Fund",
-   "org": "Northern Ireland Office",
-   "closes": "2026-12-18T17:00",
-   "posted": "1016-11-02T00:00",
-   "valueText": "Up to £50,000",
-   "url": "https://www.find-government-grants.service.gov.uk/grants/connect-fund-1",
-   "source": "Find a Grant",
-   "tag": "Grant",
-   "text": "The Connect Fund offers grants from £300 up to £50,000 aiming to support work in sectors directly affecting Northern Ireland communities, encouraging east-west collaboration across the UK, and equipping local groups to tackle challenges and access opportunities shared by communities in Great Britain"
   }
  ]
 }
