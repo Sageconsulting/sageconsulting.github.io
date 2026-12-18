@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-17T17:42:44.840Z",
+ "updated": "2026-12-18T05:49:20.734Z",
  "items": [
+  {
+   "title": "Managed Print Services - Copiers and Printers",
+   "org": "Lycee Francais Charles de Gaulle",
+   "closes": "2027-01-29T12:00:00Z",
+   "value": {
+    "amount": 100000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-17T17:45:03Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/b7fa4bbd-ec0b-45ea-a0f0-cd4088c4fa3c",
+   "source": "Contracts Finder",
+   "text": "Lycee Francais Charles de Gaulle de Londres is a multisite independent school and is looking for a supplier to provide Managed Print Services : manage, optimize, maintain and organise printing devices across locations and organise document workflows."
+  },
   {
    "title": "Nature Investment Vehicle: Outline Business Plan and Delivery Framework",
    "org": "ENTERPRISE CHESHIRE AND WARRINGTON",
@@ -939,29 +952,6 @@
    "url": "https://www.find-tender.service.gov.uk/Notice/117375-2026",
    "source": "Find a Tender",
    "text": "This is a competitive process for Primary Care Services (GP) for Birmingham Heartlands Hospital. The full details of the service can be found within the service specification on the tender portal (Atamis) ref number C462825. Estimated dates for this contract are from 01.04.27 to 31.03.2029 with a po"
-  },
-  {
-   "title": "Restoration of Victorian Conservatory Attached to Hertford Castle",
-   "org": "Hertford Town Council",
-   "closes": "2027-01-03",
-   "value": null,
-   "posted": "2026-12-10T22:17:07Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/117361-2026",
-   "source": "Find a Tender",
-   "text": "The Town Council is seeking quotes for repair and decoration of a wooden Victorian conservatory attached to a Grade I listed Castle Gatehouse."
-  },
-  {
-   "title": "West London College student computers",
-   "org": "West London College",
-   "closes": "2026-12-18T12:00:00Z",
-   "value": {
-    "amount": 300000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-10T17:45:08Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/ecfa7456-4669-48b5-b75e-c283f42ca8cd",
-   "source": "Contracts Finder",
-   "text": "Suppliers may propose either new or manufacturer-refurbished/remanufactured equipment. Where refurbished equipment is offered, it must: Be fully tested and certified by the manufacturer or accredited refurbishment partner. Be supplied with a minimum 1-year warranty. Be in good cosmetic condition wit"
   }
  ]
 }
