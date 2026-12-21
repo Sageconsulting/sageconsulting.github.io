@@ -1,15 +1,158 @@
 {
- "updated": "2026-12-21T06:03:09.651Z",
+ "updated": "2026-12-21T17:48:39.517Z",
  "items": [
   {
-   "title": "Taxi and MPV (1-8 seats) - Taxi and MPV (1-8 seats)",
-   "org": "East Sussex County Council",
-   "closes": "2026-12-21T12:00:00Z",
+   "title": "NHS LPP Patient Transport Services Framework (LPP/2025/001)",
+   "org": "Guy's and St Thomas' NHS Foundation Trust",
+   "closes": "2026-12-22T18:00:00Z",
+   "value": {
+    "amount": 1365000000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-21T17:44:30Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121110-2026",
+   "source": "Find a Tender",
+   "text": "Guy's and St Thomas' NHS Foundation Trust as host of NHS London Procurement Partnership’ is establishing a framework agreement for the provision of Patient Transport Services. The framework covers five lots across 10 regions in England: Lot 1 Core Patient Transport Services; Lot 2 High Dependency Pa"
+  },
+  {
+   "title": "DGFT - Women's Integrated Neighborhood Service",
+   "org": "The Dudley Group NHS Foundation Trust",
+   "closes": "2027-01-13",
+   "value": {
+    "amount": 150000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-21T16:25:58Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121077-2026",
+   "source": "Find a Tender",
+   "text": "The Trust intends to follow the most suitable provider process to identify and award NHS Sub-Contract for Women's Integrated Neighborhood Service. The Trust wishes to commission a neighborhood-based women’s health service that safely substitutes appropriate existing hospital gynecology activity with"
+  },
+  {
+   "title": "Non-Emergency Patient Transport Services",
+   "org": "NHS Shropshire, Telford and Wrekin Integrated Care Board",
+   "closes": "2027-01-26T12:00:00Z",
+   "value": {
+    "amount": 177190310,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-21T16:00:34Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121059-2026",
+   "source": "Find a Tender",
+   "text": "This procurement is for the provision of Non-Emergency Patient Transport (NEPT) Services and is being undertaken in accordance with the Competitive Process under the Health Care Services (Provider Selection Regime) Regulations 2023 (PSR). The procurement is being led jointly by the following commiss"
+  },
+  {
+   "title": "PURCH2965 Provision of Digital Certification Provider",
+   "org": "University of Glasgow",
+   "closes": "2027-02-05T12:00:00Z",
    "value": null,
-   "posted": "2026-12-18T16:42:41Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/c455e1a9-775e-40dc-a189-57252e16f185",
+   "posted": "2026-12-21T14:33:38Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120970-2026",
+   "source": "Find a Tender",
+   "text": "PURCH2965 Provision of Digital Certification Provider Tender documents available from Public Contracts Scotland. Tender returns should be submitted via Public Contracts Scotland, no paper copies will be accepted. Should paper tenders be submitted, they will be rejected. Further to this any questions"
+  },
+  {
+   "title": "GB-Leeds: 202627 8617 - Rapid Thermal Processor",
+   "org": "University of Leeds",
+   "closes": "2027-02-01T12:00:00Z",
+   "value": {
+    "amount": 500000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-21T14:10:06Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/c89e5aaa-b54f-4216-a7a0-cb53bd43de59",
    "source": "Contracts Finder",
-   "text": "Vehicle type: 6 seater Passenger Assistant Required: No Proposed Taxi Route: From: TN39 5DJ and TN38 0FS To: St Johns College, Brighton, BN2 0AF Frequency: Monday to Friday Daily School Time: Monday to Friday 9.30-15:30 Comments for Operator: No PA This opportunity has been distributed on SProc.net"
+   "text": "Supply, installation and commissioning of a Rapid Thermal Processor Additional information: The contracting authority considers that this contract may be suitable for economic operators that are small or medium enterprises (SMEs). However, any selection of tenderers will be based solely on the crite"
+  },
+  {
+   "title": "Skatepark construction",
+   "org": "Downham Market Town Council",
+   "closes": "2027-01-31",
+   "value": {
+    "amount": 300000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-21T13:44:04Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120922-2026",
+   "source": "Find a Tender",
+   "text": "DMTC is seeking to appoint a single Contractor to work with it to Design & Build a skatepark facility for the Local Community. The design is also requested to consider the aesthetics and usage of the area surrounding the skatepark. The requirement is for planning permission to be obtained by the con"
+  },
+  {
+   "title": "CA18816 - Wigan & Leigh College HR & Payroll Software",
+   "org": "Wigan and Leigh College",
+   "closes": "2027-01-28T12:00:00Z",
+   "value": {
+    "amount": 275000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-21T13:21:07Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/9395a3a9-6c94-4ff6-acb5-b027701ec127",
+   "source": "Contracts Finder",
+   "text": "HR & Payroll Software service requirement for Wigan & Leigh College. To access this competition: Registered: Login to https://suppliers.multiquote.com and view the opportunity CA18816. Not registered: Visit https://suppliers.multiquote.com then register and quote CA18816 as the reason for registrati"
+  },
+  {
+   "title": "BCU-CP-64445 PROVISION OF LEVEL 2 WEIGHT MANAGEMENT SUPPORT FOR BETSI CADWALADR HEALTH BOARD",
+   "org": "Betsi Cadwaladr University Health Board",
+   "closes": "2027-01-28T12:00:00Z",
+   "value": {
+    "amount": 250000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-21T12:40:53Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120871-2026",
+   "source": "Find a Tender",
+   "text": "Betsi Cadwaladr University Health Board (BCUHB) is looking to commission a service provider to deliver a digital Level 2 weight management service for adults, supporting them to lose weight, and learn how to maintain a healthier weight. This will form an integral part of the local weight management "
+  },
+  {
+   "title": "CE-54-26 - Remedial Damp Works Framework Agreement",
+   "org": "South Ayrshire Council",
+   "closes": "2027-02-08T12:00:00Z",
+   "value": {
+    "amount": 8000000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-21T12:14:59Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120853-2026",
+   "source": "Find a Tender",
+   "text": "South Ayrshire Council requires to establish a multi-supplier Framework Agreement for measured works, with Contractors who can demonstrate suitable experience and capacity who can deliver a high-quality service to carry out Remedial Works to Damp Houses within Council owned domestic and non-domestic"
+  },
+  {
+   "title": "M2728-02 - Decent Homes Programme - Electrical Rewires",
+   "org": "Southend City Council",
+   "closes": "2027-02-05T12:00:00Z",
+   "value": {
+    "amount": 1050000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-21T11:56:46Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/e18c90a0-d633-457b-87c8-ea9c905a85f4",
+   "source": "Contracts Finder",
+   "text": "Electrical Rewires to social housing managed by South Essex Homes on behalf of Southend City Council Additional information: ALL DOCUMENTS ARE FREELY AVAILABLEON https://procontract.due-north.com/"
+  },
+  {
+   "title": "CA18811 - Milton Keynes College Engineering Equipment Supply and Installation",
+   "org": "Milton Keynes College",
+   "closes": "2027-01-28T12:00:00Z",
+   "value": {
+    "amount": 170000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-21T11:51:07Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/4977356e-5e46-4d53-9918-63c8016efa8f",
+   "source": "Contracts Finder",
+   "text": "To procure, supply, deliver and install OFS Funded engineering equipment to the ITC Building at Chaffron Way Campus Milton Keynes College MK65LP. Note: The tender pack has been drafted by Panda CES Ltd and the procurement process is being administered by the CPC. To access this competition: Register"
+  },
+  {
+   "title": "CA18866 - TECs Tender specification for employer-led intelligence and response service",
+   "org": "BMet College",
+   "closes": "2027-01-08T12:00:00Z",
+   "value": {
+    "amount": 120000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-21T10:00:28Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/ab874e3d-8108-4d21-b8ab-27e14840fbdc",
+   "source": "Contracts Finder",
+   "text": "The three Regional Technical Excellence Colleges (TECs) are seeking to commission an employer-led intelligence and response service to strengthen the employer business to business service of the TEC's through Skills West Midlands and Warwickshire. The purpose of the service is to strengthen the link"
   },
   {
    "title": "Emptying of Town Council owned litter and dog waste bins",
@@ -19,10 +162,53 @@
     "amount": 392406,
     "currency": "GBP"
    },
-   "posted": "2026-12-18T15:21:31Z",
+   "posted": "2026-12-21T09:51:33Z",
    "url": "https://www.contractsfinder.service.gov.uk/Notice/ac1e4cbb-5f61-4673-901c-f339ae3b69ce",
    "source": "Contracts Finder",
    "text": "Seaford has a population of around 27,000 and a further 67,000 people reside within the Lewes District. Seaford is well known for its position on the South Downs with tranquil coastal paths and views. Seaford is a favoured alternative for visitors seeking an uncomplicated seaside and coastal country"
+  },
+  {
+   "title": "1114EVEBS - Audio and Visual Equipment for City Hall and Wider Estate",
+   "org": "Leicester City Council",
+   "closes": "2027-01-27T12:00:00Z",
+   "value": null,
+   "posted": "2026-12-21T09:48:42Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/0d298e2d-caf3-4860-84b1-6070a4e49fa1",
+   "source": "Contracts Finder",
+   "text": "Leicester City Council is seeking to appoint supplier(s) for the provision of audio-visual (AV) equipment across meeting and conference facilities within City Hall and the Council's wider operational estate. The procurement has been structured into two separate lots, with Lot 1 covering specified ro"
+  },
+  {
+   "title": "Nature Towns and Cities Study on the Economic Value of Nature-Based Prevention",
+   "org": "THE NATIONAL TRUST FOR PLACES OF HISTORIC INTEREST OR NATURAL BEAUTY",
+   "closes": "2027-01-15T18:00:00Z",
+   "value": {
+    "amount": 30000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-21T08:38:05Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/89aed98e-bc69-402d-8220-2a0c402e24bf",
+   "source": "Contracts Finder",
+   "text": "Nature Towns and Cities is a growing coalition united by a shared mission to create greener, healthier and thriving towns and cities, where everyone has access to nature close to home. Together with The Crown Estate, we are commissioning a study to explore the economic value of investing in urban na"
+  },
+  {
+   "title": "Procurement of High-mobility 4x4 pickup-type vehicles with hardtop canopy, towbar, and winch",
+   "org": "Chemonics International, Inc.",
+   "closes": "2027-01-08T14:00:00Z",
+   "value": null,
+   "posted": "2026-12-21T03:11:54Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/a78f7c46-0301-452e-b67c-989dfbfc5264",
+   "source": "Contracts Finder",
+   "text": "Chemonics Group UK Limited which is implementing the Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) Project as part of international technical assistance (hereinafter referred to as Chemonics) invites you to submit a Tender for Procurement of High-mobility 4x4 pickup-type vehicles with ha"
+  },
+  {
+   "title": "Taxi and MPV (1-8 seats) - Taxi and MPV (1-8 seats)",
+   "org": "East Sussex County Council",
+   "closes": "2026-12-21T12:00:00Z",
+   "value": null,
+   "posted": "2026-12-18T16:42:41Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/c455e1a9-775e-40dc-a189-57252e16f185",
+   "source": "Contracts Finder",
+   "text": "Vehicle type: 6 seater Passenger Assistant Required: No Proposed Taxi Route: From: TN39 5DJ and TN38 0FS To: St Johns College, Brighton, BN2 0AF Frequency: Monday to Friday Daily School Time: Monday to Friday 9.30-15:30 Comments for Operator: No PA This opportunity has been distributed on SProc.net"
   },
   {
    "title": "PURCH3117 Provision of Photoresist Plasma Ashing Tool",
@@ -779,189 +965,6 @@
    "url": "https://www.find-tender.service.gov.uk/Notice/118624-2026",
    "source": "Find a Tender",
    "text": "28No new housing units with associated roads, parking and services."
-  },
-  {
-   "title": "SUPPLY CHAIN NOTICE - WC1857736 - MSY500 - Watsons Mole Refurbishment and Extension of Slipway, Dhekelia, CYPRUS",
-   "org": "Ministry of Defence",
-   "closes": "2026-12-23T23:59:00Z",
-   "value": {
-    "amount": 600000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-15T12:21:24Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/45e5726d-59b5-4420-b26e-a403d8af3942",
-   "source": "Contracts Finder",
-   "text": "WC1857736 - MSY500 - Watsons Mole Refurbishment and Extension of Slipway - Break out defective concrete slipway to prepare the sub-base to key in new concrete blocks. - At the end of new slipway construct new concrete beam. - Provide sand/cement bags at the toe of ramp beam to provide protection fro"
-  },
-  {
-   "title": "Leisure Management & Booking System",
-   "org": "Clackmannanshire Council",
-   "closes": "2027-01-14T12:00:00Z",
-   "value": null,
-   "posted": "2026-12-15T11:59:44Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118573-2026",
-   "source": "Find a Tender",
-   "text": "Design, configuration, training, implementation and ongoing provision/support of a leisure management and booking system for Sport, Leisure & Wellbeing Services and the Wellbeing Village."
-  },
-  {
-   "title": "FCA Fitness Centre",
-   "org": "FCA",
-   "closes": "2027-01-22T12:00:00Z",
-   "value": {
-    "amount": 750000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-15T11:49:45Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/0e35473e-622d-4444-9213-8db8e2e16fc4",
-   "source": "Contracts Finder",
-   "text": "The Financial Conduct Authority (FCA) is seeking a suitably qualified supplier to manage and operate its on-site Fitness Centre in Stratford, London. Services will include day-to-day gym management, fitness and wellbeing programmes, equipment maintenance and replacement, and associated member suppor"
-  },
-  {
-   "title": "FCA Fitness Centre",
-   "org": "FCA",
-   "closes": "2027-01-22T12:00:00Z",
-   "value": {
-    "amount": 750000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-15T11:45:19Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/dc825b65-4b4d-4488-9b47-47ed11dd6aa9",
-   "source": "Contracts Finder",
-   "text": "The Financial Conduct Authority (FCA) is seeking a suitably qualified supplier to manage and operate its on-site Fitness Centre in Stratford, London. Services will include day-to-day gym management, fitness and wellbeing programmes, equipment maintenance and replacement, and associated member suppor"
-  },
-  {
-   "title": "GB-Loughborough: Brooksby Equine Arena Riding Surface Replacement",
-   "org": "Loughborough College",
-   "closes": "2027-01-26T12:00:00Z",
-   "value": {
-    "amount": 500000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-15T11:20:02Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/5cb40f20-85b7-4218-a763-c2a8aeea5690",
-   "source": "Contracts Finder",
-   "text": "The College seeks a specialist contractor to replace the indoor equestrian arena riding surface and reuse suitable existing material in the outdoor arena at Brooksby College."
-  },
-  {
-   "title": "SPS-10700A/HMPG001 Metal Fabrication Machinery",
-   "org": "Scottish Prison Service",
-   "closes": "2027-01-25T10:00:00Z",
-   "value": null,
-   "posted": "2026-12-15T10:27:55Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118473-2026",
-   "source": "Find a Tender",
-   "text": "The Scottish Prison Service (SPS) has a requirement for the supply, delivery, installation and ongoing maintenance of various metal fabrication machinery. The SPS is looking for a supplier(s) capable of providing the required equipment, together with associated services including commissioning, trai"
-  },
-  {
-   "title": "NEPO605A - Children's Advocacy, Independent People for Children and Adults Complaints and Secure Reviews - Opening 9",
-   "org": "Newcastle City Council",
-   "closes": "2027-02-02T17:00:00Z",
-   "value": null,
-   "posted": "2026-12-15T10:24:17Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118469-2026",
-   "source": "Find a Tender",
-   "text": "This is the ninth opening of this bespoke flexible procurement originally under find a tender reference 2023/S 000-033961 This bespoke flexible procurement solution is under the Social and Other Specific Services EU procurement route ('Light Touch Regime'), and will be known as the Flexible Procurem"
-  },
-  {
-   "title": "TD2370 - Flexible Framework for the Provision of Community Short Breaks",
-   "org": "DERBY CITY COUNCIL",
-   "closes": "2027-02-01T10:00:00Z",
-   "value": {
-    "amount": 1360000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-15T10:16:25Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/8880eeeb-af31-40f8-9887-a06bc5166ef0",
-   "source": "Contracts Finder",
-   "text": "Derby City Council is seeking to commission a flexible framework of Suppliers for the delivery of Community Short Breaks for Children and Young People with disabilities, aged 5 to 17 years, living in Derby City. To provide Community Short Breaks in community settings, for Children and Young People w"
-  },
-  {
-   "title": "Procurement of Pumping Equipment",
-   "org": "Chemonics International, Inc.",
-   "closes": "2026-12-21T15:00:00Z",
-   "value": null,
-   "posted": "2026-12-15T06:02:32Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/c11d0dd9-5c86-47a7-b5d7-626bdc7fb080",
-   "source": "Contracts Finder",
-   "text": "Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Pumping Equipment. Please note the following im"
-  },
-  {
-   "title": "CA18692 - Co-op Academies Trust - Cleaning tender for 4 schools",
-   "org": "The Co-operative Academy of Manchester",
-   "closes": "2027-01-25T12:00:00Z",
-   "value": {
-    "amount": 900000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-14T17:12:09Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/c8e9d830-cb5f-4768-b27f-e3daa30a9561",
-   "source": "Contracts Finder",
-   "text": "Cleaning tender for Co-op Academies; Beckfield (Bradford) Princeville (Bradford) Priesthorpe (Leeds) Southfield 6th Form (Bradford) To access this competition: Registered: Login to https://suppliers.multiquote.com and view the opportunity CA18692. Not registered: Visit https://suppliers.multiquote.c"
-  },
-  {
-   "title": "Grounds Maintenance (Grass Cutting, Pruning, Weed Control)",
-   "org": "Hillhead Housing Association 2000",
-   "closes": "2027-01-22T12:00:00Z",
-   "value": {
-    "amount": 140000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-14T16:51:58Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118336-2026",
-   "source": "Find a Tender",
-   "text": "Grass cutting of open spaces and private gardens, hedge and shrub cut/prune and weed control"
-  },
-  {
-   "title": "Grounds Maintenance (Grass Cutting, Pruning, Weed Control)",
-   "org": "Hillhead Housing Association 2000",
-   "closes": "2027-01-22T12:00:00Z",
-   "value": {
-    "amount": 140000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-14T16:51:31Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118335-2026",
-   "source": "Find a Tender",
-   "text": "Grass cutting of open spaces and private gardens, hedge and shrub cut/prune and weed control"
-  },
-  {
-   "title": "Red Cell Reagents",
-   "org": "The Common Services Agency (more commonly known as Public Services Delivery Scotland) (PSD Scotland)",
-   "closes": "2027-01-29T17:00:00Z",
-   "value": {
-    "amount": 1900000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-14T16:50:09Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118333-2026",
-   "source": "Find a Tender",
-   "text": "SNBTS requires to attain supplies of Red Cell Reagents compatible with automated technology and is for the anti body detection and identification only and not equipment or accessory devices. Antibody detection and ID, ABO/Rh typing and phenotyping is performed in SNBTS on samples taken from patients"
-  },
-  {
-   "title": "Energy System Readiness for Targeted Electric Mobility Pilots in Cambodia",
-   "org": "PALLADIUM INTERNATIONAL LIMITED",
-   "closes": "2027-01-11T17:00:00Z",
-   "value": {
-    "amount": 200000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-14T16:38:04Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/1b14c0a6-4322-4070-94fc-e585ed08e9d9",
-   "source": "Contracts Finder",
-   "text": "The UK Government's Partnering for Accelerated Climate Transitions (UK PACT) programme is inviting proposals from qualified suppliers for the services detailed in the RfQ. Cambodia is advancing its clean energy and electric vehicle (EV) agenda, yet the electricity system implications of transport el"
-  },
-  {
-   "title": "Parental Advocacy",
-   "org": "Oldham Council",
-   "closes": "2027-01-13T12:00:00Z",
-   "value": {
-    "amount": 166000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-14T15:27:35Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/e1b0cb34-3ebf-4204-8136-a722a644f477",
-   "source": "Contracts Finder",
-   "text": "Independent Parental Advocacy Service for Parents with Children in Care, On the Edge of Care, or Subject to Public Law Outline (PLO) Processes The overall purpose of the Parental Advocacy Service is to provide independent, strengths-based advocacy and practical support to parents whose children are "
   }
  ]
 }

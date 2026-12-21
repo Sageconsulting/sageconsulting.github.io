@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-21T06:03:09.651Z",
+ "updated": "2026-12-21T17:48:39.517Z",
  "items": [
+  {
+   "title": "Skatepark construction",
+   "org": "Downham Market Town Council",
+   "closes": "2027-01-31",
+   "value": {
+    "amount": 300000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-21T13:44:04Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/120922-2026",
+   "source": "Find a Tender",
+   "text": "DMTC is seeking to appoint a single Contractor to work with it to Design & Build a skatepark facility for the Local Community. The design is also requested to consider the aesthetics and usage of the area surrounding the skatepark. The requirement is for planning permission to be obtained by the con",
+   "tag": "Tender (VCSE-relevant)"
+  },
   {
    "title": "Ventilation and Water Consultancy Services",
    "org": "NHS Lanarkshire",
@@ -175,34 +189,6 @@
    "url": "https://www.contractsfinder.service.gov.uk/Notice/8880eeeb-af31-40f8-9887-a06bc5166ef0",
    "source": "Contracts Finder",
    "text": "Derby City Council is seeking to commission a flexible framework of Suppliers for the delivery of Community Short Breaks for Children and Young People with disabilities, aged 5 to 17 years, living in Derby City. To provide Community Short Breaks in community settings, for Children and Young People w",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
-   "title": "Provision of Naval Architecture Services for Shetland Islands Council",
-   "org": "Shetland Islands Council",
-   "closes": "2027-01-25T12:00:00Z",
-   "value": {
-    "amount": 1000000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-14T13:19:09Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118104-2026",
-   "source": "Find a Tender",
-   "text": "Shetland Islands Council invites tenders from suitably qualified and experienced organisations for appointment to a multi-supplier Framework Agreement for the provision of naval architecture and vessel construction support services. The Framework Agreement is intended to provide the Council with acc",
-   "tag": "Tender (VCSE-relevant)"
-  },
-  {
-   "title": "Support Services To The Convener Of The School Closure Review Panels",
-   "org": "Scottish Government",
-   "closes": "2027-01-19T12:00:00Z",
-   "value": {
-    "amount": 270000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-14T13:18:09Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118103-2026",
-   "source": "Find a Tender",
-   "text": "The Schools (Consultation) (Scotland) Act 2010 (“the 2010 Act”) sets out the statutory process that education authorities are required to follow when proposing to close a school or a stage of education. Education authorities must notify Scottish Ministers of a decision to implement a school closure ",
    "tag": "Tender (VCSE-relevant)"
   },
   {
