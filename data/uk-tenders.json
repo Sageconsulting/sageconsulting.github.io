@@ -1,6 +1,88 @@
 {
- "updated": "2026-12-22T05:55:08.968Z",
+ "updated": "2026-12-22T17:49:27.767Z",
  "items": [
+  {
+   "title": "Provision of British Sign Language Services",
+   "org": "Scottish Police Authority",
+   "closes": "2027-02-04T12:00:00Z",
+   "value": null,
+   "posted": "2026-12-22T13:29:09Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121411-2026",
+   "source": "Find a Tender",
+   "text": "The Scottish Police Authority has a requirement for the Provision of BSL Interpreting and Translation Services."
+  },
+  {
+   "title": "RCH703 - Human Resource Management & Payroll Solution",
+   "org": "River Clyde Homes",
+   "closes": "2027-01-22T12:00:00Z",
+   "value": null,
+   "posted": "2026-12-22T13:28:48Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121410-2026",
+   "source": "Find a Tender",
+   "text": "River Clyde Homes requires to procure the services of an experienced and competent company to provide a Human Resources & Payroll Solution. RCH currently have 320 staff members who would need access to the HR system, and a Finance Team of circa 8 staff who require to use the Payroll System. A detail"
+  },
+  {
+   "title": "CA18870 - WHC - Hemel Hempstead - Plot A including landscaping works",
+   "org": "West Herts College",
+   "closes": "2027-02-03T12:00:00Z",
+   "value": {
+    "amount": 14000000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-22T11:09:23Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/7dce1bb4-61ed-4c7b-a6e5-d5f5593573a6",
+   "source": "Contracts Finder",
+   "text": "West Herts College is redeveloping its Hemel Hempstead campus on Marlowes, Hertfordshire. Phase 1 was completed in May 2017, providing new teaching accommodation, breakout spaces and a refectory. Plot A will deliver a new Engineering and Construction Centre to support the delivery and growth of the "
+  },
+  {
+   "title": "Nature Towns and Cities Study on the Economic Value of Nature-Based Prevention",
+   "org": "THE NATIONAL TRUST FOR PLACES OF HISTORIC INTEREST OR NATURAL BEAUTY",
+   "closes": "2027-01-15T18:00:00Z",
+   "value": {
+    "amount": 30000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-22T10:51:16Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/89aed98e-bc69-402d-8220-2a0c402e24bf",
+   "source": "Contracts Finder",
+   "text": "UPDATE: Tender Clarifications and FAQs (22 December 2026) Please see the attached FAQ document for responses to questions received from prospective bidders. We will update this document as further clarifications become available. Nature Towns and Cities is a growing coalition united by a shared miss"
+  },
+  {
+   "title": "GB-Colchester: 0512-PA - Mixed Glass Recycling Collection Service",
+   "org": "Colchester City Council",
+   "closes": "2027-01-15T12:00:00Z",
+   "value": {
+    "amount": 500000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-22T10:50:04Z",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/32cbfcc9-cda8-4072-bbce-a33d5047f0d0",
+   "source": "Contracts Finder",
+   "text": "Colchester City Council (the Council) wishes to commission a contractor to provide a collection, handling and processing service in respect of its mixed glass and jars recycling requirements from Shrub End Depot, 221 Shrub End Road, Colchester, Essex, CO3 4RN. The tenderer shall pay Colchester City "
+  },
+  {
+   "title": "Provision of Supply, Installation and Maintenance of Leased Commercial Fitness Equipment",
+   "org": "Robert Gordon University",
+   "closes": "2027-02-02T12:00:00Z",
+   "value": null,
+   "posted": "2026-12-22T09:53:19Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121192-2026",
+   "source": "Find a Tender",
+   "text": "Robert Gordon University (RGU) is seeking to appoint a single contractor for the supply, installation and ongoing maintenance of commercial fitness equipment at its RGU SPORT facility. The requirement includes cardiovascular equipment, resistance machines, free weights, and strength and conditioning"
+  },
+  {
+   "title": "Provision of partner status to providers of Early Learning and Childcare - Dynamic Purchasing System",
+   "org": "Clackmannanshire Council",
+   "closes": "2027-05-31T12:00:00+01:00",
+   "value": {
+    "amount": 26787236,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-22T09:29:31Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/121174-2026",
+   "source": "Find a Tender",
+   "text": "partner provider status to providers of Early Learning and Childcare services for children entitled to statutory pre-school services."
+  },
   {
    "title": "NHS LPP Patient Transport Services Framework (LPP/2025/001)",
    "org": "Guy's and St Thomas' NHS Foundation Trust",
@@ -178,19 +260,6 @@
    "text": "Leicester City Council is seeking to appoint supplier(s) for the provision of audio-visual (AV) equipment across meeting and conference facilities within City Hall and the Council's wider operational estate. The procurement has been structured into two separate lots, with Lot 1 covering specified ro"
   },
   {
-   "title": "Nature Towns and Cities Study on the Economic Value of Nature-Based Prevention",
-   "org": "THE NATIONAL TRUST FOR PLACES OF HISTORIC INTEREST OR NATURAL BEAUTY",
-   "closes": "2027-01-15T18:00:00Z",
-   "value": {
-    "amount": 30000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-21T08:38:05Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/89aed98e-bc69-402d-8220-2a0c402e24bf",
-   "source": "Contracts Finder",
-   "text": "Nature Towns and Cities is a growing coalition united by a shared mission to create greener, healthier and thriving towns and cities, where everyone has access to nature close to home. Together with The Crown Estate, we are commissioning a study to explore the economic value of investing in urban na"
-  },
-  {
    "title": "Procurement of High-mobility 4x4 pickup-type vehicles with hardtop canopy, towbar, and winch",
    "org": "Chemonics International, Inc.",
    "closes": "2027-01-08T14:00:00Z",
@@ -199,16 +268,6 @@
    "url": "https://www.contractsfinder.service.gov.uk/Notice/a78f7c46-0301-452e-b67c-989dfbfc5264",
    "source": "Contracts Finder",
    "text": "Chemonics Group UK Limited which is implementing the Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) Project as part of international technical assistance (hereinafter referred to as Chemonics) invites you to submit a Tender for Procurement of High-mobility 4x4 pickup-type vehicles with ha"
-  },
-  {
-   "title": "Taxi and MPV (1-8 seats) - Taxi and MPV (1-8 seats)",
-   "org": "East Sussex County Council",
-   "closes": "2026-12-21T12:00:00Z",
-   "value": null,
-   "posted": "2026-12-18T16:42:41Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/c455e1a9-775e-40dc-a189-57252e16f185",
-   "source": "Contracts Finder",
-   "text": "Vehicle type: 6 seater Passenger Assistant Required: No Proposed Taxi Route: From: TN39 5DJ and TN38 0FS To: St Johns College, Brighton, BN2 0AF Frequency: Monday to Friday Daily School Time: Monday to Friday 9.30-15:30 Comments for Operator: No PA This opportunity has been distributed on SProc.net"
   },
   {
    "title": "PURCH3117 Provision of Photoresist Plasma Ashing Tool",
@@ -244,16 +303,6 @@
    "text": "NHS Lanarkshire Health Board, a statutory body constituted pursuant to the National Health Service (Scotland) Act 1978 requires the services of a suitably qualified and experienced Water and Ventilation Consultant to provide independent professional advice, assurance, governance support and speciali"
   },
   {
-   "title": "Taxi and MPV (1-8 seats) - Taxi and MPV (1-8 seats)",
-   "org": "East Sussex County Council",
-   "closes": "2026-12-21T10:00:00Z",
-   "value": null,
-   "posted": "2026-12-18T15:14:39Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/a5f2bde3-bad0-4910-9639-8b8508bea20a",
-   "source": "Contracts Finder",
-   "text": "Vehicle type: 6 Seater Passenger Assistant Required: No Proposed Taxi Route: From: Rye To: ESA Hastings, the ridge Frequency: Monday to Thursday 0900-1500 and Friday 0900-1300 Comments for Operator: Route required for 5 students, subject to changing locations in Rye and on route to school site. This"
-  },
-  {
    "title": "CT1867 Receipt and Processing of Wood and Laminates",
    "org": "The City of Edinburgh Council",
    "closes": "2027-01-29T12:00:00Z",
@@ -272,16 +321,6 @@
    "url": "https://www.contractsfinder.service.gov.uk/Notice/e5f20b6c-a7dd-476a-b424-607afb9503fb",
    "source": "Contracts Finder",
    "text": "Vehicle type: WAV Vehicle required Passenger Assistant Required: Yes, Epilepsy trained PA Proposed Taxi Route: From: BN27 1LY To: Summerdown School, The Southfield Centre, BN22 9PZ Frequency: Monday, Tuesday, Thursday and Friday Daily School Time: 09:00 - 15:00 Comments for Operator: Travels in whee"
-  },
-  {
-   "title": "Taxi and MPV (1-8 seats) - Taxi and MPV (1-8 seats)",
-   "org": "East Sussex County Council",
-   "closes": "2026-12-21T10:00:00Z",
-   "value": null,
-   "posted": "2026-12-18T14:58:35Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/50a983cc-25cd-4e2d-ab29-f814567bf07c",
-   "source": "Contracts Finder",
-   "text": "Vehicle type: 6 Seater Passenger Assistant Required: No Proposed Taxi Route: From: TN33 0HR TN37 7LW TN37 7FS TN32 5PF TN33 0HR To: ESA Hastings, the ridge Frequency: Monday to Thursday 0900-1500 and Friday 0900-1300 Daily School Time: 0900-1500 This opportunity has been distributed on SProc.net"
   },
   {
    "title": "Microsoft Fabric Implementation and Data Platform Transition Support",
@@ -523,16 +562,6 @@
    "url": "https://www.find-tender.service.gov.uk/Notice/119968-2026",
    "source": "Find a Tender",
    "text": "NHS Greater Glasgow and Clyde (GG&C) (“the participating authority”) and NHS Golden Jubilee require suitably qualified, competent and experienced Consultants to provide a range of Asbestos Surveying and Analytical Services through a framework agreement. In addition NHS Lanarkshire will have the opti"
-  },
-  {
-   "title": "Taxi and MPV (1-8 seats) - Taxi and MPV (1-8 seats)",
-   "org": "East Sussex County Council",
-   "closes": "2026-12-21T12:00:00Z",
-   "value": null,
-   "posted": "2026-12-17T16:22:39Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/d5728d6b-f1d5-4086-a496-70de92b0ce2a",
-   "source": "Contracts Finder",
-   "text": "Vehicle type: Saloon Passenger Assistant Required: No Proposed Taxi Route: From: BN7 1HG To: St Johns College MET, BN2 5PB Frequency: Monday , Wednesday, Thursday and Friday Daily School Time: Mon - 9am - 12.30 Wed - 11.30- 15.00 Thurs - 9am - 4.15pm Fri - 9am - 4.30pm This opportunity has been dist"
   },
   {
    "title": "PURCH3075 Provision of Contract Agreement for the purchase of a High-Precision Triple Water Stable Isotope Analyser",
@@ -841,130 +870,6 @@
    "url": "https://www.contractsfinder.service.gov.uk/Notice/78fedb0f-7757-46e6-87f5-72de66e6a32a",
    "source": "Contracts Finder",
    "text": "A Competitive Flexible Procedure comprising of a two-stage restricted tender process. The Northern Studios Hartlepool Limited, in partnership with Hartlepool Borough Council and The Northern School of Art, is seeking to appoint a suitably qualified and experienced contractor to deliver the construct"
-  },
-  {
-   "title": "Complex Occupational Therapy Framework",
-   "org": "Westminster City Council",
-   "closes": "2027-01-15",
-   "value": {
-    "amount": 1801152,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-15T16:36:28Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118868-2026",
-   "source": "Find a Tender",
-   "text": "Westminster City Council is seeking to establish a multi-provider framework of suitably qualified and experienced Occupational Therapy (OT) providers to deliver complex OT assessments and interventions for adult residents. Services will include community-based assessments, equipment and adaptations "
-  },
-  {
-   "title": "Whiteinch and Scotstoun Housing Association Cyclical Painterwork Contract",
-   "org": "Whiteinch and Scotstoun Housing Association",
-   "closes": "2027-02-02T12:00:00Z",
-   "value": {
-    "amount": 875000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-15T16:31:40Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118864-2026",
-   "source": "Find a Tender",
-   "text": "The Contract involves cyclical painting and decoration services throughout Whiteinch and Scotstoun, Glasgow. The Contract duration is initially for three years and will incorporate Whiteinch and Scotstoun Housing Association’s cyclical maintenance painting and decoration requirements for financial y"
-  },
-  {
-   "title": "Provision of Energy Efficiency Advice and Financial Assistance service",
-   "org": "Aberdeenshire Council",
-   "closes": "2027-01-25T12:00:00Z",
-   "value": null,
-   "posted": "2026-12-15T16:06:53Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118833-2026",
-   "source": "Find a Tender",
-   "text": "Provision of energy efficiency measures and financial assistance for all tenures within Aberdeenshire"
-  },
-  {
-   "title": "CA18829 - Catering tender for Hamwic Education Trust",
-   "org": "Hamwic Education Trust",
-   "closes": "2027-01-22T12:00:00Z",
-   "value": {
-    "amount": 3300000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-15T16:03:06Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/d5e4b1ab-4335-449d-a2eb-7d7ed76d7f09",
-   "source": "Contracts Finder",
-   "text": "Hamwic Education Trust (HET) operates a network of primary and secondary schools and an alternative provision setting, all of which require a catering partner who can balance high nutritional standards, operational excellence, and genuine social impact. Across the Trust, there is a clear emphasis on"
-  },
-  {
-   "title": "TD2400 - Provision of Commercial Advisory Services",
-   "org": "Derby City Council",
-   "closes": "2027-01-25T12:00:00Z",
-   "value": {
-    "amount": 2250000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-15T14:30:38Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/5add9347-c980-453d-9acb-572695f08f73",
-   "source": "Contracts Finder",
-   "text": "Derby City Council (the Council) is undertaking this procurement to establish a contract for the provision of commercial advisory services with respect to matters relating to property, regeneration and economic growth. The procurement process adopted by the Council is based on the 'Open' tendering p"
-  },
-  {
-   "title": "CWC26142 Universal Weight Management",
-   "org": "Wolverhampton City Council",
-   "closes": "2027-01-26T12:00:00Z",
-   "value": {
-    "amount": 600000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-15T14:27:18Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118693-2026",
-   "source": "Find a Tender",
-   "text": "The Universal Weight Management delivery will recruit staff to deliver evidence-based services for adult weight management. It will provide information, advice, and guidance; self-help tools; and lifestyle interventions to enable service users to achieve and maintain positive lifestyle changes, thus"
-  },
-  {
-   "title": "Chemical Dosing Equipment",
-   "org": "Scottish Water",
-   "closes": "2027-01-19T12:00:00Z",
-   "value": {
-    "amount": 260000000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-15T14:21:38Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118686-2026",
-   "source": "Find a Tender",
-   "text": "Scottish Water is seeking to establish a multi-supplier framework for the design, manufacture, supply and technical support of liquid, gas and powder chemical dosing products and associated equipment on a pan-Scotland basis, for use across its water and wastewater treatment assets. The framework wil"
-  },
-  {
-   "title": "Transport Vehicle lease",
-   "org": "Leeds Teaching Hospitals NHS Trust",
-   "closes": "2027-01-15T12:00:00Z",
-   "value": {
-    "amount": 3200000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-15T14:01:18Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/1aa7541c-2afa-4025-b06b-ed488d1d8d24",
-   "source": "Contracts Finder",
-   "text": "Leeds Teaching Hospitals NHS Trust (LTHT) is seeking to appoint suitably qualified and experienced supplier(s) for the provision of vehicle leasing services to support the Trust's operational transport requirements. The procurement is divided into two Lots, and suppliers may submit tenders for one o"
-  },
-  {
-   "title": "NHSDG Estates & Property - Term Plumbing Contractor",
-   "org": "Dumfries and Galloway Health Board",
-   "closes": "2027-01-14T12:00:00Z",
-   "value": {
-    "amount": 300000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-15T13:04:59Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118625-2026",
-   "source": "Find a Tender",
-   "text": "The key services being sought are in relation to Term Plumbing Contractor are planned works, routine maintenance works, and unplanned reactive works from time to time on plumbing and heating equipment. In addition, a 365 day emergency on call service is to be provided as part of this service and is "
-  },
-  {
-   "title": "28 New Housing Units, Teandallon, Evanton - Phase 3",
-   "org": "Highland Council",
-   "closes": "2027-02-09T12:00:00Z",
-   "value": null,
-   "posted": "2026-12-15T13:04:20Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/118624-2026",
-   "source": "Find a Tender",
-   "text": "28No new housing units with associated roads, parking and services."
   }
  ]
 }

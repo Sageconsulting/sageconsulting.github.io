@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-22T05:55:08.968Z",
+ "updated": "2026-12-22T17:49:27.767Z",
  "items": [
+  {
+   "title": "Great Lakes Restoration Initiative: Forest Restoration Grant Program",
+   "org": "Forest Service",
+   "ref": "USDA-FS-2026-GLRI-FR",
+   "closes": "2027-04-05",
+   "closesText": "",
+   "posted": "2026-12-22",
+   "url": "https://www.grants.gov/search-results-detail/363737",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Early Career Research Program (ECRP)",
+   "org": "Office of Science",
+   "ref": "DE-FOA-0003666",
+   "closes": "2027-04-01",
+   "closesText": "",
+   "posted": "2026-12-22",
+   "url": "https://www.grants.gov/search-results-detail/364471",
+   "source": "Grants.gov"
+  },
   {
    "title": "Great Lakes Restoration Initiative: Cooperative Weed Management Area Grant Program",
    "org": "Forest Service",
@@ -12,13 +32,43 @@
    "source": "Grants.gov"
   },
   {
-   "title": "Great Lakes Restoration Initiative: Forest Restoration Grant Program",
-   "org": "Forest Service",
-   "ref": "USDA-FS-2026-GLRI-FR",
-   "closes": "2027-04-05",
+   "title": "Re-thinking Evidence-Based Practice Publications",
+   "org": "National Institute of Corrections",
+   "ref": "27CS31",
+   "closes": "2027-02-19",
    "closesText": "",
-   "posted": "2026-12-22",
-   "url": "https://www.grants.gov/search-results-detail/363737",
+   "posted": "2026-12-21",
+   "url": "https://www.grants.gov/search-results-detail/364468",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "FY26 US DOT Drone Infrastructure Inspection Grants (DIIG) Program",
+   "org": "69A345 Office of the Under Secretary for Policy",
+   "ref": "DOT-HASS-FY26-DIIG",
+   "closes": "2027-02-19",
+   "closesText": "",
+   "posted": "2026-12-21",
+   "url": "https://www.grants.gov/search-results-detail/363242",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "U.S. Ambassadors Fund for Cultural Preservation 2027",
+   "org": "Bureau Of Educational and Cultural Affairs",
+   "ref": "USAFCP2027",
+   "closes": "2027-06-30",
+   "closesText": "",
+   "posted": "2026-12-21",
+   "url": "https://www.grants.gov/search-results-detail/364394",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Strategic Inmate Management (SIM): The Administrator&rsquo;s Role Curriculum Revision",
+   "org": "National Institute of Corrections",
+   "ref": "27JD30",
+   "closes": "2027-02-19",
+   "closesText": "",
+   "posted": "2026-12-21",
+   "url": "https://www.grants.gov/search-results-detail/364465",
    "source": "Grants.gov"
   },
   {
@@ -49,46 +99,6 @@
    "closesText": "Forecast",
    "posted": "2026-12-21",
    "url": "https://www.grants.gov/search-results-detail/364462",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "U.S. Ambassadors Fund for Cultural Preservation 2027",
-   "org": "Bureau Of Educational and Cultural Affairs",
-   "ref": "USAFCP2027",
-   "closes": "2027-06-30",
-   "closesText": "",
-   "posted": "2026-12-21",
-   "url": "https://www.grants.gov/search-results-detail/364394",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Strategic Inmate Management (SIM): The Administrator&rsquo;s Role Curriculum Revision",
-   "org": "National Institute of Corrections",
-   "ref": "27JD30",
-   "closes": "2027-02-19",
-   "closesText": "",
-   "posted": "2026-12-21",
-   "url": "https://www.grants.gov/search-results-detail/364465",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "FY26 US DOT Drone Infrastructure Inspection Grants (DIIG) Program",
-   "org": "69A345 Office of the Under Secretary for Policy",
-   "ref": "DOT-HASS-FY26-DIIG",
-   "closes": "2027-02-19",
-   "closesText": "",
-   "posted": "2026-12-21",
-   "url": "https://www.grants.gov/search-results-detail/363242",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Re-thinking Evidence-Based Practice Publications",
-   "org": "National Institute of Corrections",
-   "ref": "27CS31",
-   "closes": "2027-02-19",
-   "closesText": "",
-   "posted": "2026-12-21",
-   "url": "https://www.grants.gov/search-results-detail/364468",
    "source": "Grants.gov"
   },
   {
@@ -589,16 +599,6 @@
    "closesText": "",
    "posted": "2026-12-10",
    "url": "https://www.grants.gov/search-results-detail/363160",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Consortium for Advancing Healthy Aging Interventions &ndash; Coordination Center",
-   "org": "National Institutes of Health",
-   "ref": "RFA-AG-28-005",
-   "closes": null,
-   "closesText": "Forecast",
-   "posted": "2026-12-10",
-   "url": "https://www.grants.gov/search-results-detail/364367",
    "source": "Grants.gov"
   }
  ]
