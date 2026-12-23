@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-22T17:49:27.767Z",
+ "updated": "2026-12-23T05:54:38.294Z",
  "items": [
-  {
-   "title": "Great Lakes Restoration Initiative: Forest Restoration Grant Program",
-   "org": "Forest Service",
-   "ref": "USDA-FS-2026-GLRI-FR",
-   "closes": "2027-04-05",
-   "closesText": "",
-   "posted": "2026-12-22",
-   "url": "https://www.grants.gov/search-results-detail/363737",
-   "source": "Grants.gov"
-  },
   {
    "title": "Early Career Research Program (ECRP)",
    "org": "Office of Science",
@@ -29,6 +19,26 @@
    "closesText": "",
    "posted": "2026-12-22",
    "url": "https://www.grants.gov/search-results-detail/363753",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Great Lakes Restoration Initiative: Forest Restoration Grant Program",
+   "org": "Forest Service",
+   "ref": "USDA-FS-2026-GLRI-FR",
+   "closes": "2027-04-05",
+   "closesText": "",
+   "posted": "2026-12-22",
+   "url": "https://www.grants.gov/search-results-detail/363737",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Community Supervision of Violent and Extremist Groups",
+   "org": "National Institute of Corrections",
+   "ref": "27CS32",
+   "closes": "2027-02-24",
+   "closesText": "",
+   "posted": "2026-12-22",
+   "url": "https://www.grants.gov/search-results-detail/364473",
    "source": "Grants.gov"
   },
   {
@@ -589,16 +599,6 @@
    "closesText": "",
    "posted": "2026-12-10",
    "url": "https://www.grants.gov/search-results-detail/363275",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "HIV Care Grant Program - Part B States/Territories Formula and AIDS Drug Assistance Program Formula and AIDS Drug Assistance Program Supplemental Awards",
-   "org": "Health Resources and Services Administration",
-   "ref": "HRSA-27-063",
-   "closes": "2027-02-08",
-   "closesText": "",
-   "posted": "2026-12-10",
-   "url": "https://www.grants.gov/search-results-detail/363160",
    "source": "Grants.gov"
   }
  ]
