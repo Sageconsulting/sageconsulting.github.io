@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-27T17:38:03.998Z",
+ "updated": "2026-12-28T06:05:07.166Z",
  "items": [
+  {
+   "title": "Building 714 Interior Office Renovation",
+   "ref": "FA520927RUSFJCOMMAND",
+   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
+   "closes": "2027-01-29T05:00:00.000Z",
+   "posted": "2026-12-27T22:56:58.000Z",
+   "tag": "Sources Sought · No Set aside used",
+   "url": "https://sam.gov/workspace/contract/opp/74311e2ca0fd4f3092e19ef6a786a25c/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Amendment 1 - Portable Toilet and Handwashing Station Rentals (Tinian)",
+   "ref": "FA524027QM168",
+   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
+   "closes": "2027-01-04T23:00:00.000Z",
+   "posted": "2026-12-27T22:06:22.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/3463ba7d6cbb4e558b3d273b74ddbe17/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "USCG Sector Key West Recurring Landscaping Maintenance Services",
+   "ref": "70ZL26-27-SectorKWLandscaping",
+   "org": "HOMELAND SECURITY, DEPARTMENT OF · US COAST GUARD",
+   "closes": "2026-12-29T18:00:00.000Z",
+   "posted": "2026-12-27T01:05:16.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/28993bcc77b646d3b9536273b9ed558d/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "USCG Base Miami Beach Recurring Pool Maintenance Services",
+   "ref": "70ZL26-27-BMBPoolServices",
+   "org": "HOMELAND SECURITY, DEPARTMENT OF · US COAST GUARD",
+   "closes": "2026-12-29T18:00:00.000Z",
+   "posted": "2026-12-27T00:44:40.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/fba31c30d9f74db8a5c4da32ea0f6653/view",
+   "source": "SAM.gov"
+  },
   {
    "title": "CG27-HG27 Customs Coordinator",
    "ref": "W91QVP-27-Q-A029",
@@ -959,46 +999,6 @@
    "posted": "2026-12-23T10:32:18.000Z",
    "tag": "Presolicitation · Small Business Set Aside - Total",
    "url": "https://sam.gov/workspace/contract/opp/429e9a5e272b43ca8ec8c5d16371b09a/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Damen Building Dual Sump Pump and Control System",
-   "ref": "36C25227Q0089",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2027-01-08T23:00:00.000Z",
-   "posted": "2026-12-23T10:29:11.000Z",
-   "tag": "Presolicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/7d767594a21d4adb87a07749706c3248/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Modernize Regenerative Thermal Oxidizer (RTO)",
-   "ref": "2031ZA27R00008",
-   "org": "TREASURY, DEPARTMENT OF THE · BUREAU OF ENGRAVING AND PRINTING",
-   "closes": "2027-02-23T22:00:00.000Z",
-   "posted": "2026-12-23T10:23:48.000Z",
-   "tag": "Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/71574a17660b48b69c10e894f5343dbc/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "W911SA27RA002 Solicitation",
-   "ref": "W911SA27RA002",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2027-01-15T16:00:00.000Z",
-   "posted": "2026-12-23T10:04:41.000Z",
-   "tag": "Solicitation · Historically Underutilized Business (HUBZone) Set-Aside (FAR 19.13)",
-   "url": "https://sam.gov/workspace/contract/opp/8b7ed25de8a244b28ee935ec9f1a23db/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "Janitorial Services for Long Branch Visitors Center and Project Office Area in Macon MO",
-   "ref": "W912DQ27QA028",
-   "org": "DEPT OF DEFENSE · DEPT OF THE ARMY",
-   "closes": "2027-01-15T18:00:00.000Z",
-   "posted": "2026-12-23T09:44:25.000Z",
-   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
-   "url": "https://sam.gov/workspace/contract/opp/01236ae49fa24e1091767a1523c5363b/view",
    "source": "SAM.gov"
   }
  ]
