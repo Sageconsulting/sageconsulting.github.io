@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:05:07.166Z",
+ "updated": "2026-12-28T17:51:55.399Z",
  "items": [
   {
    "title": "Philippines English Access Scholarship Program: Academic English for University Readiness, 2027-2028",
@@ -9,6 +9,16 @@
    "closesText": "",
    "posted": "2026-12-28",
    "url": "https://www.grants.gov/search-results-detail/364480",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Preventive Medicine Residency (PMR)",
+   "org": "Health Resources and Services Administration",
+   "ref": "HRSA-27-106",
+   "closes": null,
+   "closesText": "Forecast",
+   "posted": "2026-12-28",
+   "url": "https://www.grants.gov/search-results-detail/364481",
    "source": "Grants.gov"
   },
   {
@@ -282,16 +292,6 @@
    "source": "Grants.gov"
   },
   {
-   "title": "Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions",
-   "org": "DOC NOAA - ERA Production",
-   "ref": "NOAA-SEC-OED-2027-35058",
-   "closes": "2027-03-01",
-   "closesText": "",
-   "posted": "2026-12-16",
-   "url": "https://www.grants.gov/search-results-detail/364424",
-   "source": "Grants.gov"
-  },
-  {
    "title": "Upward Bound Program (UB)",
    "org": "Office of Postsecondary Education",
    "ref": "ED-GRANT-27-014",
@@ -319,6 +319,16 @@
    "closesText": "Forecast",
    "posted": "2026-12-16",
    "url": "https://www.grants.gov/search-results-detail/364430",
+   "source": "Grants.gov"
+  },
+  {
+   "title": "Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions",
+   "org": "DOC NOAA - ERA Production",
+   "ref": "NOAA-SEC-OED-2027-35058",
+   "closes": "2027-03-01",
+   "closesText": "",
+   "posted": "2026-12-16",
+   "url": "https://www.grants.gov/search-results-detail/364424",
    "source": "Grants.gov"
   },
   {
@@ -589,16 +599,6 @@
    "closesText": "",
    "posted": "2026-12-10",
    "url": "https://www.grants.gov/search-results-detail/363972",
-   "source": "Grants.gov"
-  },
-  {
-   "title": "Field Initiated Projects Program (Development)",
-   "org": "Administration for Community Living",
-   "ref": "HHS-2027-ACL-NIDILRR-IFDV-0304",
-   "closes": "2027-02-08",
-   "closesText": "",
-   "posted": "2026-12-10",
-   "url": "https://www.grants.gov/search-results-detail/363971",
    "source": "Grants.gov"
   }
  ]
