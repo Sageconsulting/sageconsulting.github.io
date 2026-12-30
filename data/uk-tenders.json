@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-30T05:57:44.229Z",
+ "updated": "2026-12-30T17:48:58.972Z",
  "items": [
+  {
+   "title": "Grounds Maintenance",
+   "org": "Tupton Parish Council",
+   "closes": "2027-01-11T17:00:00Z",
+   "value": {
+    "amount": 48000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-30T10:34:59Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/122601-2026",
+   "source": "Find a Tender",
+   "text": "The maintenance and care of Northside Recreation Area, Ford Street Playground area, the Community Hub environs, and public areas throughout the parish of Tupton including commercial mowing, mulch mowing, strimming and brush cutting, fine mowing and hedge trimming and cutting"
+  },
   {
    "title": "Morden Parade Restoration",
    "org": "London Borough of Merton",
@@ -23,52 +36,6 @@
    "url": "https://www.contractsfinder.service.gov.uk/Notice/b5d6201c-09b0-47ae-bf21-c2e04423e879",
    "source": "Contracts Finder",
    "text": "Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Inflatable Pneumatic Frame Tent Sets with Addit"
-  },
-  {
-   "title": "Term Contract for the Supply of Nuclear Extract",
-   "org": "University of Dundee",
-   "closes": "2027-01-25T12:00:00Z",
-   "value": {
-    "amount": 300000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-23T15:30:05Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/122078-2026",
-   "source": "Find a Tender",
-   "text": "Supply of Nuclear Extract to BCDD over a 3 year term"
-  },
-  {
-   "title": "Radiological Habits Study (2027 -2031)",
-   "org": "Scottish Environment Protection Agency",
-   "closes": "2027-02-02T12:00:00Z",
-   "value": {
-    "amount": 584000,
-    "currency": "GBP"
-   },
-   "posted": "2026-12-23T14:57:39Z",
-   "url": "https://www.find-tender.service.gov.uk/Notice/122040-2026",
-   "source": "Find a Tender",
-   "text": "SEPA is seeking a suitably qualified and experienced organisation to undertake radiological habits surveys around six Scottish nuclear sites."
-  },
-  {
-   "title": "P87- Project Fusion: Assessment Platforms",
-   "org": "NCFE",
-   "closes": "2027-01-08T12:00:00Z",
-   "value": null,
-   "posted": "2026-12-23T11:24:58Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/8b81adf1-6112-401f-b571-dd778b0854b7",
-   "source": "Contracts Finder",
-   "text": "NCFE is a leading educational charity and awarding organisation, providing vocational and technical qualifications and assessment services across the UK. We are undertaking Project Fusion, a major business and technology transformation programme to support the delivery of our future awarding and ass"
-  },
-  {
-   "title": "Procurement of Office furniture",
-   "org": "Chemonics International, Inc.",
-   "closes": "2026-12-30T15:00:00Z",
-   "value": null,
-   "posted": "2026-12-23T11:04:20Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/16f21f14-03c4-4704-8315-1b87ca44d69d",
-   "source": "Contracts Finder",
-   "text": "Partnership Fund for a Resilient Ukraine Phase 2 (PFRU-2) is a multi-year, multi-donor-funded programme managed by the UK's Foreign, Commonwealth and Development Office. As part of its project activities, PFRU-2 is seeking an organization to supply the Office furniture. Please note the following imp"
   }
  ]
 }

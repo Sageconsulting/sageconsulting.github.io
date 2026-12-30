@@ -1,15 +1,18 @@
 {
- "updated": "2026-12-30T05:57:44.229Z",
+ "updated": "2026-12-30T17:48:58.972Z",
  "items": [
   {
-   "title": "P87- Project Fusion: Assessment Platforms",
-   "org": "NCFE",
-   "closes": "2027-01-08T12:00:00Z",
-   "value": null,
-   "posted": "2026-12-23T11:24:58Z",
-   "url": "https://www.contractsfinder.service.gov.uk/Notice/8b81adf1-6112-401f-b571-dd778b0854b7",
-   "source": "Contracts Finder",
-   "text": "NCFE is a leading educational charity and awarding organisation, providing vocational and technical qualifications and assessment services across the UK. We are undertaking Project Fusion, a major business and technology transformation programme to support the delivery of our future awarding and ass",
+   "title": "Grounds Maintenance",
+   "org": "Tupton Parish Council",
+   "closes": "2027-01-11T17:00:00Z",
+   "value": {
+    "amount": 48000,
+    "currency": "GBP"
+   },
+   "posted": "2026-12-30T10:34:59Z",
+   "url": "https://www.find-tender.service.gov.uk/Notice/122601-2026",
+   "source": "Find a Tender",
+   "text": "The maintenance and care of Northside Recreation Area, Ford Street Playground area, the Community Hub environs, and public areas throughout the parish of Tupton including commercial mowing, mulch mowing, strimming and brush cutting, fine mowing and hedge trimming and cutting",
    "tag": "Tender (VCSE-relevant)"
   },
   {
