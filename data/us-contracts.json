@@ -1,6 +1,26 @@
 {
- "updated": "2027-01-01T17:40:47.596Z",
+ "updated": "2027-01-02T05:48:00.754Z",
  "items": [
+  {
+   "title": "KUNS Wolfpack Cafe Renovation (NAF)",
+   "ref": "KUNSF27Q0003",
+   "org": "DEPT OF DEFENSE · DEPT OF THE AIR FORCE",
+   "closes": "2027-01-14T18:00:00.000Z",
+   "posted": "2027-01-01T20:47:39.000Z",
+   "tag": "Solicitation · No Set aside used",
+   "url": "https://sam.gov/workspace/contract/opp/56227596131b4f46b6218c6977a53847/view",
+   "source": "SAM.gov"
+  },
+  {
+   "title": "Customer Assistance Unit (CAU) Call Center Facility and Support Services",
+   "ref": "2031JW26Q00116",
+   "org": "TREASURY, DEPARTMENT OF THE · OFFICE OF THE COMPTROLLER OF THE CURRENCY",
+   "closes": "2027-01-11T15:00:00.000Z",
+   "posted": "2027-01-01T18:13:27.000Z",
+   "tag": "Combined Synopsis/Solicitation · Small Business Set Aside - Total",
+   "url": "https://sam.gov/workspace/contract/opp/ee86f3d9dd28498ab5966d4966e37abb/view",
+   "source": "SAM.gov"
+  },
   {
    "title": "HIARNG SVC CERFP Exercise Support FY 27",
    "ref": "W912J627QA002",
@@ -979,26 +999,6 @@
    "posted": "2026-12-29T15:07:12.000Z",
    "tag": "Combined Synopsis/Solicitation · 8(a) Set-Aside (FAR 19.8)",
    "url": "https://sam.gov/workspace/contract/opp/490e2acca52e4341a06d89cc9548335b/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "36C25027B0006 655-23-101 Site Water Loop Replacement",
-   "ref": "655",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2027-01-07T18:00:00.000Z",
-   "posted": "2026-12-29T15:04:42.000Z",
-   "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
-   "url": "https://sam.gov/workspace/contract/opp/c114fa2d7b9b47099e857cd1a29a024a/view",
-   "source": "SAM.gov"
-  },
-  {
-   "title": "655-23-101 Site Water Loop Replacement",
-   "ref": "655",
-   "org": "VETERANS AFFAIRS, DEPARTMENT OF · VETERANS AFFAIRS, DEPARTMENT OF",
-   "closes": "2027-01-07T18:00:00.000Z",
-   "posted": "2026-12-29T15:03:23.000Z",
-   "tag": "Solicitation · Service-Disabled Veteran-Owned Small Business (SDVOSB) Set-Aside (FAR 19.14)",
-   "url": "https://sam.gov/workspace/contract/opp/090ae735f9f4493fb8ee6ebb5f4eb467/view",
    "source": "SAM.gov"
   }
  ]
